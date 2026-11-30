@@ -26660,5 +26660,74 @@
     "priceLimitPct": 10.0,
     "upperLimit": 85.4,
     "lowerLimit": 69.88
+  },
+  {
+    "decisionId": "20261130-094527-00516",
+    "timestamp": "2026-11-30T09:45:27+08:00",
+    "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "mode": "AI影子实盘",
+    "simulated": true,
+    "side": "SELL",
+    "sideZh": "减仓",
+    "code": "603236",
+    "name": "移远通信",
+    "sector": "英伟达概念",
+    "qty": 1800,
+    "price": 91.05,
+    "referencePrice": 91.09,
+    "priceSource": "腾讯实时行情/雷达行情",
+    "amount": 163890.0,
+    "fee": 123.59,
+    "realizedPnl": 23193.25,
+    "realizedReturnPct": 16.59,
+    "reasonZh": "目标区间滞涨转弱，主动止盈第1档",
+    "remainingQty": 3800,
+    "executionModel": "v3-liquidity-capacity-point-in-time",
+    "capacityRequestedQty": 1800,
+    "filledQty": 1800,
+    "slippageBps": 3.944,
+    "marketImpactBps": 0.944,
+    "participationPct": 0.0139,
+    "intradayAmount": 1177650000.0,
+    "adv20Amount": 1179788500.0,
+    "advSampleDays": 20,
+    "capacityAmount": 9421200.0,
+    "dailyCapacityAmount": 17664750.0,
+    "liquidityBasisZh": "当时累计成交额+历史ADV20",
+    "priceLimitPct": 10.0,
+    "upperLimit": 94.22,
+    "lowerLimit": 77.09,
+    "targetWeightPct": 0.0,
+    "requestedQty": 1800,
+    "partialFill": false,
+    "fillRatioPct": 100.0,
+    "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "sleeve": "CORE",
+    "reasonCode": "PROFIT_TAKE",
+    "signalSnapshot": {
+      "stage": 1,
+      "qty": 1800,
+      "targetPrice": 88.8,
+      "samples": [
+        {
+          "at": "2026-11-30T09:37:31+08:00",
+          "price": 91.22,
+          "vwap": 91.7541275710416
+        },
+        {
+          "at": "2026-11-30T09:41:46+08:00",
+          "price": 92.1,
+          "vwap": 91.77664974619289
+        },
+        {
+          "at": "2026-11-30T09:45:19+08:00",
+          "price": 91.09,
+          "vwap": 91.6958654519972
+        }
+      ],
+      "reasonZh": "目标区间滞涨转弱，主动止盈第1档"
+    },
+    "effectiveFrom": "2026-09-06T00:51:22+08:00",
+    "orderRequestedQty": 1800
   }
 ]
