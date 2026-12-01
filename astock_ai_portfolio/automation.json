@@ -7,17 +7,17 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261130-155223",
-  "lastRunAt": "2026-11-30T15:52:23+08:00",
-  "lastSuccessAt": "2026-11-30T15:52:23+08:00",
+  "cycleId": "20261201-094045",
+  "lastRunAt": "2026-12-01T09:40:45+08:00",
+  "lastSuccessAt": "2026-12-01T09:40:45+08:00",
   "lastTradeAt": "2026-11-30T09:45:27+08:00",
-  "status": "OUTSIDE_SESSION",
-  "statusZh": "后台已运行；当前不在A股交易时段，仅更新净值与健康状态",
+  "status": "NO_ACTION",
+  "statusZh": "16只2026-11-30收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
   "runSource": "local-validation",
-  "sessionOpen": false,
-  "radarCapturedAt": "2026-11-30T11:32:46+08:00",
-  "radarFresh": false,
-  "radarAgeSeconds": 15578.0,
+  "sessionOpen": true,
+  "radarCapturedAt": "2026-12-01T09:32:33+08:00",
+  "radarFresh": true,
+  "radarAgeSeconds": 492.2,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
@@ -44,240 +44,10 @@
       "activatedAt": "2026-09-21T22:33:31+08:00",
       "batchCount": 31,
       "activeBatchCount": 8,
-      "pendingOrderCount": 39,
+      "pendingOrderCount": 16,
       "pendingExitCount": 0,
       "lastSignalDate": "2026-11-30",
       "pendingOrders": [
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "000999",
-          "name": "华润三九",
-          "rank": 1,
-          "limitPrice": 25.3918,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600436",
-          "name": "片仔癀",
-          "rank": 2,
-          "limitPrice": 126.1946,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价126.19"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600426",
-          "name": "华鲁恒升",
-          "rank": 3,
-          "limitPrice": 18.0516,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600572",
-          "name": "康恩贝",
-          "rank": 4,
-          "limitPrice": 4.0082,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价4.01"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "002262",
-          "name": "恩华药业",
-          "rank": 5,
-          "limitPrice": 22.2558,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价22.26"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600211",
-          "name": "西藏药业",
-          "rank": 6,
-          "limitPrice": 35.28,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "002219",
-          "name": "新里程",
-          "rank": 7,
-          "limitPrice": 1.7542,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价1.75"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "000538",
-          "name": "云南白药",
-          "rank": 8,
-          "limitPrice": 54.5174,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "300026",
-          "name": "红日药业",
-          "rank": 9,
-          "limitPrice": 2.9106,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价2.91"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "000912",
-          "name": "泸天化",
-          "rank": 10,
-          "limitPrice": 2.9988,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价3.00"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600329",
-          "name": "达仁堂",
-          "rank": 11,
-          "limitPrice": 37.5536,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "920982",
-          "name": "锦波生物",
-          "rank": 12,
-          "limitPrice": 116.032,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价116.03"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "002603",
-          "name": "以岭药业",
-          "rank": 13,
-          "limitPrice": 14.8274,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600085",
-          "name": "同仁堂",
-          "rank": 14,
-          "limitPrice": 23.4024,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价23.40"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "300740",
-          "name": "水羊股份",
-          "rank": 15,
-          "limitPrice": 13.0438,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价13.04"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "300255",
-          "name": "常山药业",
-          "rank": 16,
-          "limitPrice": 15.7682,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价15.77"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600196",
-          "name": "复星医药",
-          "rank": 17,
-          "limitPrice": 20.6976,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价20.70"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "300957",
-          "name": "贝泰妮",
-          "rank": 18,
-          "limitPrice": 25.8818,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "000623",
-          "name": "吉林敖东",
-          "rank": 19,
-          "limitPrice": 16.1112,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价16.11"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "000422",
-          "name": "湖北宜化",
-          "rank": 20,
-          "limitPrice": 8.4476,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价8.45"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "600062",
-          "name": "华润双鹤",
-          "rank": 21,
-          "limitPrice": 14.4746,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "603567",
-          "name": "珍宝岛",
-          "rank": 22,
-          "limitPrice": 4.116,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0029-2026-11-25",
-          "signalDate": "2026-11-25",
-          "code": "300896",
-          "name": "爱美客",
-          "rank": 23,
-          "limitPrice": 80.6736,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
         {
           "batchId": "B0030-2026-11-26",
           "signalDate": "2026-11-26",
@@ -315,8 +85,8 @@
           "name": "中国人保",
           "rank": 1,
           "limitPrice": 7.301,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -325,8 +95,8 @@
           "name": "奥佳华",
           "rank": 2,
           "limitPrice": 6.1348,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价6.13"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -335,8 +105,8 @@
           "name": "北大荒",
           "rank": 3,
           "limitPrice": 12.9458,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价12.95"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -345,15 +115,105 @@
           "name": "中粮科技",
           "rank": 4,
           "limitPrice": 4.5276,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价4.53"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "601952",
+          "name": "苏垦农发",
+          "rank": 5,
+          "limitPrice": 7.7224,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价7.72"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "601628",
+          "name": "中国人寿",
+          "rank": 6,
+          "limitPrice": 36.4266,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价36.43"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "000505",
+          "name": "京粮控股",
+          "rank": 7,
+          "limitPrice": 5.2038,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价5.20"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "601336",
+          "name": "新华保险",
+          "rank": 8,
+          "limitPrice": 53.9686,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价53.97"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "002286",
+          "name": "保龄宝",
+          "rank": 9,
+          "limitPrice": 8.6142,
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "300999",
+          "name": "金龙鱼",
+          "rank": 10,
+          "limitPrice": 24.598,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价24.60"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "605198",
+          "name": "安德利",
+          "rank": 11,
+          "limitPrice": 41.4834,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价41.48"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "002429",
+          "name": "兆驰股份",
+          "rank": 12,
+          "limitPrice": 6.2524,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价6.25"
+        },
+        {
+          "batchId": "B0031-2026-11-30",
+          "signalDate": "2026-11-30",
+          "code": "600060",
+          "name": "海信视像",
+          "rank": 13,
+          "limitPrice": 26.5286,
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         }
       ],
       "pendingExits": [],
       "rulesZh": "T日收盘冻结当天候选；T+1按T收盘98%低吸，未触及则收盘窗口兜底；8批FIFO轮动；涨停后次日开盘卖出。"
     },
     "reasonCode": "T1_BATCH_ENTRY_PENDING",
-    "reasonZh": "30只2026-11-30收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
+    "reasonZh": "16只2026-11-30收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
     "entryBlocks": [],
     "pendingExits": [],
     "candidateCount": 31,
@@ -376,8 +236,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600795",
@@ -392,8 +252,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "601991",
@@ -407,8 +267,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600578",
@@ -422,8 +282,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600744",
@@ -440,8 +300,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "601008",
@@ -460,7 +320,7 @@
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600396",
@@ -476,8 +336,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000791",
@@ -493,8 +353,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600726",
@@ -510,8 +370,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600021",
@@ -529,7 +389,7 @@
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000767",
@@ -545,8 +405,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600023",
@@ -562,8 +422,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000899",
@@ -579,8 +439,8 @@
         ],
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "002040",
@@ -600,7 +460,7 @@
         "dataConfidence": "DEGRADED",
         "rankingWarnings": [],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "300244",
@@ -618,8 +478,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000690",
@@ -638,8 +498,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600011",
@@ -657,8 +517,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600027",
@@ -676,8 +536,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "001896",
@@ -699,7 +559,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000905",
@@ -717,8 +577,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600157",
@@ -739,7 +599,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "002669",
@@ -762,7 +622,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000539",
@@ -781,8 +641,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "600863",
@@ -801,8 +661,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000543",
@@ -820,8 +680,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000037",
@@ -839,8 +699,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000966",
@@ -858,8 +718,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000582",
@@ -878,8 +738,8 @@
         "rankingWarnings": [
           "综合分不足64"
         ],
-        "executionReasonZh": "候选已排序，等待下一有效买入时段",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionReasonZh": "候选保留，等待有效行情",
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "000011",
@@ -901,7 +761,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "001979",
@@ -926,7 +786,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       },
       {
         "code": "002517",
@@ -952,7 +812,7 @@
           "综合分不足64"
         ],
         "executionReasonZh": "不符合买入条件",
-        "executionStatus": "OUTSIDE_ENTRY_SESSION"
+        "executionStatus": "WAIT_FRESH_QUOTE"
       }
     ]
   }
