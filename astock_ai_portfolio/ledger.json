@@ -26729,5 +26729,74 @@
     },
     "effectiveFrom": "2026-09-06T00:51:22+08:00",
     "orderRequestedQty": 1800
+  },
+  {
+    "decisionId": "20261201-094913-00517",
+    "timestamp": "2026-12-01T09:49:13+08:00",
+    "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "mode": "AI影子实盘",
+    "simulated": true,
+    "side": "SELL",
+    "sideZh": "减仓",
+    "code": "603236",
+    "name": "移远通信",
+    "sector": "英伟达概念",
+    "qty": 1900,
+    "price": 97.0,
+    "referencePrice": 97.05,
+    "priceSource": "腾讯实时行情/雷达行情",
+    "amount": 184300.0,
+    "fee": 138.98,
+    "realizedPnl": 35778.24,
+    "realizedReturnPct": 24.21,
+    "reasonZh": "目标区间滞涨转弱，主动止盈第2档",
+    "remainingQty": 1900,
+    "executionModel": "v3-liquidity-capacity-point-in-time",
+    "capacityRequestedQty": 1900,
+    "filledQty": 1900,
+    "slippageBps": 4.706,
+    "marketImpactBps": 1.706,
+    "participationPct": 0.0455,
+    "intradayAmount": 405269192.0,
+    "adv20Amount": 1262694500.0,
+    "advSampleDays": 20,
+    "capacityAmount": 3242153.54,
+    "dailyCapacityAmount": 6079037.88,
+    "liquidityBasisZh": "当时累计成交额+历史ADV20",
+    "priceLimitPct": 10.0,
+    "upperLimit": 103.64,
+    "lowerLimit": 84.8,
+    "targetWeightPct": 0.0,
+    "requestedQty": 1900,
+    "partialFill": false,
+    "fillRatioPct": 100.0,
+    "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "sleeve": "CORE",
+    "reasonCode": "PROFIT_TAKE",
+    "signalSnapshot": {
+      "stage": 2,
+      "qty": 1900,
+      "targetPrice": 93.24,
+      "samples": [
+        {
+          "at": "2026-12-01T09:31:46+08:00",
+          "price": 97.37,
+          "vwap": 97.47340052216389
+        },
+        {
+          "at": "2026-12-01T09:40:37+08:00",
+          "price": 96.9,
+          "vwap": 97.22900520225078
+        },
+        {
+          "at": "2026-12-01T09:49:07+08:00",
+          "price": 97.05,
+          "vwap": 97.26347241107851
+        }
+      ],
+      "reasonZh": "目标区间滞涨转弱，主动止盈第2档"
+    },
+    "effectiveFrom": "2026-09-06T00:51:22+08:00",
+    "orderRequestedQty": 1900
   }
 ]
