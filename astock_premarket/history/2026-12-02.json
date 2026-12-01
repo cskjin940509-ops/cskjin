@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "version": "v1.0-premarket-prediction-point-in-time",
+  "state": "waiting-slow-money",
+  "targetDate": "2026-12-02",
+  "generatedAt": "2026-12-02T00:18:15+08:00",
+  "sourceOfficialDate": "2026-11-27",
+  "factorDataDate": "2026-11-30",
+  "slowMoneyFresh": false,
+  "auctionDataUsed": false,
+  "continuousMarketDataUsed": false,
+  "pointInTimeCutoffZh": "只使用目标交易日开盘前已发布数据；不读取目标日09:15之后的集合竞价或连续竞价行情。",
+  "roleZh": "开盘前提前预测池；不是正式买入池，也不会改写Official、盘中雷达或智能实盘账本。",
+  "sourceAvailability": {
+    "Official": "可用：2026-11-27 Official",
+    "B1两融": "等待更新到 2026-11-27；当前文件数据日 2026-11-30",
+    "B2 ETF": "等待更新到 2026-11-27；当前文件数据日 2026-11-30",
+    "B3主力": "使用 2026-11-27 Official 冻结主力资金口径",
+    "历史形态": "只作风险背景，不直接当作买入概率"
+  },
+  "pools": {
+    "B0": [
+      "002384",
+      "300502",
+      "300308",
+      "300394",
+      "688808",
+      "600410",
+      "600487",
+      "688498",
+      "600584",
+      "000988"
+    ],
+    "B1": [],
+    "B2": [],
+    "B3": [
+      "002384",
+      "600584",
+      "000988",
+      "600487",
+      "600410",
+      "002156",
+      "002436",
+      "002281",
+      "000938",
+      "300666"
+    ],
+    "B4": [
+      "300502",
+      "300308",
+      "300394",
+      "002384",
+      "688347",
+      "600584",
+      "000988",
+      "688808",
+      "600183",
+      "300570"
+    ],
+    "B12": [],
+    "B13": [],
+    "B23": []
+  },
+  "historyContext": {
+    "updatedAt": "2026-12-01T05:41:12+08:00",
+    "liveSampleConfidenceZh": "高",
+    "liveEdgeStateZh": "样本不足",
+    "liveEdgeReasonZh": "5日成熟样本不足，暂不对历史优势强弱下结论。",
+    "reconstructionRecentTrendZh": "近期弱化",
+    "reconstructionAdviceZh": "历史重建只用于研究/校准；真实交易权重仍以持续样本外验证为准。",
+    "policyZh": "历史形态只作风险背景，不把历史重建收益直接写成买入概率或实盘权重。"
+  },
+  "summary": {
+    "candidateCount": 15,
+    "tierCounts": {
+      "一级优先": 0,
+      "二级观察": 0,
+      "等竞价确认": 15
+    },
+    "noteZh": "一级优先仍需竞价/开盘确认；若B1/B2尚未更新则不会给出一级优先。"
+  },
+  "candidates": [
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "sector": "CPO概念",
+      "priorityScore": 60.24,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 65.24,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 23.46,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.0,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 65.2；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "sector": "CPO概念",
+      "priorityScore": 55.21,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B4"
+      ],
+      "baseScore": 64.21,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 10.85,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 20.0,
+      "reasonZh": "基础/综合强度 64.2；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨20.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "600584",
+      "name": "长电科技",
+      "sector": "CPO概念",
+      "priorityScore": 54.76,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 59.76,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 28.46,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.0,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 59.8；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "sector": "CPO概念",
+      "priorityScore": 53.87,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3"
+      ],
+      "baseScore": 60.87,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 18.2,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.0,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 60.9；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "600487",
+      "name": "亨通光电",
+      "sector": "CPO概念",
+      "priorityScore": 53.84,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3"
+      ],
+      "baseScore": 60.84,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 18.32,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.01,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 60.8；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.01%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "sector": "CPO概念",
+      "priorityScore": 53.69,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B4"
+      ],
+      "baseScore": 62.69,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 11.29,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 19.98,
+      "reasonZh": "基础/综合强度 62.7；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨19.98%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "000988",
+      "name": "华工科技",
+      "sector": "CPO概念",
+      "priorityScore": 53.5,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 58.5,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 27.75,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.01,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 58.5；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.01%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "sector": "CPO概念",
+      "priorityScore": 52.39,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B4"
+      ],
+      "baseScore": 61.39,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 10.51,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 19.8,
+      "reasonZh": "基础/综合强度 61.4；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨19.80%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "688808",
+      "name": "联讯仪器",
+      "sector": "CPO概念",
+      "priorityScore": 52.2,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B4"
+      ],
+      "baseScore": 61.2,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 13.35,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 18.21,
+      "reasonZh": "基础/综合强度 61.2；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨18.21%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "688498",
+      "name": "源杰科技",
+      "sector": "CPO概念",
+      "priorityScore": 49.83,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0"
+      ],
+      "baseScore": 60.83,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 10.87,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 20.0,
+      "reasonZh": "基础/综合强度 60.8；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨20.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "002156",
+      "name": "通富微电",
+      "sector": "CPO概念",
+      "priorityScore": 47.88,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B3"
+      ],
+      "baseScore": 56.88,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 19.7,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.01,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 56.9；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.01%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "688347",
+      "name": "华虹宏力",
+      "sector": "存储芯片",
+      "priorityScore": 46.7,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B4"
+      ],
+      "baseScore": 57.7,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 12.15,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 20.0,
+      "reasonZh": "基础/综合强度 57.7；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨20.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "600183",
+      "name": "生益科技",
+      "sector": "存储芯片",
+      "priorityScore": 44.62,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B4"
+      ],
+      "baseScore": 55.62,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 18.02,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.01,
+      "reasonZh": "基础/综合强度 55.6；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨10.01%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300666",
+      "name": "江丰电子",
+      "sector": "存储芯片",
+      "priorityScore": 44.47,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B3"
+      ],
+      "baseScore": 53.47,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 18.33,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 20.0,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 53.5；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨20.00%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "sector": "CPO概念",
+      "priorityScore": 43.23,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B4"
+      ],
+      "baseScore": 54.23,
+      "slowCompositeScore": null,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 9.15,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 17.32,
+      "reasonZh": "基础/综合强度 54.2；B1/B2等待当日早间更新",
+      "riskZh": "慢资金尚未更新到上一交易日；追高风险高；上一交易日已上涨17.32%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    }
+  ]
+}
