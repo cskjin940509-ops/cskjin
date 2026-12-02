@@ -4,13 +4,13 @@
   "fullyReproducible": false,
   "eligibleForPerformanceComparison": false,
   "issues": [
-    "raw-price-cross-source-incomplete:0/12",
+    "raw-price-cross-source-incomplete:1/12",
     "point-in-time-constituent-snapshot-missing"
   ],
   "rawPrice": {
     "total": 12,
-    "verified": 0,
-    "coveragePct": 0.0,
+    "verified": 1,
+    "coveragePct": 8.33,
     "bseSingleSource": 0,
     "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%",
     "stocks": {
@@ -57,11 +57,13 @@
         "providersWithRow": []
       },
       "600354": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 9.75,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "600371": {
         "verified": false,
@@ -195,5 +197,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-01T05:08:56+08:00"
+  "auditedAt": "2026-12-02T12:52:58+08:00"
 }
