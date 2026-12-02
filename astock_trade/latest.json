@@ -871,156 +871,12 @@
       ]
     }
   ],
-  "setupCandidates": [
-    {
-      "code": "603267",
-      "name": "鸿远电子",
-      "sector": "光通信模块",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "买入候选",
-      "setup": {
-        "type": "BREAKOUT_RETEST",
-        "label": "突破回踩",
-        "score": 85.0,
-        "historical": {
-          "samples": 2,
-          "win5D": 0.5,
-          "avg5D": -0.0473,
-          "avgMFE5D": 0.0293,
-          "avgMAE5D": -0.0705
-        }
-      },
-      "quote": {
-        "price": 38.85,
-        "changePct": 3.27,
-        "open": 37.83,
-        "high": 39.49,
-        "low": 37.21,
-        "dayLowToHighPct": 6.13,
-        "quoteTime": "20261202150958"
-      },
-      "entryZone": [
-        38.803,
-        39.387
-      ],
-      "triggerPrice": 38.92,
-      "stopLoss": 37.247,
-      "takeProfit1": 41.868,
-      "takeProfit2": 43.716,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:35-10:45 / 13:30-14:50",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 37.247",
-      "reasons": [
-        "突破回踩",
-        "形态分 85",
-        "距MA20 +1.79 ATR",
-        "主力资金占比 +4.88%"
-      ]
-    },
-    {
-      "code": "300548",
-      "name": "长芯博创",
-      "sector": "CPO概念",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "买入候选",
-      "setup": {
-        "type": "BREAKOUT_RETEST",
-        "label": "突破回踩",
-        "score": 84.9,
-        "historical": {
-          "samples": 0
-        }
-      },
-      "quote": {
-        "price": 139.75,
-        "changePct": 4.74,
-        "open": 135.95,
-        "high": 142.47,
-        "low": 135.81,
-        "dayLowToHighPct": 4.9,
-        "quoteTime": "20261202151000"
-      },
-      "entryZone": [
-        138.583,
-        140.668
-      ],
-      "triggerPrice": 139.0,
-      "stopLoss": 131.248,
-      "takeProfit1": 152.192,
-      "takeProfit2": 160.569,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:35-10:45 / 13:30-14:50",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 131.248",
-      "reasons": [
-        "突破回踩",
-        "形态分 85",
-        "距MA20 +2.10 ATR",
-        "主力资金占比 +4.63%"
-      ]
-    },
-    {
-      "code": "300628",
-      "name": "亿联网络",
-      "sector": "科技风格",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "等待触发",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 82.7,
-        "historical": {
-          "samples": 19,
-          "win5D": 0.6842,
-          "avg5D": 0.0159,
-          "avgMFE5D": 0.0481,
-          "avgMAE5D": -0.0208
-        }
-      },
-      "quote": {
-        "price": 41.49,
-        "changePct": 1.12,
-        "open": 41.12,
-        "high": 41.77,
-        "low": 40.28,
-        "dayLowToHighPct": 3.7,
-        "quoteTime": "20261202150912"
-      },
-      "entryZone": [
-        40.536,
-        41.354
-      ],
-      "triggerPrice": 40.945,
-      "stopLoss": 39.209,
-      "takeProfit1": 43.549,
-      "takeProfit2": 45.286,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 39.209",
-      "reasons": [
-        "趋势回踩",
-        "形态分 83",
-        "距MA20 +0.96 ATR",
-        "主力资金占比 +0.07%"
-      ]
-    }
-  ],
+  "setupCandidates": [],
   "summary": {
     "official": 20,
     "officialBuy": 1,
     "officialWatch": 0,
-    "expandedSetupCandidates": 3
+    "expandedSetupCandidates": 0
   },
   "rules": {
     "entry": "只在形态+价格区间同时满足时给“买入候选”；过度延伸、破位或接近涨停默认不追。",
@@ -1033,5 +889,9 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ]
+  ],
+  "marketSetupScan": {
+    "state": "skipped",
+    "reason": "official-has-live-buy"
+  }
 }
