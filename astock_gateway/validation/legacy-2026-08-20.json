@@ -151,10 +151,11 @@
       "688117": {
         "verified": true,
         "rawClose": 26.6,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "688238": {
@@ -169,44 +170,65 @@
       "688336": {
         "verified": true,
         "rawClose": 48.61,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       }
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 5,
     "total": 18,
-    "coveragePct": 0.0,
+    "coveragePct": 27.78,
     "cutoff": "2026-08-20",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
       "002821": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-20",
+        "r20": 0.1153234682646449,
+        "r60": 0.509184180043025,
+        "mta": "日周月共振"
       },
       "300009": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-20",
+        "r20": 0.23629719853836773,
+        "r60": 0.26558603491271837,
+        "mta": "日周月共振"
       },
       "300109": {
         "available": false,
         "error": "RemoteDisconnected"
       },
       "300122": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-20",
+        "r20": 0.14195583596214512,
+        "r60": 0.05079825834542828,
+        "mta": "日周月共振"
       },
       "300142": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-20",
+        "r20": 0.14027149321266963,
+        "r60": 0.15156130997715134,
+        "mta": "日周月共振"
       },
       "300149": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-20",
+        "r20": 0.18723849372384938,
+        "r60": 0.3416075650118202,
+        "mta": "日周月共振"
       },
       "300347": {
         "available": false,
@@ -296,5 +318,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-02T12:52:58+08:00"
+  "auditedAt": "2026-12-02T13:39:46+08:00"
 }

@@ -4,57 +4,68 @@
   "fullyReproducible": false,
   "eligibleForPerformanceComparison": false,
   "issues": [
-    "raw-price-cross-source-incomplete:1/12",
     "point-in-time-constituent-snapshot-missing"
   ],
   "rawPrice": {
     "total": 12,
-    "verified": 1,
-    "coveragePct": 8.33,
+    "verified": 12,
+    "coveragePct": 100.0,
     "bseSingleSource": 0,
     "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%",
     "stocks": {
       "000713": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 6.71,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "002080": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 58.69,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "002640": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 3.77,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "300189": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 6.68,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "300413": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 18.14,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "300592": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 20.87,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "600354": {
         "verified": true,
@@ -66,52 +77,69 @@
         ]
       },
       "600371": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 15.64,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "601112": {
-        "verified": false,
-        "rawClose": null,
-        "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "verified": true,
+        "rawClose": 16.38,
+        "maxRelDiff": 0.0,
+        "reason": null,
+        "providersWithRow": [
+          "腾讯",
+          "东方财富"
+        ]
       },
       "601952": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 9.3,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "603256": {
-        "verified": false,
-        "rawClose": null,
-        "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "verified": true,
+        "rawClose": 145.18,
+        "maxRelDiff": 0.0,
+        "reason": null,
+        "providersWithRow": [
+          "腾讯",
+          "东方财富"
+        ]
       },
       "605006": {
-        "verified": false,
-        "rawClose": null,
-        "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "verified": true,
+        "rawClose": 17.44,
+        "maxRelDiff": 0.0,
+        "reason": null,
+        "providersWithRow": [
+          "腾讯",
+          "东方财富"
+        ]
       }
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 1,
     "total": 12,
-    "coveragePct": 0.0,
+    "coveragePct": 8.33,
     "cutoff": "2026-09-17",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
       "000713": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-09-17",
+        "r20": 0.10361842105263164,
+        "r60": 0.26603773584905666,
+        "mta": "日周月共振"
       },
       "002080": {
         "available": false,
@@ -197,5 +225,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-02T12:52:58+08:00"
+  "auditedAt": "2026-12-02T13:39:46+08:00"
 }

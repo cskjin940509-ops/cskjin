@@ -44,19 +44,21 @@
       "002041": {
         "verified": true,
         "rawClose": 9.8,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002124": {
         "verified": true,
         "rawClose": 2.5,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002385": {
@@ -71,10 +73,11 @@
       "300189": {
         "verified": true,
         "rawClose": 6.23,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300511": {
@@ -141,9 +144,9 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 5,
     "total": 14,
-    "coveragePct": 0.0,
+    "coveragePct": 35.71,
     "cutoff": "2026-08-18",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
@@ -168,8 +171,12 @@
         "error": "RemoteDisconnected"
       },
       "002385": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.13043478260869557,
+        "r60": 0.0029673590504450953,
+        "mta": "双周期共振"
       },
       "300189": {
         "available": false,
@@ -184,20 +191,36 @@
         "error": "RemoteDisconnected"
       },
       "600313": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.2744360902255638,
+        "r60": 0.10784313725490202,
+        "mta": "日周月共振"
       },
       "600354": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.3016759776536313,
+        "r60": 0.2459893048128341,
+        "mta": "日周月共振"
       },
       "600598": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.16637781629116133,
+        "r60": -0.07427785419532318,
+        "mta": "双周期共振"
       },
       "600737": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.27688399661303964,
+        "r60": 0.13554216867469893,
+        "mta": "日周月共振"
       },
       "920087": {
         "available": false,
@@ -243,5 +266,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-02T12:52:58+08:00"
+  "auditedAt": "2026-12-02T13:39:46+08:00"
 }
