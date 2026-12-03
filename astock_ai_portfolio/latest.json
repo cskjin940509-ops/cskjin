@@ -4,26 +4,26 @@
   "mode": "A股原选股池 · T+1八批轮动模拟执行",
   "simulated": true,
   "disclaimerZh": "这是按真实时点数据生成的模拟影子组合，不会向券商发送订单，也不代表收益保证。",
-  "updatedAt": "2026-12-03T12:43:24+08:00",
+  "updatedAt": "2026-12-03T16:39:09+08:00",
   "radarCapturedAt": "2026-12-03T09:41:05+08:00",
   "radarStatus": "RadarLive",
   "summary": {
     "initialCapital": 20000000.0,
     "capitalCapacity": 20000000.0,
     "inceptionCapital": 1000000.0,
-    "totalAssets": 19909386.18,
+    "totalAssets": 19908523.18,
     "fundUnits": 19341487.5886677,
-    "unitNav": 1.029362,
-    "cumulativeNav": 1.029362,
+    "unitNav": 1.029317,
+    "cumulativeNav": 1.029317,
     "cash": 19555006.18,
-    "marketValue": 354380.0,
+    "marketValue": 353517.0,
     "positionPct": 1.78,
     "cashPct": 98.22,
     "todayReturnPct": null,
-    "cumulativeReturnPct": 2.936,
+    "cumulativeReturnPct": 2.932,
     "realizedPnl": -67477.04,
-    "floatingPnl": -23147.75,
-    "maxDrawdownPct": -2.8873,
+    "floatingPnl": -24010.75,
+    "maxDrawdownPct": -2.8882,
     "maxDrawdownFrequency": "DAILY_CLOSE_UNIT_NAV",
     "intradayObservedMaxDrawdownPct": -3.7974,
     "missingBackendBusinessDays": 9,
@@ -34,7 +34,7 @@
     "avgWinPnl": 27652.13,
     "avgLossPnl": -10822.71,
     "profitLossRatio": 2.56,
-    "formalCloseSampleDays": 39,
+    "formalCloseSampleDays": 40,
     "dailyCloseDrawdownStatus": "VALID"
   },
   "positions": [
@@ -82,15 +82,15 @@
         "target2": 8.253,
         "queuedStages": []
       },
-      "currentPrice": 7.54,
-      "marketValue": 184730.0,
-      "floatingPnl": 12940.9,
-      "floatingReturnPct": 7.53,
-      "currentWeightPct": 0.93,
+      "currentPrice": 7.5,
+      "marketValue": 183750.0,
+      "floatingPnl": 11960.9,
+      "floatingReturnPct": 6.96,
+      "currentWeightPct": 0.92,
       "tradingDaysObserved": 1,
       "currentActionZh": "等待新行情",
-      "valuationQuoteAt": "20261203120503",
-      "marketChangePct": -0.2645502645502562,
+      "valuationQuoteAt": "20261203161415",
+      "marketChangePct": -0.7936507936507908,
       "decisionPlan": {
         "actionZh": "等待新行情",
         "reasonZh": "报价未通过时点检查，无法确认当前持有或卖出信号",
@@ -144,15 +144,15 @@
         "target2": 20.2222,
         "queuedStages": []
       },
-      "currentPrice": 14.5,
-      "marketValue": 169650.0,
-      "floatingPnl": -36088.65,
-      "floatingReturnPct": -17.54,
+      "currentPrice": 14.51,
+      "marketValue": 169767.0,
+      "floatingPnl": -35971.65,
+      "floatingReturnPct": -17.48,
       "currentWeightPct": 0.85,
       "tradingDaysObserved": 1,
       "currentActionZh": "等待新行情",
-      "valuationQuoteAt": "20261203120515",
-      "marketChangePct": 0.06901311249136732,
+      "valuationQuoteAt": "20261203161415",
+      "marketChangePct": 0.13802622498273465,
       "decisionPlan": {
         "actionZh": "等待新行情",
         "reasonZh": "报价未通过时点检查，无法确认当前持有或卖出信号",
@@ -11504,6 +11504,17 @@
       "observationGapBusinessDays": 1,
       "coverageStatus": "MISSING_BACKEND_CYCLES",
       "pointCount": 4
+    },
+    {
+      "date": "2026-12-03",
+      "closeUnitNav": 1.029317,
+      "closeCumulativeNav": 1.029317,
+      "cumulativeReturnPct": 2.9317,
+      "dailyReturnPct": null,
+      "periodReturnPct": -0.0702,
+      "observationGapBusinessDays": 12,
+      "coverageStatus": "MISSING_BACKEND_CYCLES",
+      "pointCount": 1
     }
   ],
   "weeklyPerformance": [
@@ -11556,6 +11567,11 @@
       "period": "2026-W47",
       "closeUnitNav": 1.03004,
       "returnPct": -0.0404
+    },
+    {
+      "period": "2026-W49",
+      "closeUnitNav": 1.029317,
+      "returnPct": -0.0702
     }
   ],
   "monthlyPerformance": [
@@ -11573,6 +11589,11 @@
       "period": "2026-11",
       "closeUnitNav": 1.03004,
       "returnPct": -0.0384
+    },
+    {
+      "period": "2026-12",
+      "closeUnitNav": 1.029317,
+      "returnPct": -0.0702
     }
   ],
   "navHistory": [
@@ -22732,19 +22753,34 @@
       "cumulativeNav": 1.02936168,
       "cumulativeReturnPct": 2.9362,
       "radarCapturedAt": "2026-12-03T09:41:05+08:00"
+    },
+    {
+      "timestamp": "2026-12-03T16:39:09+08:00",
+      "date": "2026-12-03",
+      "time": "16:39:09",
+      "nav": 19908523.18,
+      "cash": 19555006.18,
+      "marketValue": 353517.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.02931706,
+      "cumulativeNav": 1.02931706,
+      "cumulativeReturnPct": 2.9317,
+      "radarCapturedAt": "2026-12-03T09:41:05+08:00",
+      "isVerifiedClose": true
     }
   ],
   "performanceReport": {
     "valuation": {
       "method": "UNIT_NAV_SUBSCRIPTION_REDEMPTION",
-      "unitNav": 1.029362,
-      "cumulativeNav": 1.029362,
+      "unitNav": 1.029317,
+      "cumulativeNav": 1.029317,
       "fundUnits": 19341487.5886677,
       "netSubscriptions": 19000000.0,
       "noteZh": "增资按增资前单位净值申购新增份额，单位净值和历史收益不重置。"
     },
     "returns": {
-      "cumulativeReturnPct": 2.9362,
+      "cumulativeReturnPct": 2.9317,
       "daily": [
         {
           "date": "2026-09-07",
@@ -23174,6 +23210,17 @@
           "observationGapBusinessDays": 1,
           "coverageStatus": "MISSING_BACKEND_CYCLES",
           "pointCount": 4
+        },
+        {
+          "date": "2026-12-03",
+          "closeUnitNav": 1.029317,
+          "closeCumulativeNav": 1.029317,
+          "cumulativeReturnPct": 2.9317,
+          "dailyReturnPct": null,
+          "periodReturnPct": -0.0702,
+          "observationGapBusinessDays": 12,
+          "coverageStatus": "MISSING_BACKEND_CYCLES",
+          "pointCount": 1
         }
       ],
       "weekly": [
@@ -23226,6 +23273,11 @@
           "period": "2026-W47",
           "closeUnitNav": 1.03004,
           "returnPct": -0.0404
+        },
+        {
+          "period": "2026-W49",
+          "closeUnitNav": 1.029317,
+          "returnPct": -0.0702
         }
       ],
       "monthly": [
@@ -23243,6 +23295,11 @@
           "period": "2026-11",
           "closeUnitNav": 1.03004,
           "returnPct": -0.0384
+        },
+        {
+          "period": "2026-12",
+          "closeUnitNav": 1.029317,
+          "returnPct": -0.0702
         }
       ]
     },
@@ -23250,13 +23307,13 @@
       "validDailyReturnCount": 34,
       "minimumRequiredDailyReturns": 20,
       "sampleSufficient": true,
-      "annualizedReturnPct": 24.5293,
+      "annualizedReturnPct": 23.8829,
       "annualizedVolatilityPct": 14.148,
-      "sharpeRatio": 1.7338,
-      "sortinoRatio": 4.1771,
-      "calmarRatio": 8.4956,
+      "sharpeRatio": 1.6881,
+      "sortinoRatio": 4.067,
+      "calmarRatio": 8.2691,
       "noteZh": "至少20个有效日收益后才展示年化收益、波动率、夏普、索提诺和卡玛，样本不足不外推。",
-      "dailyCloseMaxDrawdownPct": -2.8873,
+      "dailyCloseMaxDrawdownPct": -2.8882,
       "intradayObservedMaxDrawdownPct": -3.7974,
       "drawdownFrequencyZh": "正式最大回撤按日终单位净值；盘中已观测回撤单独列示",
       "missingBackendBusinessDays": 9,
@@ -23266,12 +23323,12 @@
       "grossExposurePct": 1.78,
       "netExposurePct": 1.78,
       "cashPct": 98.22,
-      "top1ConcentrationPct": 0.93,
-      "top5ConcentrationPct": 1.78,
+      "top1ConcentrationPct": 0.92,
+      "top5ConcentrationPct": 1.77,
       "sectorExposure": [
         {
           "sector": "租售同权",
-          "weightPct": 0.93
+          "weightPct": 0.92
         },
         {
           "sector": "传媒",
@@ -23300,7 +23357,7 @@
       "partialFillCount": 58,
       "averageSlippageBps": 6.343,
       "grossTradedAmount": 42427007.0,
-      "turnoverPctOfCurrentAssets": 213.101,
+      "turnoverPctOfCurrentAssets": 213.11,
       "recentRejections": [
         {
           "timestamp": "2026-09-04T14:34:41+08:00",
@@ -24306,14 +24363,14 @@
     },
     {
       "date": "2026-12-03",
-      "closeUnitNav": 1.029362,
-      "closeCumulativeNav": 1.029362,
-      "cumulativeReturnPct": 2.9362,
-      "dailyReturnPct": -0.0019,
-      "periodReturnPct": -0.0019,
+      "closeUnitNav": 1.029317,
+      "closeCumulativeNav": 1.029317,
+      "cumulativeReturnPct": 2.9317,
+      "dailyReturnPct": -0.0062,
+      "periodReturnPct": -0.0062,
       "observationGapBusinessDays": 0,
       "coverageStatus": "COMPLETE",
-      "pointCount": 3
+      "pointCount": 4
     }
   ],
   "selection45": {
@@ -24335,10 +24392,10 @@
       }
     },
     "portfolioRisk": {
-      "cap": 0.017799644690000182,
+      "cap": 0.017757068005684187,
       "allowNew": false,
       "date": "2026-12-03",
-      "asOf": "2026-12-03T12:43:24+08:00",
+      "asOf": "2026-12-03T16:39:09+08:00",
       "dailyUnitReturnPct": null,
       "confirmedCloseDrawdownPct": -2.820011938336564,
       "dailyRiskDataReady": false,
@@ -27791,7 +27848,7 @@
   "strategyResearch": {
     "schemaVersion": 1,
     "version": "v4.6-forward-evidence",
-    "updatedAt": "2026-12-03T12:43:24.447525+08:00",
+    "updatedAt": "2026-12-03T16:39:09.970435+08:00",
     "activatedAt": "2026-09-22T12:51:40.766400+08:00",
     "objectiveZh": "提前发现潜力，优化买入与退出，最后验证做T增益；以扣费超额收益和回撤衡量。",
     "productionStatusZh": "生产策略正常运行；新版研究样本独立累计，不阻断选股、仓位或模拟交易。",
@@ -27888,7 +27945,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-03T12:43:24.447525+08:00",
+        "checkedAt": "2026-12-03T16:39:09.970435+08:00",
         "reasonZh": "仅统计本次启用后的完整成员样本；不等于2017年至今历史覆盖审计。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -27898,7 +27955,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-03T12:43:24.447525+08:00",
+        "checkedAt": "2026-12-03T16:39:09.970435+08:00",
         "reasonZh": "使用首次观察时保存的成员；后续不以今天成员替换。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -27908,7 +27965,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-03T12:43:24.447525+08:00",
+        "checkedAt": "2026-12-03T16:39:09.970435+08:00",
         "reasonZh": "两融/ETF必须具备真实availableAt且不晚于决策；仅写T+1不能通过。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -27918,7 +27975,7 @@
         "status": "PENDING_REVIEW",
         "completed": 0,
         "total": 60,
-        "checkedAt": "2026-12-03T12:43:24.447525+08:00",
+        "checkedAt": "2026-12-03T16:39:09.970435+08:00",
         "reasonZh": "按信号日汇总，重叠窗口仍相关；需补除权、可成交成本、全市场基准与独立样本外验证。",
         "evidencePath": "astock_ai_portfolio/state.json#research46"
       },
@@ -27928,7 +27985,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-03T12:43:24.447525+08:00",
+        "checkedAt": "2026-12-03T16:39:09.970435+08:00",
         "reasonZh": "校验首次冻结内容哈希；仅证明未改写，不等于策略有效。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       }
@@ -27952,11 +28009,11 @@
   "batchExecutionV6": {
     "version": "v6.0-eight-batch-t1-limit-execution",
     "activatedAt": "2026-09-21T22:33:31+08:00",
-    "batchCount": 27,
+    "batchCount": 28,
     "activeBatchCount": 8,
-    "pendingOrderCount": 548,
+    "pendingOrderCount": 558,
     "pendingExitCount": 0,
-    "lastSignalDate": "2026-11-16",
+    "lastSignalDate": "2026-12-03",
     "pendingOrders": [
       {
         "batchId": "B0001-2026-09-21",
@@ -28281,9 +28338,9 @@
     "appRequired": false,
     "engineLocation": "GitHub Actions云端定时任务",
     "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-    "cycleId": "47037095100-1",
-    "lastRunAt": "2026-12-03T12:43:24+08:00",
-    "lastSuccessAt": "2026-12-03T12:43:24+08:00",
+    "cycleId": "47068261153-1",
+    "lastRunAt": "2026-12-03T16:39:09+08:00",
+    "lastSuccessAt": "2026-12-03T16:39:09+08:00",
     "lastTradeAt": "2026-09-14T09:43:12+08:00",
     "status": "OUTSIDE_SESSION",
     "statusZh": "后台已运行；当前不在A股交易时段，仅更新净值与健康状态",
@@ -28291,7 +28348,7 @@
     "sessionOpen": false,
     "radarCapturedAt": "2026-12-03T09:41:05+08:00",
     "radarFresh": false,
-    "radarAgeSeconds": 10939.4,
+    "radarAgeSeconds": 25084.9,
     "actionsThisCycle": 0,
     "buyActionsThisCycle": 0,
     "sellActionsThisCycle": 0,
@@ -28316,11 +28373,11 @@
       "batchExecutionV6": {
         "version": "v6.0-eight-batch-t1-limit-execution",
         "activatedAt": "2026-09-21T22:33:31+08:00",
-        "batchCount": 27,
+        "batchCount": 28,
         "activeBatchCount": 8,
-        "pendingOrderCount": 548,
+        "pendingOrderCount": 558,
         "pendingExitCount": 0,
-        "lastSignalDate": "2026-11-16",
+        "lastSignalDate": "2026-12-03",
         "pendingOrders": [
           {
             "batchId": "B0001-2026-09-21",
@@ -28627,7 +28684,7 @@
         "rulesZh": "T日收盘冻结当天候选；T+1按T收盘98%低吸，未触及则收盘窗口兜底；8批FIFO轮动；涨停后次日开盘卖出。"
       },
       "reasonCode": "T1_BATCH_ENTRY_PENDING",
-      "reasonZh": "30只2026-11-16收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
+      "reasonZh": "30只2026-12-03收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
       "entryBlocks": [
         "2026-12-02盘前市场宽度与已验证收盘指数均未到达",
         "缺少上一交易日可靠收盘基准，禁止新增风险"
@@ -29237,7 +29294,7 @@
   "capitalMigrationThisCycle": null,
   "dataFreshness": {
     "radarFresh": false,
-    "radarAgeSeconds": 10939.4,
+    "radarAgeSeconds": 25084.9,
     "maxAllowedAgeSeconds": 900
   }
 }
