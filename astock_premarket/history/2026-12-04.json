@@ -3,7 +3,7 @@
   "version": "v1.0-premarket-prediction-point-in-time",
   "state": "ready",
   "targetDate": "2026-12-04",
-  "generatedAt": "2026-12-04T10:00:56+08:00",
+  "generatedAt": "2026-12-04T11:07:17+08:00",
   "sourceOfficialDate": "2026-12-03",
   "factorDataDate": "2026-12-03",
   "slowMoneyFresh": true,
@@ -85,8 +85,8 @@
     "candidateCount": 15,
     "tierCounts": {
       "一级优先": 0,
-      "二级观察": 3,
-      "等竞价确认": 12
+      "二级观察": 1,
+      "等竞价确认": 14
     },
     "noteZh": "一级优先仍需竞价/开盘确认；若B1/B2尚未更新则不会给出一级优先。"
   },
@@ -95,7 +95,7 @@
       "code": "000158",
       "name": "常山北明",
       "sector": "昨日打二板以上表现",
-      "priorityScore": 91.43,
+      "priorityScore": 86.43,
       "tierZh": "等竞价确认",
       "memberships": [
         "B0",
@@ -109,10 +109,10 @@
       "marginScore": 93.33,
       "etfScore": null,
       "mainFlowPct": 13.29,
-      "mainlineStage": "CONFIRMING",
+      "mainlineStage": null,
       "chaseRisk": "HIGH",
       "previousChangePct": 9.99,
-      "reasonZh": "B13 双因子确认；基础/综合强度 82.4；主线确认中；两融评分 93",
+      "reasonZh": "B13 双因子确认；基础/综合强度 82.4；两融评分 93",
       "riskZh": "追高风险高；上一交易日已上涨9.99%",
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
@@ -190,52 +190,6 @@
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
-      "code": "002152",
-      "name": "广电运通",
-      "sector": "国资云概念",
-      "priorityScore": 69.57,
-      "tierZh": "二级观察",
-      "memberships": [
-        "B0",
-        "B3",
-        "B4"
-      ],
-      "baseScore": 73.27,
-      "slowCompositeScore": 64.57,
-      "marginScore": 14.67,
-      "etfScore": null,
-      "mainFlowPct": 20.31,
-      "mainlineStage": "CONFIRMING",
-      "chaseRisk": "MEDIUM",
-      "previousChangePct": 9.96,
-      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.6；主线确认中；两融评分 15",
-      "riskZh": "追高风险中；上一交易日已上涨9.96%；暂无双因子交叉确认",
-      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
-    },
-    {
-      "code": "300579",
-      "name": "数字认证",
-      "sector": "国资云概念",
-      "priorityScore": 69.08,
-      "tierZh": "二级观察",
-      "memberships": [
-        "B0",
-        "B3",
-        "B4"
-      ],
-      "baseScore": 79.06,
-      "slowCompositeScore": 64.08,
-      "marginScore": 31.33,
-      "etfScore": null,
-      "mainFlowPct": 9.92,
-      "mainlineStage": "CONFIRMING",
-      "chaseRisk": "MEDIUM",
-      "previousChangePct": 16.02,
-      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.1；主线确认中；两融评分 31",
-      "riskZh": "追高风险中；上一交易日已上涨16.02%；暂无双因子交叉确认",
-      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
-    },
-    {
       "code": "300077",
       "name": "国民技术",
       "sector": "网络安全",
@@ -302,6 +256,29 @@
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
+      "code": "002152",
+      "name": "广电运通",
+      "sector": "国资云概念",
+      "priorityScore": 59.57,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 73.27,
+      "slowCompositeScore": 64.57,
+      "marginScore": 14.67,
+      "etfScore": null,
+      "mainFlowPct": 20.31,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.96,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.6；两融评分 15",
+      "riskZh": "追高风险高；上一交易日已上涨9.96%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
       "code": "002642",
       "name": "荣联科技",
       "sector": "网络安全",
@@ -322,6 +299,29 @@
       "previousChangePct": 10.04,
       "reasonZh": "B3 单源/多源确认；基础/综合强度 64.3；ETF评分 46",
       "riskZh": "追高风险高；上一交易日已上涨10.04%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "300579",
+      "name": "数字认证",
+      "sector": "国资云概念",
+      "priorityScore": 59.08,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 79.06,
+      "slowCompositeScore": 64.08,
+      "marginScore": 31.33,
+      "etfScore": null,
+      "mainFlowPct": 9.92,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 16.02,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.1；两融评分 31",
+      "riskZh": "追高风险高；上一交易日已上涨16.02%；暂无双因子交叉确认",
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
