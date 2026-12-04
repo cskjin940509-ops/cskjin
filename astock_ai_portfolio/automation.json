@@ -7,17 +7,17 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261204-145104",
-  "lastRunAt": "2026-12-04T14:51:04+08:00",
-  "lastSuccessAt": "2026-12-04T14:51:04+08:00",
+  "cycleId": "20261204-150049",
+  "lastRunAt": "2026-12-04T15:00:49+08:00",
+  "lastSuccessAt": "2026-12-04T15:00:49+08:00",
   "lastTradeAt": "2026-12-04T14:21:01+08:00",
-  "status": "BLOCKED_STALE_RADAR",
-  "statusZh": "后台已运行，但雷达超过15分钟，禁止旧信号开仓；持仓保护已使用新行情独立检查",
+  "status": "OUTSIDE_SESSION",
+  "statusZh": "后台已运行；当前不在A股交易时段，仅更新净值与健康状态",
   "runSource": "local-validation",
-  "sessionOpen": true,
+  "sessionOpen": false,
   "radarCapturedAt": "2026-12-04T11:07:07+08:00",
   "radarFresh": false,
-  "radarAgeSeconds": 13437.3,
+  "radarAgeSeconds": 14022.7,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
@@ -42,11 +42,11 @@
     "batchExecutionV6": {
       "version": "v6.0-eight-batch-t1-limit-execution",
       "activatedAt": "2026-09-21T22:33:31+08:00",
-      "batchCount": 33,
-      "activeBatchCount": 8,
-      "pendingOrderCount": 38,
-      "pendingExitCount": 0,
-      "lastSignalDate": "2026-12-03",
+      "batchCount": 34,
+      "activeBatchCount": 9,
+      "pendingOrderCount": 55,
+      "pendingExitCount": 3,
+      "lastSignalDate": "2026-12-04",
       "pendingOrders": [
         {
           "batchId": "B0031-2026-11-30",
@@ -349,11 +349,36 @@
           "reasonZh": "实时成交容量或价格限制未通过"
         }
       ],
-      "pendingExits": [],
+      "pendingExits": [
+        {
+          "batchId": "B0026-2026-11-20",
+          "signalDate": "2026-12-04",
+          "code": "601398",
+          "qty": 47200,
+          "reasonCode": "FIFO_BATCH_EXPIRY",
+          "reasonZh": "第9个有效信号批次形成，T+1开盘轮出最老批次"
+        },
+        {
+          "batchId": "B0026-2026-11-20",
+          "signalDate": "2026-12-04",
+          "code": "601988",
+          "qty": 59200,
+          "reasonCode": "FIFO_BATCH_EXPIRY",
+          "reasonZh": "第9个有效信号批次形成，T+1开盘轮出最老批次"
+        },
+        {
+          "batchId": "B0026-2026-11-20",
+          "signalDate": "2026-12-04",
+          "code": "601318",
+          "qty": 8000,
+          "reasonCode": "FIFO_BATCH_EXPIRY",
+          "reasonZh": "第9个有效信号批次形成，T+1开盘轮出最老批次"
+        }
+      ],
       "rulesZh": "T日收盘冻结当天候选；T+1按T收盘98%低吸，未触及则收盘窗口兜底；8批FIFO轮动；涨停后次日开盘卖出。"
     },
-    "reasonCode": "T1_BATCH_ENTRY_PENDING",
-    "reasonZh": "30只2026-12-03收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
+    "reasonCode": "T1_BATCH_EXIT_PENDING",
+    "reasonZh": "3笔批次卖出待T+1或可成交行情执行",
     "entryBlocks": [
       "大盘或组合风险条件不允许新增买入"
     ],
