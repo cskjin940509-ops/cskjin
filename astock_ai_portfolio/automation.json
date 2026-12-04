@@ -7,22 +7,22 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261204-100027",
-  "lastRunAt": "2026-12-04T10:00:27+08:00",
-  "lastSuccessAt": "2026-12-04T10:00:27+08:00",
-  "lastTradeAt": "2026-12-04T09:55:35+08:00",
-  "status": "BLOCKED_STALE_RADAR",
-  "statusZh": "后台已运行，但雷达超过15分钟，禁止旧信号开仓；持仓保护已使用新行情独立检查",
+  "cycleId": "20261204-101532",
+  "lastRunAt": "2026-12-04T10:15:32+08:00",
+  "lastSuccessAt": "2026-12-04T10:15:32+08:00",
+  "lastTradeAt": "2026-12-04T10:09:19+08:00",
+  "status": "NO_ACTION",
+  "statusZh": "30只2026-12-03收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
   "runSource": "local-validation",
   "sessionOpen": true,
-  "radarCapturedAt": "2026-12-03T09:31:05+08:00",
-  "radarFresh": false,
-  "radarAgeSeconds": 88162.9,
+  "radarCapturedAt": "2026-12-04T10:01:13+08:00",
+  "radarFresh": true,
+  "radarAgeSeconds": 859.3,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
-  "ledgerDecisionCount": 522,
-  "positionCount": 3,
+  "ledgerDecisionCount": 523,
+  "positionCount": 4,
   "capitalCapacity": 20000000.0,
   "error": null,
   "knownIncident": {
@@ -44,40 +44,10 @@
       "activatedAt": "2026-09-21T22:33:31+08:00",
       "batchCount": 33,
       "activeBatchCount": 8,
-      "pendingOrderCount": 44,
+      "pendingOrderCount": 40,
       "pendingExitCount": 0,
       "lastSignalDate": "2026-12-03",
       "pendingOrders": [
-        {
-          "batchId": "B0030-2026-11-26",
-          "signalDate": "2026-11-26",
-          "code": "300274",
-          "name": "阳光电源",
-          "rank": 1,
-          "limitPrice": 69.9328,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价69.93"
-        },
-        {
-          "batchId": "B0030-2026-11-26",
-          "signalDate": "2026-11-26",
-          "code": "300408",
-          "name": "三环集团",
-          "rank": 2,
-          "limitPrice": 62.3084,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价62.31"
-        },
-        {
-          "batchId": "B0030-2026-11-26",
-          "signalDate": "2026-11-26",
-          "code": "000636",
-          "name": "风华高科",
-          "rank": 3,
-          "limitPrice": 26.2836,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价26.28"
-        },
         {
           "batchId": "B0031-2026-11-30",
           "signalDate": "2026-11-30",
@@ -105,8 +75,8 @@
           "name": "北大荒",
           "rank": 3,
           "limitPrice": 12.9458,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价12.95"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -115,8 +85,8 @@
           "name": "中粮科技",
           "rank": 4,
           "limitPrice": 4.5276,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价4.53"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -135,8 +105,8 @@
           "name": "中国人寿",
           "rank": 6,
           "limitPrice": 36.4266,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价36.43"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -155,8 +125,8 @@
           "name": "新华保险",
           "rank": 8,
           "limitPrice": 53.9686,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价53.97"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -175,8 +145,8 @@
           "name": "金龙鱼",
           "rank": 10,
           "limitPrice": 24.598,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价24.60"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0031-2026-11-30",
@@ -215,8 +185,8 @@
           "name": "有研新材",
           "rank": 1,
           "limitPrice": 43.2572,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价43.26"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -225,8 +195,8 @@
           "name": "烽火通信",
           "rank": 2,
           "limitPrice": 29.8508,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价29.85"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -235,8 +205,8 @@
           "name": "生益科技",
           "rank": 3,
           "limitPrice": 73.9116,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价73.91"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -245,8 +215,8 @@
           "name": "风华高科",
           "rank": 4,
           "limitPrice": 32.5556,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价32.56"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -255,8 +225,8 @@
           "name": "兆易创新",
           "rank": 5,
           "limitPrice": 240.737,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价240.74"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -265,8 +235,8 @@
           "name": "亨通光电",
           "rank": 6,
           "limitPrice": 41.3266,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价41.33"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -275,8 +245,8 @@
           "name": "顺灏股份",
           "rank": 7,
           "limitPrice": 10.0254,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -285,8 +255,8 @@
           "name": "东山精密",
           "rank": 8,
           "limitPrice": 87.0828,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价87.08"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -295,8 +265,8 @@
           "name": "永鼎股份",
           "rank": 9,
           "limitPrice": 22.9516,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价22.95"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -305,8 +275,8 @@
           "name": "长电科技",
           "rank": 10,
           "limitPrice": 58.0846,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价58.08"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -315,8 +285,8 @@
           "name": "深南电路",
           "rank": 11,
           "limitPrice": 242.942,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价242.94"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -325,18 +295,8 @@
           "name": "华工科技",
           "rank": 12,
           "limitPrice": 71.246,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
-        },
-        {
-          "batchId": "B0032-2026-12-01",
-          "signalDate": "2026-12-01",
-          "code": "002371",
-          "name": "北方华创",
-          "rank": 13,
-          "limitPrice": 567.1652,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价71.25"
         },
         {
           "batchId": "B0032-2026-12-01",
@@ -345,8 +305,48 @@
           "name": "五洲新春",
           "rank": 14,
           "limitPrice": 53.606,
-          "status": "WAIT_T_PLUS_ONE",
-          "reasonZh": "T日收盘候选已冻结，等待T+1低吸限价或收盘兜底"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
+        },
+        {
+          "batchId": "B0032-2026-12-01",
+          "signalDate": "2026-12-01",
+          "code": "603893",
+          "name": "瑞芯微",
+          "rank": 15,
+          "limitPrice": 238.14,
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
+        },
+        {
+          "batchId": "B0032-2026-12-01",
+          "signalDate": "2026-12-01",
+          "code": "002156",
+          "name": "通富微电",
+          "rank": 16,
+          "limitPrice": 43.3846,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价43.38"
+        },
+        {
+          "batchId": "B0032-2026-12-01",
+          "signalDate": "2026-12-01",
+          "code": "002747",
+          "name": "埃斯顿",
+          "rank": 17,
+          "limitPrice": 30.0664,
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
+        },
+        {
+          "batchId": "B0032-2026-12-01",
+          "signalDate": "2026-12-01",
+          "code": "001309",
+          "name": "德明利",
+          "rank": 18,
+          "limitPrice": 194.0302,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价194.03"
         }
       ],
       "pendingExits": [],
