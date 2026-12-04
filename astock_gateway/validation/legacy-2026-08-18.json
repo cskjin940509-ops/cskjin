@@ -17,28 +17,31 @@
       "000019": {
         "verified": true,
         "rawClose": 6.96,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "000716": {
         "verified": true,
         "rawClose": 5.81,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "000998": {
         "verified": true,
         "rawClose": 9.22,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002041": {
@@ -62,11 +65,10 @@
       "002385": {
         "verified": true,
         "rawClose": 3.38,
-        "maxRelDiff": 0.0,
+        "maxRelDiff": null,
         "reason": null,
         "providersWithRow": [
-          "腾讯",
-          "东方财富"
+          "腾讯"
         ]
       },
       "300189": {
@@ -142,9 +144,9 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 2,
     "total": 14,
-    "coveragePct": 0.0,
+    "coveragePct": 14.29,
     "cutoff": "2026-08-18",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
@@ -189,12 +191,20 @@
         "error": "RemoteDisconnected"
       },
       "600354": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.3016759776536313,
+        "r60": 0.2459893048128341,
+        "mta": "日周月共振"
       },
       "600598": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-18",
+        "r20": 0.16637781629116133,
+        "r60": -0.07427785419532318,
+        "mta": "双周期共振"
       },
       "600737": {
         "available": false,
@@ -244,5 +254,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-05T00:18:31+08:00"
+  "auditedAt": "2026-12-05T00:50:47+08:00"
 }
