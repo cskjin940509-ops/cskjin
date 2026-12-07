@@ -837,156 +837,12 @@
       ]
     }
   ],
-  "setupCandidates": [
-    {
-      "code": "601658",
-      "name": "邮储银行",
-      "sector": "国有大型银行Ⅲ",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "买入候选",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 82.2,
-        "historical": {
-          "samples": 25,
-          "win5D": 0.6,
-          "avg5D": 0.0066,
-          "avgMFE5D": 0.0242,
-          "avgMAE5D": -0.0201
-        }
-      },
-      "quote": {
-        "price": 5.87,
-        "changePct": -0.34,
-        "open": 5.88,
-        "high": 5.9,
-        "low": 5.82,
-        "dayLowToHighPct": 1.37,
-        "quoteTime": "20261207161449"
-      },
-      "entryZone": [
-        5.804,
-        5.922
-      ],
-      "triggerPrice": 5.863,
-      "stopLoss": 5.69,
-      "takeProfit1": 6.122,
-      "takeProfit2": 6.295,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 5.690",
-      "reasons": [
-        "趋势回踩",
-        "形态分 82",
-        "距MA20 +0.59 ATR",
-        "主力资金占比 +5.92%"
-      ]
-    },
-    {
-      "code": "000651",
-      "name": "格力电器",
-      "sector": "白色家电",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "等待触发",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 76.3,
-        "historical": {
-          "samples": 14,
-          "win5D": 0.2857,
-          "avg5D": -0.0029,
-          "avgMFE5D": 0.0144,
-          "avgMAE5D": -0.0223
-        }
-      },
-      "quote": {
-        "price": 40.98,
-        "changePct": 0.94,
-        "open": 40.4,
-        "high": 41.0,
-        "low": 40.23,
-        "dayLowToHighPct": 1.91,
-        "quoteTime": "20261207161445"
-      },
-      "entryZone": [
-        40.127,
-        40.749
-      ],
-      "triggerPrice": 40.346,
-      "stopLoss": 39.54,
-      "takeProfit1": 41.785,
-      "takeProfit2": 42.683,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 39.540",
-      "reasons": [
-        "趋势回踩",
-        "形态分 76",
-        "距MA20 +1.16 ATR",
-        "主力资金占比 +6.38%"
-      ]
-    },
-    {
-      "code": "600690",
-      "name": "海尔智家",
-      "sector": "白色家电",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "等待触发",
-      "setup": {
-        "type": "BREAKOUT_READY",
-        "label": "临界突破",
-        "score": 73.8,
-        "historical": {
-          "samples": 0
-        }
-      },
-      "quote": {
-        "price": 22.8,
-        "changePct": 1.97,
-        "open": 22.36,
-        "high": 22.8,
-        "low": 22.1,
-        "dayLowToHighPct": 3.17,
-        "quoteTime": "20261207161458"
-      },
-      "entryZone": [
-        23.004,
-        23.306
-      ],
-      "triggerPrice": 23.19,
-      "stopLoss": 22.744,
-      "takeProfit1": 23.772,
-      "takeProfit2": 24.184,
-      "riskReward1": 1.5,
-      "preferredWindow": "触发价出现后再评估",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 22.744",
-      "reasons": [
-        "临界突破",
-        "形态分 74",
-        "距MA20 +1.33 ATR",
-        "主力资金占比 +8.86%"
-      ]
-    }
-  ],
+  "setupCandidates": [],
   "summary": {
     "official": 18,
     "officialBuy": 2,
     "officialWatch": 3,
-    "expandedSetupCandidates": 3
+    "expandedSetupCandidates": 0
   },
   "rules": {
     "entry": "只在形态+价格区间同时满足时给“买入候选”；过度延伸、破位或接近涨停默认不追。",
@@ -999,5 +855,9 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ]
+  ],
+  "marketSetupScan": {
+    "state": "skipped",
+    "reason": "official-has-live-buy"
+  }
 }
