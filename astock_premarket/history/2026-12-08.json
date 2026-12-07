@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "version": "v1.0-premarket-prediction-point-in-time",
+  "state": "ready",
+  "targetDate": "2026-12-08",
+  "generatedAt": "2026-12-07T16:32:49+08:00",
+  "sourceOfficialDate": "2026-12-04",
+  "factorDataDate": "2026-12-04",
+  "slowMoneyFresh": true,
+  "auctionDataUsed": false,
+  "continuousMarketDataUsed": false,
+  "pointInTimeCutoffZh": "只使用目标交易日开盘前已发布数据；不读取目标日09:15之后的集合竞价或连续竞价行情。",
+  "roleZh": "开盘前提前预测池；不是正式买入池，也不会改写Official、盘中雷达或智能实盘账本。",
+  "sourceAvailability": {
+    "Official": "可用：2026-12-04 Official",
+    "B1两融": "可用：数据日 2026-12-04",
+    "B2 ETF": "可用：数据日 2026-12-04",
+    "B3主力": "使用 2026-12-04 Official 冻结主力资金口径",
+    "历史形态": "只作风险背景，不直接当作买入概率"
+  },
+  "pools": {
+    "B0": [
+      "600839",
+      "601939",
+      "601288",
+      "000536",
+      "600198",
+      "601398",
+      "601988",
+      "000521",
+      "002642",
+      "601328"
+    ],
+    "B1": [
+      "000158",
+      "688030",
+      "000536",
+      "600198",
+      "600839"
+    ],
+    "B2": [],
+    "B3": [
+      "600839",
+      "000521",
+      "600198",
+      "603232",
+      "000536",
+      "601288",
+      "601939",
+      "601988",
+      "600336",
+      "000333"
+    ],
+    "B4": [
+      "600839",
+      "600198",
+      "000536",
+      "603232",
+      "000521",
+      "601288",
+      "000158",
+      "601939",
+      "600336",
+      "601988"
+    ],
+    "B12": [],
+    "B13": [
+      "000536",
+      "600198",
+      "600839"
+    ],
+    "B23": []
+  },
+  "historyContext": {
+    "updatedAt": "2026-12-05T01:25:34+08:00",
+    "liveSampleConfidenceZh": "高",
+    "liveEdgeStateZh": "样本不足",
+    "liveEdgeReasonZh": "5日成熟样本不足，暂不对历史优势强弱下结论。",
+    "reconstructionRecentTrendZh": "相对稳定",
+    "reconstructionAdviceZh": "历史重建只用于研究/校准；真实交易权重仍以持续样本外验证为准。",
+    "policyZh": "历史形态只作风险背景，不把历史重建收益直接写成买入概率或实盘权重。"
+  },
+  "summary": {
+    "candidateCount": 15,
+    "tierCounts": {
+      "一级优先": 0,
+      "二级观察": 1,
+      "等竞价确认": 14
+    },
+    "noteZh": "一级优先仍需竞价/开盘确认；若B1/B2尚未更新则不会给出一级优先。"
+  },
+  "candidates": [
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "sector": "彩电",
+      "priorityScore": 76.99,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "baseScore": 71.67,
+      "slowCompositeScore": 68.99,
+      "marginScore": 56.25,
+      "etfScore": null,
+      "mainFlowPct": 19.38,
+      "mainlineStage": "EMERGING",
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.97,
+      "reasonZh": "B13 双因子确认；基础/综合强度 69.0；主线潜在形成；两融评分 56",
+      "riskZh": "追高风险高；上一交易日已上涨9.97%",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 69.25,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "baseScore": 59.85,
+      "slowCompositeScore": 65.25,
+      "marginScore": 78.12,
+      "etfScore": null,
+      "mainFlowPct": 17.5,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.03,
+      "reasonZh": "B13 双因子确认；基础/综合强度 65.2；两融评分 78",
+      "riskZh": "追高风险高；上一交易日已上涨10.03%",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "000536",
+      "name": "华映科技",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 67.78,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "baseScore": 60.79,
+      "slowCompositeScore": 63.78,
+      "marginScore": 80.0,
+      "etfScore": null,
+      "mainFlowPct": 7.84,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.97,
+      "reasonZh": "B13 双因子确认；基础/综合强度 63.8；两融评分 80",
+      "riskZh": "追高风险高；上一交易日已上涨9.97%",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "sector": "国有大型银行Ⅲ",
+      "priorityScore": 67.14,
+      "tierZh": "二级观察",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 62.01,
+      "slowCompositeScore": 52.14,
+      "marginScore": 30.0,
+      "etfScore": 25.71,
+      "mainFlowPct": 7.55,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 1.7,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 52.1；主线确认中；两融评分 30；ETF评分 26",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "sector": "国有大型银行Ⅲ",
+      "priorityScore": 65.63,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 64.18,
+      "slowCompositeScore": 50.63,
+      "marginScore": 27.5,
+      "etfScore": 25.71,
+      "mainFlowPct": 6.07,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 3.14,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 50.6；主线确认中；两融评分 28；ETF评分 26",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "sector": "国有大型银行Ⅲ",
+      "priorityScore": 64.97,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 58.95,
+      "slowCompositeScore": 49.97,
+      "marginScore": 33.12,
+      "etfScore": 25.71,
+      "mainFlowPct": 6.97,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 1.39,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 50.0；主线确认中；两融评分 33；ETF评分 26",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "600336",
+      "name": "澳柯玛",
+      "sector": "白色家电",
+      "priorityScore": 63.11,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B3",
+        "B4"
+      ],
+      "baseScore": 46.1,
+      "slowCompositeScore": 50.11,
+      "marginScore": 35.62,
+      "etfScore": 44.76,
+      "mainFlowPct": 8.29,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 0.19,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 50.1；主线确认中；两融评分 36；ETF评分 45",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "sector": "白色家电",
+      "priorityScore": 60.48,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B3"
+      ],
+      "baseScore": 56.32,
+      "slowCompositeScore": 49.48,
+      "marginScore": 34.38,
+      "etfScore": 44.76,
+      "mainFlowPct": 3.07,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 3.58,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 49.5；主线确认中；两融评分 34；ETF评分 45",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "000521",
+      "name": "长虹美菱",
+      "sector": "白色家电",
+      "priorityScore": 59.93,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 58.36,
+      "slowCompositeScore": 59.93,
+      "marginScore": 30.62,
+      "etfScore": 44.76,
+      "mainFlowPct": 60.22,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "HIGH",
+      "previousChangePct": 10.09,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 59.9；主线确认中；两融评分 31；ETF评分 45",
+      "riskZh": "追高风险高；上一交易日已上涨10.09%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "sector": "国有大型银行Ⅲ",
+      "priorityScore": 56.27,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0"
+      ],
+      "baseScore": 59.06,
+      "slowCompositeScore": 47.27,
+      "marginScore": 44.38,
+      "etfScore": 25.71,
+      "mainFlowPct": 0.67,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 0.88,
+      "reasonZh": "基础/综合强度 47.3；主线确认中；两融评分 44；ETF评分 26",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 54.48,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B3",
+        "B4"
+      ],
+      "baseScore": 56.29,
+      "slowCompositeScore": 61.48,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": 51.32,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.99,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 61.5",
+      "riskZh": "追高风险高；上一交易日已上涨9.99%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "sector": "国有大型银行Ⅲ",
+      "priorityScore": 54.38,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0"
+      ],
+      "baseScore": 57.0,
+      "slowCompositeScore": 45.38,
+      "marginScore": 31.25,
+      "etfScore": 25.71,
+      "mainFlowPct": 2.79,
+      "mainlineStage": "CONFIRMING",
+      "chaseRisk": "LOW",
+      "previousChangePct": 0.67,
+      "reasonZh": "基础/综合强度 45.4；主线确认中；两融评分 31；ETF评分 26",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "688030",
+      "name": "山石网科",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 53.47,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B1"
+      ],
+      "baseScore": 42.98,
+      "slowCompositeScore": 46.47,
+      "marginScore": 90.62,
+      "etfScore": null,
+      "mainFlowPct": -3.9,
+      "mainlineStage": null,
+      "chaseRisk": "LOW",
+      "previousChangePct": -1.18,
+      "reasonZh": "B1 单源/多源确认；基础/综合强度 46.5；两融评分 91",
+      "riskZh": "暂无双因子交叉确认",
+      "auctionConfirmZh": "竞价不明显转弱即可继续观察；9:30后交给盘中雷达和智能实盘重新评分。"
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 45.83,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B1",
+        "B4"
+      ],
+      "baseScore": 54.8,
+      "slowCompositeScore": 51.83,
+      "marginScore": 94.38,
+      "etfScore": null,
+      "mainFlowPct": -4.98,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 8.18,
+      "reasonZh": "B1 单源/多源确认；基础/综合强度 51.8；两融评分 94",
+      "riskZh": "追高风险高；上一交易日已上涨8.18%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "sector": "昨日连板_含一字",
+      "priorityScore": 38.96,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0"
+      ],
+      "baseScore": 57.69,
+      "slowCompositeScore": 49.96,
+      "marginScore": null,
+      "etfScore": null,
+      "mainFlowPct": -2.38,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.29,
+      "reasonZh": "基础/综合强度 50.0",
+      "riskZh": "追高风险高；上一交易日已上涨9.29%；暂无双因子交叉确认",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    }
+  ]
+}
