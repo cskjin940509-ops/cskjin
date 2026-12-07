@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "version": "v2.9-dynamic-pattern-lab-2",
-  "updatedAt": "2026-12-08T04:47:00+08:00",
+  "updatedAt": "2026-12-08T05:04:15+08:00",
   "sourcePolicyZh": "真实冻结样本用于样本外验证；历史重建样本独立展示，仅用于研究/校准。两者不合并样本数、不合并收益、不共享可信度评级。",
   "overall": {
     "sampleCount": 542,
@@ -13,8 +13,8 @@
         "meanReturn": 0.00173637,
         "medianReturn": -0.001071,
         "hitRate": 0.46678967,
-        "meanAlpha": 0.00212799,
-        "medianAlpha": -0.000723,
+        "meanAlpha": 0.00197057,
+        "medianAlpha": -0.000947,
         "p10": -0.0513273,
         "p25": -0.022456,
         "p75": 0.02485925,
@@ -34,8 +34,8 @@
         "meanReturn": -0.01216,
         "medianReturn": -0.015544,
         "hitRate": 0.43083004,
-        "meanAlpha": -0.00373085,
-        "medianAlpha": -0.0108655,
+        "meanAlpha": -0.00389991,
+        "medianAlpha": -0.010969,
         "p10": -0.1340375,
         "p25": -0.077959,
         "p75": 0.04082575,
@@ -133,7 +133,7 @@
     "full": {
       "requestedSamples": 542,
       "actualSamples": 542,
-      "fiveDayMedianAlpha": -0.0108655,
+      "fiveDayMedianAlpha": -0.010969,
       "fiveDayMedianReturn": -0.015544,
       "fiveDayHitRate": 0.43083004,
       "fiveDayMembers": 506
@@ -149,7 +149,7 @@
     "recent60": {
       "requestedSamples": 60,
       "actualSamples": 60,
-      "fiveDayMedianAlpha": 0.031822,
+      "fiveDayMedianAlpha": 0.024527,
       "fiveDayMedianReturn": 0.020447,
       "fiveDayHitRate": 0.56,
       "fiveDayMembers": 25
@@ -158,21 +158,21 @@
       "all": {
         "sampleCount": 542,
         "fiveDayMembers": 506,
-        "fiveDayMedianAlpha": -0.0108655,
+        "fiveDayMedianAlpha": -0.010969,
         "fiveDayMedianReturn": -0.015544,
         "fiveDayHitRate": 0.43083004
       },
       "recentOneYear": {
         "sampleCount": 542,
         "fiveDayMembers": 506,
-        "fiveDayMedianAlpha": -0.0108655,
+        "fiveDayMedianAlpha": -0.010969,
         "fiveDayMedianReturn": -0.015544,
         "fiveDayHitRate": 0.43083004
       },
       "recentThreeMonths": {
         "sampleCount": 412,
         "fiveDayMembers": 377,
-        "fiveDayMedianAlpha": -0.0166,
+        "fiveDayMedianAlpha": -0.016661,
         "fiveDayMedianReturn": -0.018192,
         "fiveDayHitRate": 0.42440318
       }
@@ -1007,14 +1007,14 @@
       {
         "date": "2026-11-27",
         "windowSamples": 20,
-        "medianAlpha": 0.0442105,
+        "medianAlpha": 0.037286,
         "medianReturn": 0.0328355,
         "hitRate": 0.65
       },
       {
         "date": "2026-11-27",
         "windowSamples": 20,
-        "medianAlpha": 0.0368905,
+        "medianAlpha": 0.036495,
         "medianReturn": 0.0255155,
         "hitRate": 0.65
       }
@@ -1203,14 +1203,14 @@
       "day": 1,
       "meanReturn": 0.00173637,
       "medianReturn": -0.001071,
-      "meanAlpha": 0.00212799,
+      "meanAlpha": 0.00197057,
       "members": 542
     },
     {
       "day": 5,
       "meanReturn": -0.01216,
       "medianReturn": -0.015544,
-      "meanAlpha": -0.00373085,
+      "meanAlpha": -0.00389991,
       "members": 506
     },
     {
@@ -3546,7 +3546,7 @@
         "sampleCount": 511,
         "confidenceZh": "高",
         "fiveDayMedianReturn": -0.0099885,
-        "fiveDayMedianAlpha": -0.0092425,
+        "fiveDayMedianAlpha": -0.009385,
         "fiveDayHitRate": 0.45378151,
         "fiveDayMembers": 476
       },
@@ -3598,15 +3598,6 @@
         "fiveDayMembers": 159
       },
       {
-        "name": "B0",
-        "sampleCount": 33,
-        "confidenceZh": "中低",
-        "fiveDayMedianReturn": -0.007977,
-        "fiveDayMedianAlpha": -0.004955,
-        "fiveDayHitRate": 0.4137931,
-        "fiveDayMembers": 29
-      },
-      {
         "name": "B3",
         "sampleCount": 58,
         "confidenceZh": "中低",
@@ -3614,6 +3605,15 @@
         "fiveDayMedianAlpha": -0.013402,
         "fiveDayHitRate": 0.42592593,
         "fiveDayMembers": 54
+      },
+      {
+        "name": "B0",
+        "sampleCount": 33,
+        "confidenceZh": "中低",
+        "fiveDayMedianReturn": -0.007977,
+        "fiveDayMedianAlpha": -0.0171075,
+        "fiveDayHitRate": 0.4137931,
+        "fiveDayMembers": 29
       },
       {
         "name": "B0/B3",
