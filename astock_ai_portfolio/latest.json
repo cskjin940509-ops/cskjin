@@ -4,7 +4,7 @@
   "mode": "A股原选股池 · T+1八批轮动模拟执行",
   "simulated": true,
   "disclaimerZh": "这是按真实时点数据生成的模拟影子组合，不会向券商发送订单，也不代表收益保证。",
-  "updatedAt": "2026-12-08T00:45:31+08:00",
+  "updatedAt": "2026-12-08T04:30:04+08:00",
   "radarCapturedAt": "2026-12-04T13:41:44+08:00",
   "radarStatus": "RadarLive",
   "summary": {
@@ -22879,6 +22879,20 @@
       "cumulativeNav": 1.02938702,
       "cumulativeReturnPct": 2.9387,
       "radarCapturedAt": "2026-12-04T13:41:44+08:00"
+    },
+    {
+      "timestamp": "2026-12-08T04:30:04+08:00",
+      "date": "2026-12-08",
+      "time": "04:30:04",
+      "nav": 19909876.18,
+      "cash": 19555006.18,
+      "marketValue": 354870.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.02938702,
+      "cumulativeNav": 1.02938702,
+      "cumulativeReturnPct": 2.9387,
+      "radarCapturedAt": "2026-12-04T13:41:44+08:00"
     }
   ],
   "performanceReport": {
@@ -24525,7 +24539,7 @@
       "periodReturnPct": 0.0,
       "observationGapBusinessDays": 0,
       "coverageStatus": "COMPLETE",
-      "pointCount": 1
+      "pointCount": 2
     }
   ],
   "selection45": {
@@ -24550,7 +24564,7 @@
       "cap": 0.017823817526121853,
       "allowNew": false,
       "date": "2026-12-08",
-      "asOf": "2026-12-08T00:45:31+08:00",
+      "asOf": "2026-12-08T04:30:04+08:00",
       "dailyUnitReturnPct": null,
       "confirmedCloseDrawdownPct": -2.937423475482448,
       "dailyRiskDataReady": false,
@@ -28003,7 +28017,7 @@
   "strategyResearch": {
     "schemaVersion": 1,
     "version": "v4.6-forward-evidence",
-    "updatedAt": "2026-12-08T00:45:31.883246+08:00",
+    "updatedAt": "2026-12-08T04:30:04.859946+08:00",
     "activatedAt": "2026-09-22T12:51:40.766400+08:00",
     "objectiveZh": "提前发现潜力，优化买入与退出，最后验证做T增益；以扣费超额收益和回撤衡量。",
     "productionStatusZh": "生产策略正常运行；新版研究样本独立累计，不阻断选股、仓位或模拟交易。",
@@ -28100,7 +28114,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-08T00:45:31.883246+08:00",
+        "checkedAt": "2026-12-08T04:30:04.859946+08:00",
         "reasonZh": "仅统计本次启用后的完整成员样本；不等于2017年至今历史覆盖审计。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -28110,7 +28124,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-08T00:45:31.883246+08:00",
+        "checkedAt": "2026-12-08T04:30:04.859946+08:00",
         "reasonZh": "使用首次观察时保存的成员；后续不以今天成员替换。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -28120,7 +28134,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-08T00:45:31.883246+08:00",
+        "checkedAt": "2026-12-08T04:30:04.859946+08:00",
         "reasonZh": "两融/ETF必须具备真实availableAt且不晚于决策；仅写T+1不能通过。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -28130,7 +28144,7 @@
         "status": "PENDING_REVIEW",
         "completed": 0,
         "total": 60,
-        "checkedAt": "2026-12-08T00:45:31.883246+08:00",
+        "checkedAt": "2026-12-08T04:30:04.859946+08:00",
         "reasonZh": "按信号日汇总，重叠窗口仍相关；需补除权、可成交成本、全市场基准与独立样本外验证。",
         "evidencePath": "astock_ai_portfolio/state.json#research46"
       },
@@ -28140,7 +28154,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-08T00:45:31.883246+08:00",
+        "checkedAt": "2026-12-08T04:30:04.859946+08:00",
         "reasonZh": "校验首次冻结内容哈希；仅证明未改写，不等于策略有效。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       }
@@ -28493,9 +28507,9 @@
     "appRequired": false,
     "engineLocation": "GitHub Actions云端定时任务",
     "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-    "cycleId": "47870035239-1",
-    "lastRunAt": "2026-12-08T00:45:31+08:00",
-    "lastSuccessAt": "2026-12-08T00:45:31+08:00",
+    "cycleId": "47911728297-1",
+    "lastRunAt": "2026-12-08T04:30:04+08:00",
+    "lastSuccessAt": "2026-12-08T04:30:04+08:00",
     "lastTradeAt": "2026-09-14T09:43:12+08:00",
     "status": "OUTSIDE_SESSION",
     "statusZh": "后台已运行；当前不在A股交易时段，仅更新净值与健康状态",
@@ -28503,7 +28517,7 @@
     "sessionOpen": false,
     "radarCapturedAt": "2026-12-04T13:41:44+08:00",
     "radarFresh": false,
-    "radarAgeSeconds": 299027.8,
+    "radarAgeSeconds": 312500.8,
     "actionsThisCycle": 0,
     "buyActionsThisCycle": 0,
     "sellActionsThisCycle": 0,
@@ -29449,7 +29463,7 @@
   "capitalMigrationThisCycle": null,
   "dataFreshness": {
     "radarFresh": false,
-    "radarAgeSeconds": 299027.8,
+    "radarAgeSeconds": 312500.8,
     "maxAllowedAgeSeconds": 900
   }
 }
