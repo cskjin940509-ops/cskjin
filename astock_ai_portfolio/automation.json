@@ -7,22 +7,22 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261208-094527",
-  "lastRunAt": "2026-12-08T09:45:27+08:00",
-  "lastSuccessAt": "2026-12-08T09:45:27+08:00",
-  "lastTradeAt": "2026-12-08T09:40:29+08:00",
+  "cycleId": "20261208-100041",
+  "lastRunAt": "2026-12-08T10:00:41+08:00",
+  "lastSuccessAt": "2026-12-08T10:00:41+08:00",
+  "lastTradeAt": "2026-12-08T09:52:16+08:00",
   "status": "NO_ACTION",
   "statusZh": "30只2026-12-07收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
   "runSource": "local-validation",
   "sessionOpen": true,
-  "radarCapturedAt": "2026-12-08T09:41:05+08:00",
+  "radarCapturedAt": "2026-12-08T09:46:03+08:00",
   "radarFresh": true,
-  "radarAgeSeconds": 262.5,
+  "radarAgeSeconds": 878.3,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
-  "ledgerDecisionCount": 583,
-  "positionCount": 15,
+  "ledgerDecisionCount": 586,
+  "positionCount": 17,
   "capitalCapacity": 20000000.0,
   "error": null,
   "knownIncident": {
@@ -44,7 +44,7 @@
       "activatedAt": "2026-09-21T22:33:31+08:00",
       "batchCount": 35,
       "activeBatchCount": 8,
-      "pendingOrderCount": 68,
+      "pendingOrderCount": 66,
       "pendingExitCount": 0,
       "lastSignalDate": "2026-12-07",
       "pendingOrders": [
@@ -285,8 +285,8 @@
           "name": "澳柯玛",
           "rank": 2,
           "limitPrice": 5.0666,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_BUDGET",
+          "reasonZh": "批次、个股、板块或总仓位剩余额度不足1万元"
         },
         {
           "batchId": "B0034-2026-12-04",
@@ -295,18 +295,8 @@
           "name": "珠免集团",
           "rank": 3,
           "limitPrice": 4.8314,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0034-2026-12-04",
-          "signalDate": "2026-12-04",
-          "code": "002696",
-          "name": "百洋股份",
-          "rank": 5,
-          "limitPrice": 6.8012,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_BUDGET",
+          "reasonZh": "批次、个股、板块或总仓位剩余额度不足1万元"
         },
         {
           "batchId": "B0034-2026-12-04",
@@ -317,16 +307,6 @@
           "limitPrice": 3.0184,
           "status": "WAIT_LIMIT_PRICE",
           "reasonZh": "等待触及低吸限价3.02"
-        },
-        {
-          "batchId": "B0034-2026-12-04",
-          "signalDate": "2026-12-04",
-          "code": "000798",
-          "name": "中水渔业",
-          "rank": 8,
-          "limitPrice": 8.8102,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0034-2026-12-04",
@@ -345,8 +325,28 @@
           "name": "兆驰股份",
           "rank": 12,
           "limitPrice": 6.5072,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_BUDGET",
+          "reasonZh": "批次、个股、板块或总仓位剩余额度不足1万元"
+        },
+        {
+          "batchId": "B0034-2026-12-04",
+          "signalDate": "2026-12-04",
+          "code": "600467",
+          "name": "好当家",
+          "rank": 13,
+          "limitPrice": 3.479,
+          "status": "WAIT_BUDGET",
+          "reasonZh": "批次、个股、板块或总仓位剩余额度不足1万元"
+        },
+        {
+          "batchId": "B0034-2026-12-04",
+          "signalDate": "2026-12-04",
+          "code": "002668",
+          "name": "TCL智家",
+          "rank": 14,
+          "limitPrice": 9.2218,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价9.22"
         }
       ],
       "pendingExits": [],
