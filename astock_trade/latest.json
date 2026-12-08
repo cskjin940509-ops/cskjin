@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T19:38:47+08:00",
-  "phase": "LIVE",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T00:04:44+08:00",
+  "phase": "PREOPEN",
   "officialDate": "2026-12-04",
   "officialPlans": [
     {
@@ -14,17 +14,17 @@
       "poolTags": [
         "B3"
       ],
-      "action": "等待触发",
+      "action": "盘前观察",
       "setup": {
         "type": "TREND_PULLBACK",
         "label": "趋势回踩",
-        "score": 79.7,
+        "score": 80.3,
         "historical": {
-          "samples": 23,
-          "win5D": 0.3043,
-          "avg5D": -0.0039,
-          "avgMFE5D": 0.0217,
-          "avgMAE5D": -0.029
+          "samples": 24,
+          "win5D": 0.3333,
+          "avg5D": -0.003,
+          "avgMFE5D": 0.0219,
+          "avgMAE5D": -0.0289
         }
       },
       "quote": {
@@ -37,22 +37,22 @@
         "quoteTime": "20261208161457"
       },
       "entryZone": [
-        92.124,
-        93.82
+        92.358,
+        93.716
       ],
-      "triggerPrice": 92.891,
-      "stopLoss": 90.319,
-      "takeProfit1": 96.951,
-      "takeProfit2": 99.603,
+      "triggerPrice": 92.788,
+      "stopLoss": 90.514,
+      "takeProfit1": 96.821,
+      "takeProfit2": 99.343,
       "riskReward1": 1.5,
       "preferredWindow": "09:40-11:00 / 13:15-14:45",
       "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
       "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 90.319",
+      "invalidation": "收盘/有效价格跌破 90.514",
       "reasons": [
         "趋势回踩",
         "形态分 80",
-        "距MA20 +0.26 ATR",
+        "距MA20 +0.16 ATR",
         "主力资金占比 +3.07%"
       ]
     },
@@ -69,7 +69,7 @@
         "B4",
         "B13"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -86,7 +86,7 @@
         "quoteTime": "20261208161430"
       },
       "entryZone": null,
-      "triggerPrice": 4.829,
+      "triggerPrice": 4.989,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -98,7 +98,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 51",
-        "距MA20 +3.38 ATR",
+        "距MA20 +3.18 ATR",
         "主力资金占比 +60.22%",
         "接近涨停，按追高风险处理"
       ]
@@ -113,7 +113,7 @@
         "B3",
         "B4"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -130,7 +130,7 @@
         "quoteTime": "20261208161500"
       },
       "entryZone": null,
-      "triggerPrice": 15.119,
+      "triggerPrice": 16.111,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -142,7 +142,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 51",
-        "距MA20 +7.07 ATR",
+        "距MA20 +6.04 ATR",
         "主力资金占比 +51.32%"
       ]
     },
@@ -155,7 +155,7 @@
       "poolTags": [
         "B3"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -172,7 +172,7 @@
         "quoteTime": "20261208161459"
       },
       "entryZone": null,
-      "triggerPrice": 5.078,
+      "triggerPrice": 5.1,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -184,52 +184,8 @@
       "reasons": [
         "暂无可买形态",
         "形态分 51",
-        "距MA20 -0.06 ATR",
+        "距MA20 +0.01 ATR",
         "主力资金占比 +8.29%"
-      ]
-    },
-    {
-      "code": "601288",
-      "name": "农业银行",
-      "sector": "国有大型银行Ⅲ",
-      "official": true,
-      "tailCore": false,
-      "poolTags": [
-        "B0",
-        "B3",
-        "B4"
-      ],
-      "action": "不建议买",
-      "setup": {
-        "type": "NONE",
-        "label": "暂无可买形态",
-        "score": 50.5,
-        "historical": {}
-      },
-      "quote": {
-        "price": 7.47,
-        "changePct": -2.35,
-        "open": 7.64,
-        "high": 7.67,
-        "low": 7.43,
-        "dayLowToHighPct": 3.23,
-        "quoteTime": "20261208161443"
-      },
-      "entryZone": null,
-      "triggerPrice": 7.786,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward1": null,
-      "preferredWindow": "触发价出现后再评估",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "未形成可执行入场，不设交易止损",
-      "reasons": [
-        "暂无可买形态",
-        "形态分 51",
-        "距MA20 -0.86 ATR",
-        "主力资金占比 +7.55%"
       ]
     },
     {
@@ -243,7 +199,7 @@
         "B3",
         "B4"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -260,7 +216,7 @@
         "quoteTime": "20261208161455"
       },
       "entryZone": null,
-      "triggerPrice": 7.33,
+      "triggerPrice": 7.293,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -272,7 +228,7 @@
       "reasons": [
         "暂无可买形态",
         "形态分 50",
-        "距MA20 -0.74 ATR",
+        "距MA20 -0.76 ATR",
         "主力资金占比 +6.97%"
       ]
     },
@@ -289,7 +245,7 @@
         "B4",
         "B13"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -306,7 +262,7 @@
         "quoteTime": "20261208161454"
       },
       "entryZone": null,
-      "triggerPrice": 12.386,
+      "triggerPrice": 12.347,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -318,7 +274,7 @@
       "reasons": [
         "暂无可买形态",
         "形态分 50",
-        "距MA20 -0.77 ATR",
+        "距MA20 -0.76 ATR",
         "主力资金占比 +6.07%"
       ]
     },
@@ -333,7 +289,7 @@
         "B3",
         "B4"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -350,7 +306,7 @@
         "quoteTime": "20261208161453"
       },
       "entryZone": null,
-      "triggerPrice": 7.157,
+      "triggerPrice": 7.529,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -362,7 +318,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 50",
-        "距MA20 +4.96 ATR",
+        "距MA20 +4.34 ATR",
         "主力资金占比 +19.38%"
       ]
     },
@@ -375,7 +331,7 @@
       "poolTags": [
         "B0"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -392,7 +348,7 @@
         "quoteTime": "20261208161433"
       },
       "entryZone": null,
-      "triggerPrice": 8.979,
+      "triggerPrice": 8.957,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -404,7 +360,7 @@
       "reasons": [
         "暂无可买形态",
         "形态分 50",
-        "距MA20 -0.25 ATR",
+        "距MA20 -0.30 ATR",
         "主力资金占比 +2.79%"
       ]
     },
@@ -421,7 +377,7 @@
         "B4",
         "B13"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -438,7 +394,7 @@
         "quoteTime": "20261208161454"
       },
       "entryZone": null,
-      "triggerPrice": 6.539,
+      "triggerPrice": 6.711,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -450,7 +406,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 50",
-        "距MA20 +2.84 ATR",
+        "距MA20 +2.43 ATR",
         "主力资金占比 +17.50%"
       ]
     },
@@ -465,7 +421,7 @@
         "B1",
         "B4"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -482,7 +438,7 @@
         "quoteTime": "20261208161441"
       },
       "entryZone": null,
-      "triggerPrice": 9.121,
+      "triggerPrice": 9.089,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -494,8 +450,50 @@
       "reasons": [
         "暂无可买形态",
         "形态分 49",
-        "距MA20 -0.56 ATR",
+        "距MA20 -0.60 ATR",
         "主力资金占比 +0.67%"
+      ]
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "sector": "昨日连板_含一字",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "盘前观察",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 48.2,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.19,
+        "changePct": -10.01,
+        "open": 7.5,
+        "high": 7.6,
+        "low": 7.19,
+        "dayLowToHighPct": 5.7,
+        "quoteTime": "20261208161445"
+      },
+      "entryZone": null,
+      "triggerPrice": 6.577,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 +2.09 ATR",
+        "主力资金占比 -3.83%"
       ]
     },
     {
@@ -507,7 +505,7 @@
       "poolTags": [
         "B1"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "NONE",
         "label": "暂无可买形态",
@@ -524,7 +522,7 @@
         "quoteTime": "20261208161451"
       },
       "entryZone": null,
-      "triggerPrice": 25.785,
+      "triggerPrice": 26.085,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -536,7 +534,7 @@
       "reasons": [
         "暂无可买形态",
         "形态分 48",
-        "距MA20 +1.03 ATR",
+        "距MA20 +1.02 ATR",
         "主力资金占比 -5.99%"
       ]
     },
@@ -553,7 +551,7 @@
         "B4",
         "B13"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -570,7 +568,7 @@
         "quoteTime": "20261208161430"
       },
       "entryZone": null,
-      "triggerPrice": 3.276,
+      "triggerPrice": 3.444,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -582,7 +580,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 48",
-        "距MA20 +5.08 ATR",
+        "距MA20 +4.38 ATR",
         "主力资金占比 +7.84%"
       ]
     },
@@ -595,7 +593,7 @@
       "poolTags": [
         "B0"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -612,7 +610,7 @@
         "quoteTime": "20261208161412"
       },
       "entryZone": null,
-      "triggerPrice": 10.555,
+      "triggerPrice": 11.009,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -624,50 +622,8 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 46",
-        "距MA20 +3.69 ATR",
+        "距MA20 +3.18 ATR",
         "主力资金占比 -2.38%"
-      ]
-    },
-    {
-      "code": "002065",
-      "name": "东华软件",
-      "sector": "昨日连板_含一字",
-      "official": true,
-      "tailCore": false,
-      "poolTags": [
-        "B1"
-      ],
-      "action": "不建议买",
-      "setup": {
-        "type": "OVEREXTENDED",
-        "label": "过度延伸/追高风险",
-        "score": 45.2,
-        "historical": {}
-      },
-      "quote": {
-        "price": 7.19,
-        "changePct": -10.01,
-        "open": 7.5,
-        "high": 7.6,
-        "low": 7.19,
-        "dayLowToHighPct": 5.7,
-        "quoteTime": "20261208161445"
-      },
-      "entryZone": null,
-      "triggerPrice": 6.41,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward1": null,
-      "preferredWindow": "触发价出现后再评估",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "未形成可执行入场，不设交易止损",
-      "reasons": [
-        "过度延伸/追高风险",
-        "形态分 45",
-        "距MA20 +2.43 ATR",
-        "主力资金占比 -3.83%"
       ]
     },
     {
@@ -679,7 +635,7 @@
       "poolTags": [
         "B1"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -696,7 +652,7 @@
         "quoteTime": "20261208161452"
       },
       "entryZone": null,
-      "triggerPrice": 15.105,
+      "triggerPrice": 15.746,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -708,7 +664,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 45",
-        "距MA20 +2.77 ATR",
+        "距MA20 +2.54 ATR",
         "主力资金占比 -3.90%"
       ]
     },
@@ -722,7 +678,7 @@
         "B1",
         "B4"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -739,7 +695,7 @@
         "quoteTime": "20261208161451"
       },
       "entryZone": null,
-      "triggerPrice": 18.151,
+      "triggerPrice": 19.265,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -751,7 +707,7 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 45",
-        "距MA20 +6.61 ATR",
+        "距MA20 +5.93 ATR",
         "主力资金占比 -4.98%"
       ]
     },
@@ -764,7 +720,7 @@
       "poolTags": [
         "B1"
       ],
-      "action": "不建议买",
+      "action": "盘前观察",
       "setup": {
         "type": "OVEREXTENDED",
         "label": "过度延伸/追高风险",
@@ -781,7 +737,7 @@
         "quoteTime": "20261208161430"
       },
       "entryZone": null,
-      "triggerPrice": 21.664,
+      "triggerPrice": 22.764,
       "stopLoss": null,
       "takeProfit1": null,
       "takeProfit2": null,
@@ -793,8 +749,52 @@
       "reasons": [
         "过度延伸/追高风险",
         "形态分 45",
-        "距MA20 +3.88 ATR",
+        "距MA20 +3.53 ATR",
         "主力资金占比 -5.95%"
+      ]
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "sector": "国有大型银行Ⅲ",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "盘前观察",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 40.5,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.47,
+        "changePct": -2.35,
+        "open": 7.64,
+        "high": 7.67,
+        "low": 7.43,
+        "dayLowToHighPct": 3.23,
+        "quoteTime": "20261208161443"
+      },
+      "entryZone": null,
+      "triggerPrice": 7.74,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 41",
+        "距MA20 -0.85 ATR",
+        "主力资金占比 +7.55%"
       ]
     }
   ],
@@ -802,7 +802,7 @@
   "summary": {
     "official": 18,
     "officialBuy": 0,
-    "officialWatch": 1,
+    "officialWatch": 0,
     "expandedSetupCandidates": 0
   },
   "rules": {
@@ -816,10 +816,5 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ],
-  "marketSetupScan": {
-    "state": "skipped",
-    "reason": "outside-exchange-scan-window",
-    "checkedAt": "2026-12-08T19:39:11.252793+08:00"
-  }
+  ]
 }
