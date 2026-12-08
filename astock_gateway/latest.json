@@ -1,77 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:39:52+08:00",
-  "state": "可用",
-  "verifiedToday": true,
+  "generatedAt": "2026-12-09T00:27:50+08:00",
+  "state": "部分可用",
+  "verifiedToday": false,
   "providerDate": "20261208",
   "activeCohortDate": "2026-12-04",
   "activePoolQuoteCount": 18,
   "marketSnapshot": {
     "sourceDate": "2026-12-08",
-    "availableAt": "2026-12-08T19:39:52+08:00",
-    "confidence": "高",
-    "completeness": "完整",
-    "verifiedToday": true,
-    "dataSource": "东方财富全A截面, 东方财富板块, 腾讯行情",
+    "availableAt": "2026-12-09T00:27:50+08:00",
+    "confidence": "低",
+    "completeness": "部分",
+    "verifiedToday": false,
+    "dataSource": "东方财富板块, 腾讯行情",
     "indices": {
       "sh000001": {
         "name": "上证指数",
         "close": 3639.59,
         "changePct": 1.08,
         "amount": 743141960000.0,
-        "quoteTime": "161427",
-        "quoteDate": "20261208"
+        "quoteTime": "16:14:27",
+        "quoteDate": "20261208",
+        "source": "腾讯行情"
       },
       "sz399006": {
         "name": "创业板指",
         "close": 2335.84,
         "changePct": 1.51,
         "amount": 361319230000.0,
-        "quoteTime": "161445",
-        "quoteDate": "20261208"
+        "quoteTime": "16:14:45",
+        "quoteDate": "20261208",
+        "source": "腾讯行情"
       },
       "sh000688": {
         "name": "科创50",
         "close": 1366.16,
         "changePct": 2.84,
         "amount": 101786750000.0,
-        "quoteTime": "161409",
-        "quoteDate": "20261208"
+        "quoteTime": "16:14:09",
+        "quoteDate": "20261208",
+        "source": "腾讯行情"
       },
       "sh000300": {
         "name": "沪深300",
         "close": 4013.84,
         "changePct": 0.49,
         "amount": 397348680000.0,
-        "quoteTime": "161409",
-        "quoteDate": "20261208"
+        "quoteTime": "16:14:09",
+        "quoteDate": "20261208",
+        "source": "腾讯行情"
       },
       "sh000852": {
         "name": "中证1000",
         "close": 6175.06,
         "changePct": 3.26,
         "amount": 307778920000.0,
-        "quoteTime": "161427",
-        "quoteDate": "20261208"
-      },
-      "sz399001": {
-        "name": "深证成指",
-        "close": 10768.18,
-        "changePct": 1.59,
-        "amount": 814598760000.0,
-        "quoteTime": "161430",
-        "quoteDate": "20261208"
+        "quoteTime": "16:14:27",
+        "quoteDate": "20261208",
+        "source": "腾讯行情"
       }
     },
-    "totalAmount": 1557599906366.65,
-    "up": 4883,
-    "down": 306,
-    "flat": 33,
-    "medianChangePct": 3.41,
-    "sampleCount": 5222,
-    "breadthStatus": "全市场统计可用",
-    "coreIndexCoverage": "6/6",
-    "coreIndexSource": "腾讯当日收盘快照"
+    "totalAmount": null,
+    "up": null,
+    "down": null,
+    "flat": null,
+    "medianChangePct": null,
+    "sampleCount": null,
+    "breadthStatus": "全市场统计待同步",
+    "breadthSampleCount": 0,
+    "breadthNote": "当前备用接口返回样本不足，不将样本统计冒充全市场。"
   },
   "boardHeatmap": {
     "industry": [
@@ -2679,7 +2676,7 @@
       }
     ],
     "sourceDate": "2026-12-08",
-    "availableAt": "2026-12-08T19:39:52+08:00"
+    "availableAt": "2026-12-09T00:27:50+08:00"
   },
   "quotes": {
     "sh000001": {
@@ -3028,9 +3025,10 @@
       "source": "腾讯行情"
     }
   },
-  "errors": [],
+  "errors": [
+    "全A截面：东方财富失败(RuntimeError: Full-market pagination failed: HTTPError,HTTPError); Tushare全市场日线失败(ModuleNotFoundError: No module named 'six')"
+  ],
   "dataSources": [
-    "东方财富全A截面",
     "东方财富板块",
     "腾讯行情"
   ]
