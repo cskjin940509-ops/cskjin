@@ -16,127 +16,141 @@
       "000620": {
         "verified": true,
         "rawClose": 3.24,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "001330": {
         "verified": true,
         "rawClose": 5.61,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002354": {
         "verified": true,
         "rawClose": 8.03,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002396": {
         "verified": true,
         "rawClose": 40.36,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300017": {
         "verified": true,
         "rawClose": 16.36,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300058": {
         "verified": true,
         "rawClose": 14.1,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300133": {
         "verified": true,
         "rawClose": 8.0,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300251": {
         "verified": true,
         "rawClose": 11.67,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300364": {
         "verified": true,
         "rawClose": 27.28,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300378": {
         "verified": true,
         "rawClose": 38.54,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300413": {
         "verified": true,
         "rawClose": 16.98,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300418": {
         "verified": true,
         "rawClose": 43.99,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300624": {
         "verified": true,
         "rawClose": 51.9,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "300911": {
         "verified": true,
         "rawClose": 26.63,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "301171": {
@@ -178,19 +192,27 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 7,
     "total": 18,
-    "coveragePct": 0.0,
+    "coveragePct": 38.89,
     "cutoff": "2026-08-31",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
       "000620": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": 0.22264150943396244,
+        "r60": 0.12500000000000022,
+        "mta": "日周月共振"
       },
       "001330": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": 0.1242484969939881,
+        "r60": -0.2779922779922779,
+        "mta": "双周期共振"
       },
       "002354": {
         "available": false,
@@ -205,12 +227,20 @@
         "error": "RemoteDisconnected"
       },
       "300058": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": -0.04211956521739135,
+        "r60": -0.08914728682170547,
+        "mta": "单周期趋势"
       },
       "300133": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": 0.13012729844413018,
+        "r60": 0.07827260458839413,
+        "mta": "双周期共振"
       },
       "300251": {
         "available": false,
@@ -229,16 +259,28 @@
         "error": "RemoteDisconnected"
       },
       "300418": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": 0.05745192307692304,
+        "r60": 0.08617283950617294,
+        "mta": "日周月共振"
       },
       "300624": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": -0.005556620042153626,
+        "r60": -0.08514013749338967,
+        "mta": "单周期趋势"
       },
       "300911": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-31",
+        "r20": 0.32290114257327374,
+        "r60": 0.10589700996677753,
+        "mta": "日周月共振"
       },
       "301171": {
         "available": false,
@@ -296,5 +338,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-09T04:14:07+08:00"
+  "auditedAt": "2026-12-10T06:43:11+08:00"
 }

@@ -160,9 +160,9 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 1,
     "total": 16,
-    "coveragePct": 0.0,
+    "coveragePct": 6.25,
     "cutoff": "2026-09-03",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
@@ -211,8 +211,12 @@
         "error": "RemoteDisconnected"
       },
       "601628": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-09-03",
+        "r20": 0.029637470230219565,
+        "r60": 0.1563150074294204,
+        "mta": "双周期共振"
       },
       "601888": {
         "available": false,
@@ -270,5 +274,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-09T04:14:07+08:00"
+  "auditedAt": "2026-12-10T06:43:11+08:00"
 }

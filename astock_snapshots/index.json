@@ -1547,14 +1547,14 @@
       }
     },
     "sectorPerformance": {},
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "audit": {
       "status": "PartiallyVerified",
@@ -1566,7 +1566,7 @@
         "original-factor-provenance-incomplete",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -1577,9 +1577,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 17,
           "total": 17,
-          "coveragePct": 0.0,
+          "coveragePct": 100.0,
           "cutoff": "2026-08-17",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -6081,23 +6081,22 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
-        "raw-price-cross-source-incomplete:13/14",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 14,
-          "verified": 13,
-          "coveragePct": 92.86,
+          "verified": 14,
+          "coveragePct": 100.0,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 14,
           "total": 14,
-          "coveragePct": 0.0,
+          "coveragePct": 100.0,
           "cutoff": "2026-08-18",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -6147,14 +6146,14 @@
         }
       }
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingDisplayStatus": "ReferenceOnly",
     "trackingDisplayNote": "价格路径通过入场价验证后可展示参考跟踪；该批次仍不进入胜率、Alpha或因子有效性统计。",
@@ -10658,14 +10657,14 @@
       "state": "可更新后续收益",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -16678,7 +16677,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -16689,9 +16688,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 18,
           "total": 18,
-          "coveragePct": 0.0,
+          "coveragePct": 100.0,
           "cutoff": "2026-08-20",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -16841,14 +16840,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -22810,7 +22809,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -22821,9 +22820,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 7,
           "total": 18,
-          "coveragePct": 0.0,
+          "coveragePct": 38.89,
           "cutoff": "2026-08-31",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -22973,14 +22972,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -28878,7 +28877,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -29041,14 +29040,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -34983,14 +34982,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -40558,7 +40557,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -40569,9 +40568,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 1,
           "total": 16,
-          "coveragePct": 0.0,
+          "coveragePct": 6.25,
           "cutoff": "2026-09-03",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -40721,14 +40720,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -46635,14 +46634,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -52375,14 +52374,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -58546,14 +58545,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -64620,14 +64619,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -70631,16 +70630,15 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
-        "raw-price-cross-source-incomplete:8/21",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 21,
-          "verified": 8,
-          "coveragePct": 38.1,
+          "verified": 21,
+          "coveragePct": 100.0,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
@@ -70797,14 +70795,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -75933,14 +75931,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -81008,16 +81006,16 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
-        "raw-price-cross-source-incomplete:1/15",
+        "raw-price-cross-source-incomplete:0/15",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 15,
-          "verified": 1,
-          "coveragePct": 6.67,
+          "verified": 0,
+          "coveragePct": 0.0,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
@@ -81169,14 +81167,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -86616,14 +86614,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -91550,7 +91548,7 @@
         "raw-price-cross-source-incomplete:0/12",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-09T04:14:07+08:00",
+      "auditedAt": "2026-12-10T06:43:11+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -91713,14 +91711,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "ReferenceOnly",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -97062,14 +97060,14 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -100551,14 +100549,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -106198,14 +106196,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -113871,14 +113869,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -119146,14 +119144,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -124906,14 +124904,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -130698,14 +130696,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -136491,14 +136489,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -142208,14 +142206,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -147909,14 +147907,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -153720,14 +153718,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -156574,14 +156572,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -162038,14 +162036,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -167639,14 +167637,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -172606,14 +172604,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     },
     "trackingUse": "Eligible",
     "dailyTrackingUpdatedAt": "2026-12-04T23:55:57+08:00",
@@ -177764,14 +177762,14 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-10T06:22:32+08:00",
+    "trackingUpdatedAt": "2026-12-10T06:47:28+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
       "weight": "池内等权",
       "benchmark": "沪深300",
       "price": "腾讯优先、东方财富兜底的前复权日线",
-      "version": "v1.3-next-open-verified-bse"
+      "version": "v1.4.1-next-open-verified-reference"
     }
   }
 ]
