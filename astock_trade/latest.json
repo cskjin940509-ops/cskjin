@@ -1,14 +1,627 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T10:20:27+08:00",
+  "generatedAt": "2026-12-09T10:35:30+08:00",
   "phase": "LIVE",
   "officialDate": "2026-11-10",
-  "officialPlans": [],
+  "officialPlans": [
+    {
+      "code": "603466",
+      "name": "风语筑",
+      "sector": "其他数字媒体",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B3"
+      ],
+      "action": "买入候选",
+      "setup": {
+        "type": "TREND_PULLBACK",
+        "label": "趋势回踩",
+        "score": 92.9,
+        "historical": {
+          "samples": 4,
+          "win5D": 0.75,
+          "avg5D": 0.0748,
+          "avgMFE5D": 0.1951,
+          "avgMAE5D": -0.0454
+        }
+      },
+      "quote": {
+        "price": 15.74,
+        "changePct": -1.32,
+        "open": 16.33,
+        "high": 16.68,
+        "low": 15.72,
+        "dayLowToHighPct": 6.11,
+        "quoteTime": "20261209103529"
+      },
+      "entryZone": [
+        15.696,
+        16.014
+      ],
+      "triggerPrice": 15.855,
+      "stopLoss": 14.904,
+      "takeProfit1": 17.282,
+      "takeProfit2": 18.233,
+      "riskReward1": 1.5,
+      "preferredWindow": "09:40-11:00 / 13:15-14:45",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "收盘/有效价格跌破 14.904",
+      "reasons": [
+        "趋势回踩",
+        "形态分 93",
+        "距MA20 +0.20 ATR",
+        "主力资金占比 +24.70%"
+      ]
+    },
+    {
+      "code": "002343",
+      "name": "慈文传媒",
+      "sector": "影视动漫制作",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 44.0,
+        "historical": {}
+      },
+      "quote": {
+        "price": 5.8,
+        "changePct": -3.81,
+        "open": 6.03,
+        "high": 6.03,
+        "low": 5.79,
+        "dayLowToHighPct": 4.15,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 6.653,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 44",
+        "距MA20 -2.70 ATR",
+        "主力资金占比 +46.71%"
+      ]
+    },
+    {
+      "code": "000810",
+      "name": "创维数字",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 44.0,
+        "historical": {}
+      },
+      "quote": {
+        "price": 9.61,
+        "changePct": -2.44,
+        "open": 9.77,
+        "high": 9.91,
+        "low": 9.6,
+        "dayLowToHighPct": 3.23,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 9.744,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 44",
+        "距MA20 -0.62 ATR",
+        "主力资金占比 +26.16%"
+      ]
+    },
+    {
+      "code": "300052",
+      "name": "中青宝",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 43.7,
+        "historical": {}
+      },
+      "quote": {
+        "price": 9.64,
+        "changePct": -1.23,
+        "open": 9.95,
+        "high": 10.3,
+        "low": 9.62,
+        "dayLowToHighPct": 7.07,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 9.735,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 44",
+        "距MA20 -0.64 ATR",
+        "主力资金占比 +23.57%"
+      ]
+    },
+    {
+      "code": "600715",
+      "name": "文投控股",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 41.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 2.06,
+        "changePct": -5.07,
+        "open": 2.18,
+        "high": 2.19,
+        "low": 2.06,
+        "dayLowToHighPct": 6.31,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 2.571,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 41",
+        "距MA20 -2.49 ATR",
+        "主力资金占比 +12.10%"
+      ]
+    },
+    {
+      "code": "300133",
+      "name": "华策影视",
+      "sector": "影视动漫制作",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 41.0,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.65,
+        "changePct": -1.67,
+        "open": 7.68,
+        "high": 7.83,
+        "low": 7.58,
+        "dayLowToHighPct": 3.3,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 7.992,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 41",
+        "距MA20 -1.33 ATR",
+        "主力资金占比 +10.17%"
+      ]
+    },
+    {
+      "code": "002291",
+      "name": "遥望科技",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 40.8,
+        "historical": {}
+      },
+      "quote": {
+        "price": 4.86,
+        "changePct": -2.21,
+        "open": 4.94,
+        "high": 4.97,
+        "low": 4.85,
+        "dayLowToHighPct": 2.47,
+        "quoteTime": "20261209103524"
+      },
+      "entryZone": null,
+      "triggerPrice": 5.022,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 41",
+        "距MA20 -1.10 ATR",
+        "主力资金占比 +8.92%"
+      ]
+    },
+    {
+      "code": "300291",
+      "name": "百纳千成",
+      "sector": "影视动漫制作",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 40.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 5.09,
+        "changePct": -1.36,
+        "open": 5.1,
+        "high": 5.25,
+        "low": 5.03,
+        "dayLowToHighPct": 4.37,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 5.298,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -0.92 ATR",
+        "主力资金占比 +6.78%"
+      ]
+    },
+    {
+      "code": "002354",
+      "name": "天娱数科",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 40.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 6.47,
+        "changePct": -3.29,
+        "open": 6.62,
+        "high": 6.64,
+        "low": 6.47,
+        "dayLowToHighPct": 2.63,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 6.79,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -1.34 ATR",
+        "主力资金占比 +7.15%"
+      ]
+    },
+    {
+      "code": "301262",
+      "name": "海看股份",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 39.8,
+        "historical": {}
+      },
+      "quote": {
+        "price": 19.23,
+        "changePct": -2.39,
+        "open": 19.45,
+        "high": 19.65,
+        "low": 19.21,
+        "dayLowToHighPct": 2.29,
+        "quoteTime": "20261209103524"
+      },
+      "entryZone": null,
+      "triggerPrice": 20.743,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -1.56 ATR",
+        "主力资金占比 +4.12%"
+      ]
+    },
+    {
+      "code": "300426",
+      "name": "华智数媒",
+      "sector": "影视动漫制作",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 39.6,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.7,
+        "changePct": -3.27,
+        "open": 7.85,
+        "high": 7.97,
+        "low": 7.67,
+        "dayLowToHighPct": 3.91,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 8.996,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -1.46 ATR",
+        "主力资金占比 +3.08%"
+      ]
+    },
+    {
+      "code": "300182",
+      "name": "捷成股份",
+      "sector": "影视动漫制作",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 39.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 4.76,
+        "changePct": -2.26,
+        "open": 4.81,
+        "high": 4.86,
+        "low": 4.76,
+        "dayLowToHighPct": 2.1,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 4.948,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 39",
+        "距MA20 -1.16 ATR",
+        "主力资金占比 +1.87%"
+      ]
+    },
+    {
+      "code": "300781",
+      "name": "因赛集团",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 38.8,
+        "historical": {}
+      },
+      "quote": {
+        "price": 22.9,
+        "changePct": -2.35,
+        "open": 23.2,
+        "high": 23.43,
+        "low": 22.9,
+        "dayLowToHighPct": 2.31,
+        "quoteTime": "20261209103524"
+      },
+      "entryZone": null,
+      "triggerPrice": 23.437,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 39",
+        "距MA20 -0.98 ATR",
+        "主力资金占比 -1.05%"
+      ]
+    },
+    {
+      "code": "300413",
+      "name": "芒果超媒",
+      "sector": "短剧互动游戏",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 38.6,
+        "historical": {}
+      },
+      "quote": {
+        "price": 23.9,
+        "changePct": -2.45,
+        "open": 24.3,
+        "high": 24.43,
+        "low": 23.8,
+        "dayLowToHighPct": 2.65,
+        "quoteTime": "20261209103527"
+      },
+      "entryZone": null,
+      "triggerPrice": 28.163,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 39",
+        "距MA20 -1.72 ATR",
+        "主力资金占比 -2.08%"
+      ]
+    }
+  ],
   "setupCandidates": [],
   "summary": {
-    "official": 0,
-    "officialBuy": 0,
+    "official": 14,
+    "officialBuy": 1,
     "officialWatch": 0,
     "expandedSetupCandidates": 0
   },
@@ -23,5 +636,9 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ]
+  ],
+  "marketSetupScan": {
+    "state": "skipped",
+    "reason": "official-has-live-buy"
+  }
 }
