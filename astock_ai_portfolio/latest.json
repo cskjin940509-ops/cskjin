@@ -4,7 +4,7 @@
   "mode": "A股原选股池 · T+1八批轮动模拟执行",
   "simulated": true,
   "disclaimerZh": "这是按真实时点数据生成的模拟影子组合，不会向券商发送订单，也不代表收益保证。",
-  "updatedAt": "2026-12-11T15:52:26+08:00",
+  "updatedAt": "2026-12-11T16:00:07+08:00",
   "radarCapturedAt": "2026-12-11T10:37:24+08:00",
   "radarStatus": "RadarLive",
   "summary": {
@@ -62544,5 +62544,35 @@
     "radarFresh": false,
     "radarAgeSeconds": 18900.4,
     "maxAllowedAgeSeconds": 900
+  },
+  "benchmarkComparison": {
+    "startedAt": "2026-09-03T23:23:37+08:00",
+    "noteZh": "基准从该同步时点开始，不回填影子账户更早的11:14买入时点，避免事后选择基准价格。",
+    "portfolioMetric": "UNIT_NAV_RETURN",
+    "portfolioReturnPct": -1.738,
+    "indexes": [
+      {
+        "name": "沪深300",
+        "returnPct": -12.363,
+        "alphaPct": 10.625
+      },
+      {
+        "name": "中证A500",
+        "returnPct": -14.559,
+        "alphaPct": 12.821
+      },
+      {
+        "name": "创业板指",
+        "returnPct": -30.055,
+        "alphaPct": 28.317
+      }
+    ],
+    "candidatePool": {
+      "name": "原始候选池固定等权",
+      "memberCount": 30,
+      "returnPct": -15.015,
+      "alphaPct": 13.277,
+      "definitionZh": "基准起始时点提前主线雷达中的前30只候选固定等权，不随后续入池/出池回改成员"
+    }
   }
 }
