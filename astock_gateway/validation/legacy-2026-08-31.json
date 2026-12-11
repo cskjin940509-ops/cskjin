@@ -4,13 +4,12 @@
   "fullyReproducible": false,
   "eligibleForPerformanceComparison": false,
   "issues": [
-    "raw-price-cross-source-incomplete:13/18",
     "point-in-time-constituent-snapshot-missing"
   ],
   "rawPrice": {
     "total": 18,
-    "verified": 13,
-    "coveragePct": 72.22,
+    "verified": 18,
+    "coveragePct": 100.0,
     "bseSingleSource": 0,
     "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%",
     "stocks": {
@@ -132,39 +131,49 @@
         ]
       },
       "300911": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 26.63,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "301171": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 38.0,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "301262": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 22.33,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "601929": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 2.57,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       },
       "603533": {
-        "verified": false,
-        "rawClose": null,
+        "verified": true,
+        "rawClose": 22.59,
         "maxRelDiff": null,
-        "reason": "no-valid-price-provider",
-        "providersWithRow": []
+        "reason": null,
+        "providersWithRow": [
+          "腾讯"
+        ]
       }
     }
   },
@@ -287,5 +296,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-10T07:19:26+08:00"
+  "auditedAt": "2026-12-11T08:32:34+08:00"
 }
