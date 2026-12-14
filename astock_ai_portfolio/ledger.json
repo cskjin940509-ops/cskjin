@@ -32537,5 +32537,74 @@
     },
     "effectiveFrom": "2026-09-06T00:51:22+08:00",
     "orderRequestedQty": 29600
+  },
+  {
+    "decisionId": "20261214-101607-00621",
+    "timestamp": "2026-12-14T10:16:07+08:00",
+    "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "mode": "AI影子实盘",
+    "simulated": true,
+    "side": "SELL",
+    "sideZh": "减仓",
+    "code": "600060",
+    "name": "海信视像",
+    "sector": "彩电",
+    "qty": 900,
+    "price": 30.24,
+    "referencePrice": 30.25,
+    "priceSource": "腾讯实时行情/雷达行情",
+    "amount": 27216.0,
+    "fee": 20.52,
+    "realizedPnl": 3294.45,
+    "realizedReturnPct": 13.87,
+    "reasonZh": "目标区间滞涨转弱，主动止盈第2档",
+    "remainingQty": 1000,
+    "executionModel": "v3-liquidity-capacity-point-in-time",
+    "capacityRequestedQty": 900,
+    "filledQty": 900,
+    "slippageBps": 4.114,
+    "marketImpactBps": 1.114,
+    "participationPct": 0.0194,
+    "intradayAmount": 140450000.0,
+    "adv20Amount": 349976875.0,
+    "advSampleDays": 16,
+    "capacityAmount": 1123600.0,
+    "dailyCapacityAmount": 2106750.0,
+    "liquidityBasisZh": "当时累计成交额+历史ADV20",
+    "priceLimitPct": 10.0,
+    "upperLimit": 32.76,
+    "lowerLimit": 26.8,
+    "targetWeightPct": 0.0,
+    "requestedQty": 900,
+    "partialFill": false,
+    "fillRatioPct": 100.0,
+    "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
+    "sleeve": "CORE",
+    "reasonCode": "PROFIT_TAKE",
+    "signalSnapshot": {
+      "stage": 2,
+      "qty": 900,
+      "targetPrice": 30.5402,
+      "samples": [
+        {
+          "at": "2026-12-14T10:06:18+08:00",
+          "price": 30.37,
+          "vwap": 30.015455950540957
+        },
+        {
+          "at": "2026-12-14T10:10:15+08:00",
+          "price": 30.34,
+          "vwap": 30.030418596204484
+        },
+        {
+          "at": "2026-12-14T10:16:00+08:00",
+          "price": 30.25,
+          "vwap": 30.045994223981175
+        }
+      ],
+      "reasonZh": "目标区间滞涨转弱，主动止盈第2档"
+    },
+    "effectiveFrom": "2026-09-06T00:51:22+08:00",
+    "orderRequestedQty": 900
   }
 ]
