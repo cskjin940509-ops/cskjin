@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "version": "v1.0-premarket-prediction-point-in-time",
   "state": "waiting-slow-money",
-  "targetDate": "2026-12-12",
-  "generatedAt": "2026-12-12T02:01:22+08:00",
+  "targetDate": "2026-12-15",
+  "generatedAt": "2026-12-14T22:29:25+08:00",
   "sourceOfficialDate": "2026-12-04",
-  "factorDataDate": "2026-12-10",
+  "factorDataDate": "2026-12-11",
   "slowMoneyFresh": false,
   "auctionDataUsed": false,
   "continuousMarketDataUsed": false,
@@ -13,8 +13,8 @@
   "roleZh": "开盘前提前预测池；不是正式买入池，也不会改写Official、盘中雷达或智能实盘账本。",
   "sourceAvailability": {
     "Official": "可用：2026-12-04 Official",
-    "B1两融": "等待更新到 2026-12-04；当前文件数据日 2026-12-10",
-    "B2 ETF": "等待更新到 2026-12-04；当前文件数据日 2026-12-10",
+    "B1两融": "等待更新到 2026-12-04；当前文件数据日 2026-12-11",
+    "B2 ETF": "等待更新到 2026-12-04；当前文件数据日 2026-12-11",
     "B3主力": "使用 2026-12-04 Official 冻结主力资金口径",
     "历史形态": "只作风险背景，不直接当作买入概率"
   },
@@ -62,10 +62,10 @@
     "B23": []
   },
   "historyContext": {
-    "updatedAt": "2026-12-11T10:01:02+08:00",
+    "updatedAt": "2026-12-12T09:55:16+08:00",
     "liveSampleConfidenceZh": "高",
-    "liveEdgeStateZh": "样本不足",
-    "liveEdgeReasonZh": "5日成熟样本不足，暂不对历史优势强弱下结论。",
+    "liveEdgeStateZh": "相对稳定",
+    "liveEdgeReasonZh": "最近20个成熟样本与较长窗口的差异尚未达到1个百分点阈值。",
     "reconstructionRecentTrendZh": "相对稳定",
     "reconstructionAdviceZh": "历史重建只用于研究/校准；真实交易权重仍以持续样本外验证为准。",
     "policyZh": "历史形态只作风险背景，不把历史重建收益直接写成买入概率或实盘权重。"
