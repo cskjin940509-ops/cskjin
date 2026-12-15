@@ -1021,43 +1021,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": 0.000251,
-          "benchmark": -0.001745,
-          "alpha": 0.001996,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-18",
           "mature": true
         },
         "5D": {
           "return": -0.072638,
-          "benchmark": -0.036108,
-          "alpha": -0.036529,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-24",
           "mature": true
         },
         "10D": {
           "return": -0.095274,
-          "benchmark": -0.02302,
-          "alpha": -0.072254,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-31",
           "mature": true
         },
         "20D": {
           "return": -0.208479,
-          "benchmark": -0.053652,
-          "alpha": -0.154827,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-14",
           "mature": true
         },
         "60D": {
           "return": -0.513328,
-          "benchmark": -0.160034,
-          "alpha": -0.353295,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-17",
           "mature": true
         },
         "current": {
-          "return": -0.410973,
-          "benchmark": -0.158447,
-          "alpha": -0.252526,
+          "return": -0.412252,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -1073,7 +1073,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -1417,7 +1417,7 @@
         "1D": {
           "return": 0.001701,
           "median": -0.005831,
-          "alpha": 0.003446,
+          "alpha": 0.003607,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-08-18"
@@ -1425,7 +1425,7 @@
         "5D": {
           "return": -0.109101,
           "median": -0.112268,
-          "alpha": -0.072993,
+          "alpha": -0.077044,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-08-24"
@@ -1433,7 +1433,7 @@
         "10D": {
           "return": -0.088032,
           "median": -0.090753,
-          "alpha": -0.065011,
+          "alpha": -0.064207,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-08-31"
@@ -1441,7 +1441,7 @@
         "20D": {
           "return": -0.153048,
           "median": -0.164094,
-          "alpha": -0.099396,
+          "alpha": -0.093237,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-14"
@@ -1449,15 +1449,15 @@
         "60D": {
           "return": -0.470852,
           "median": -0.466378,
-          "alpha": -0.310819,
+          "alpha": -0.306099,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-11-17"
         },
         "current": {
-          "return": -0.411,
-          "median": -0.393506,
-          "alpha": -0.252553,
+          "return": -0.411128,
+          "median": -0.394146,
+          "alpha": -0.252556,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-15"
@@ -1547,7 +1547,7 @@
       }
     },
     "sectorPerformance": {},
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -1566,7 +1566,7 @@
         "original-factor-provenance-incomplete",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -1577,9 +1577,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 16,
+          "available": 0,
           "total": 17,
-          "coveragePct": 94.12,
+          "coveragePct": 0.0,
           "cutoff": "2026-08-17",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -6081,22 +6081,23 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
+        "raw-price-cross-source-incomplete:13/14",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 14,
-          "verified": 14,
-          "coveragePct": 100.0,
+          "verified": 13,
+          "coveragePct": 92.86,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 14,
+          "available": 0,
           "total": 14,
-          "coveragePct": 100.0,
+          "coveragePct": 0.0,
           "cutoff": "2026-08-18",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -6146,7 +6147,7 @@
         }
       }
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -10659,7 +10660,7 @@
       "state": "可更新后续收益",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -12101,7 +12102,7 @@
         "1D": {
           "return": -0.009631,
           "median": -0.028795,
-          "alpha": -0.016928,
+          "alpha": -0.011802,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-08-21"
@@ -12109,7 +12110,7 @@
         "5D": {
           "return": -0.048225,
           "median": -0.080771,
-          "alpha": -0.058004,
+          "alpha": -0.054139,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-08-27"
@@ -12117,7 +12118,7 @@
         "10D": {
           "return": -0.118738,
           "median": -0.134139,
-          "alpha": -0.111572,
+          "alpha": -0.108336,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-03"
@@ -12125,7 +12126,7 @@
         "20D": {
           "return": -0.109381,
           "median": -0.126445,
-          "alpha": -0.082059,
+          "alpha": -0.080666,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-17"
@@ -12133,15 +12134,15 @@
         "60D": {
           "return": -0.259576,
           "median": -0.291916,
-          "alpha": -0.121995,
+          "alpha": -0.119997,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.223403,
-          "median": -0.235613,
-          "alpha": -0.092234,
+          "return": -0.223533,
+          "median": -0.236261,
+          "alpha": -0.093133,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-12-15"
@@ -12167,7 +12168,7 @@
         "1D": {
           "return": -0.021509,
           "median": -0.008077,
-          "alpha": -0.028806,
+          "alpha": -0.030485,
           "hitRate": 0.222222,
           "members": 9,
           "asOf": "2026-08-21"
@@ -12175,7 +12176,7 @@
         "5D": {
           "return": -0.068322,
           "median": -0.068077,
-          "alpha": -0.0781,
+          "alpha": -0.078131,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-08-27"
@@ -12183,7 +12184,7 @@
         "10D": {
           "return": -0.107625,
           "median": -0.096349,
-          "alpha": -0.100458,
+          "alpha": -0.103623,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-09-03"
@@ -12191,7 +12192,7 @@
         "20D": {
           "return": -0.099998,
           "median": -0.105076,
-          "alpha": -0.072677,
+          "alpha": -0.074263,
           "hitRate": 0.222222,
           "members": 9,
           "asOf": "2026-09-17"
@@ -12199,15 +12200,15 @@
         "60D": {
           "return": -0.273081,
           "median": -0.221906,
-          "alpha": -0.1355,
+          "alpha": -0.102567,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.234963,
+          "return": -0.235091,
           "median": -0.233126,
-          "alpha": -0.103793,
+          "alpha": -0.074317,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-12-15"
@@ -12234,7 +12235,7 @@
         "1D": {
           "return": -0.0047,
           "median": -0.003336,
-          "alpha": -0.011997,
+          "alpha": -0.006323,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-08-21"
@@ -12242,7 +12243,7 @@
         "5D": {
           "return": -0.029624,
           "median": -0.029456,
-          "alpha": -0.039403,
+          "alpha": -0.033471,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-08-27"
@@ -12250,7 +12251,7 @@
         "10D": {
           "return": -0.092491,
           "median": -0.10272,
-          "alpha": -0.085325,
+          "alpha": -0.079173,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-03"
@@ -12258,7 +12259,7 @@
         "20D": {
           "return": -0.084569,
           "median": -0.106816,
-          "alpha": -0.057248,
+          "alpha": -0.053098,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-09-17"
@@ -12266,15 +12267,15 @@
         "60D": {
           "return": -0.233211,
           "median": -0.238073,
-          "alpha": -0.09563,
+          "alpha": -0.090702,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.210069,
-          "median": -0.213396,
-          "alpha": -0.078899,
+          "return": -0.210199,
+          "median": -0.214044,
+          "alpha": -0.078318,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-12-15"
@@ -12300,7 +12301,7 @@
         "1D": {
           "return": -0.011586,
           "median": -0.028795,
-          "alpha": -0.018883,
+          "alpha": -0.013974,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-08-21"
@@ -12308,7 +12309,7 @@
         "5D": {
           "return": -0.043663,
           "median": -0.060264,
-          "alpha": -0.053442,
+          "alpha": -0.04907,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-08-27"
@@ -12316,7 +12317,7 @@
         "10D": {
           "return": -0.100505,
           "median": -0.10272,
-          "alpha": -0.093339,
+          "alpha": -0.088078,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-03"
@@ -12324,7 +12325,7 @@
         "20D": {
           "return": -0.080809,
           "median": -0.106816,
-          "alpha": -0.053488,
+          "alpha": -0.04892,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-09-17"
@@ -12332,15 +12333,15 @@
         "60D": {
           "return": -0.232272,
           "median": -0.238073,
-          "alpha": -0.09469,
+          "alpha": -0.089658,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.205822,
-          "median": -0.213396,
-          "alpha": -0.074652,
+          "return": -0.205952,
+          "median": -0.214044,
+          "alpha": -0.073599,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-12-15"
@@ -12436,7 +12437,7 @@
         "1D": {
           "return": -0.008985,
           "median": -0.054645,
-          "alpha": -0.016282,
+          "alpha": -0.008484,
           "hitRate": 0.428571,
           "members": 7,
           "asOf": "2026-08-21"
@@ -12444,7 +12445,7 @@
         "5D": {
           "return": -0.050088,
           "median": -0.083009,
-          "alpha": -0.059867,
+          "alpha": -0.05438,
           "hitRate": 0.285714,
           "members": 7,
           "asOf": "2026-08-27"
@@ -12452,7 +12453,7 @@
         "10D": {
           "return": -0.108796,
           "median": -0.120419,
-          "alpha": -0.10163,
+          "alpha": -0.09512,
           "hitRate": 0.142857,
           "members": 7,
           "asOf": "2026-09-03"
@@ -12460,7 +12461,7 @@
         "20D": {
           "return": -0.097958,
           "median": -0.12192,
-          "alpha": -0.070636,
+          "alpha": -0.066643,
           "hitRate": 0.142857,
           "members": 7,
           "asOf": "2026-09-17"
@@ -12468,15 +12469,15 @@
         "60D": {
           "return": -0.242035,
           "median": -0.277562,
-          "alpha": -0.104454,
+          "alpha": -0.098533,
           "hitRate": 0.142857,
           "members": 7,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.195228,
-          "median": -0.215305,
-          "alpha": -0.064058,
+          "return": -0.195413,
+          "median": -0.216602,
+          "alpha": -0.060712,
           "hitRate": 0.142857,
           "members": 7,
           "asOf": "2026-12-15"
@@ -12502,7 +12503,7 @@
         "1D": {
           "return": -0.010918,
           "median": -0.008077,
-          "alpha": -0.018215,
+          "alpha": -0.018689,
           "hitRate": 0.285714,
           "members": 7,
           "asOf": "2026-08-21"
@@ -12510,7 +12511,7 @@
         "5D": {
           "return": -0.056159,
           "median": -0.068077,
-          "alpha": -0.065938,
+          "alpha": -0.063951,
           "hitRate": 0.142857,
           "members": 7,
           "asOf": "2026-08-27"
@@ -12518,7 +12519,7 @@
         "10D": {
           "return": -0.120852,
           "median": -0.116832,
-          "alpha": -0.113686,
+          "alpha": -0.12011,
           "hitRate": 0.0,
           "members": 7,
           "asOf": "2026-09-03"
@@ -12526,7 +12527,7 @@
         "20D": {
           "return": -0.144017,
           "median": -0.130971,
-          "alpha": -0.116695,
+          "alpha": -0.126146,
           "hitRate": 0.0,
           "members": 7,
           "asOf": "2026-09-17"
@@ -12534,15 +12535,15 @@
         "60D": {
           "return": -0.325651,
           "median": -0.354472,
-          "alpha": -0.18807,
+          "alpha": -0.152922,
           "hitRate": 0.0,
           "members": 7,
           "asOf": "2026-11-20"
         },
         "current": {
-          "return": -0.283312,
+          "return": -0.283477,
           "median": -0.322034,
-          "alpha": -0.152143,
+          "alpha": -0.1209,
           "hitRate": 0.0,
           "members": 7,
           "asOf": "2026-12-15"
@@ -13645,43 +13646,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.008077,
-          "benchmark": 0.007297,
-          "alpha": -0.015374,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-21",
           "mature": true
         },
         "5D": {
           "return": -0.068077,
-          "benchmark": 0.009779,
-          "alpha": -0.077856,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-27",
           "mature": true
         },
         "10D": {
           "return": -0.082308,
-          "benchmark": -0.007166,
-          "alpha": -0.075142,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-03",
           "mature": true
         },
         "20D": {
           "return": -0.087308,
-          "benchmark": -0.027321,
-          "alpha": -0.059986,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-17",
           "mature": true
         },
         "60D": {
           "return": -0.536538,
-          "benchmark": -0.137581,
-          "alpha": -0.398957,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-20",
           "mature": true
         },
         "current": {
-          "return": -0.470769,
-          "benchmark": -0.13117,
-          "alpha": -0.3396,
+          "return": -0.471923,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -13697,7 +13698,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -13846,43 +13847,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.055772,
-          "benchmark": 0.007297,
-          "alpha": -0.063069,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-21",
           "mature": true
         },
         "5D": {
           "return": -0.083009,
-          "benchmark": 0.009779,
-          "alpha": -0.092788,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-08-27",
           "mature": true
         },
         "10D": {
           "return": -0.14786,
-          "benchmark": -0.007166,
-          "alpha": -0.140694,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-03",
           "mature": true
         },
         "20D": {
           "return": -0.12192,
-          "benchmark": -0.027321,
-          "alpha": -0.094598,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-17",
           "mature": true
         },
         "60D": {
           "return": -0.277562,
-          "benchmark": -0.137581,
-          "alpha": -0.13998,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-20",
           "mature": true
         },
         "current": {
-          "return": -0.215305,
-          "benchmark": -0.13117,
-          "alpha": -0.084135,
+          "return": -0.216602,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -13898,7 +13899,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -16679,7 +16680,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -16690,9 +16691,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 18,
+          "available": 0,
           "total": 18,
-          "coveragePct": 100.0,
+          "coveragePct": 0.0,
           "cutoff": "2026-08-20",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -16842,7 +16843,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -22811,7 +22812,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -22822,9 +22823,9 @@
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 18,
+          "available": 0,
           "total": 18,
-          "coveragePct": 100.0,
+          "coveragePct": 0.0,
           "cutoff": "2026-08-31",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -22974,7 +22975,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -28879,7 +28880,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -29042,7 +29043,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -34984,7 +34985,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -40559,7 +40560,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -40722,7 +40723,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -42086,7 +42087,7 @@
         "1D": {
           "return": -0.016356,
           "median": -0.012105,
-          "alpha": -0.012586,
+          "alpha": -0.00483,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-09-08"
@@ -42094,7 +42095,7 @@
         "5D": {
           "return": 0.034313,
           "median": 0.022613,
-          "alpha": 0.055272,
+          "alpha": 0.051131,
           "hitRate": 0.6,
           "members": 10,
           "asOf": "2026-09-14"
@@ -42102,7 +42103,7 @@
         "10D": {
           "return": 0.1165,
           "median": 0.100227,
-          "alpha": 0.124459,
+          "alpha": 0.124572,
           "hitRate": 0.9,
           "members": 10,
           "asOf": "2026-09-21"
@@ -42110,7 +42111,7 @@
         "20D": {
           "return": -0.06299,
           "median": -0.071442,
-          "alpha": 0.002637,
+          "alpha": 0.011256,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-13"
@@ -42118,15 +42119,15 @@
         "60D": {
           "return": -0.35606,
           "median": -0.392917,
-          "alpha": -0.233212,
+          "alpha": -0.229476,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-08"
         },
         "current": {
-          "return": -0.389991,
-          "median": -0.425828,
-          "alpha": -0.260616,
+          "return": -0.390285,
+          "median": -0.427296,
+          "alpha": -0.259042,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-15"
@@ -42285,7 +42286,7 @@
         "1D": {
           "return": -0.01034,
           "median": 0.002302,
-          "alpha": -0.006571,
+          "alpha": 0.001854,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-09-08"
@@ -42293,7 +42294,7 @@
         "5D": {
           "return": 0.041884,
           "median": 0.022613,
-          "alpha": 0.062843,
+          "alpha": 0.059543,
           "hitRate": 0.7,
           "members": 10,
           "asOf": "2026-09-14"
@@ -42301,7 +42302,7 @@
         "10D": {
           "return": 0.104835,
           "median": 0.085443,
-          "alpha": 0.112794,
+          "alpha": 0.111612,
           "hitRate": 0.8,
           "members": 10,
           "asOf": "2026-09-21"
@@ -42309,7 +42310,7 @@
         "20D": {
           "return": -0.098275,
           "median": -0.137464,
-          "alpha": -0.032647,
+          "alpha": -0.027949,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-13"
@@ -42317,15 +42318,15 @@
         "60D": {
           "return": -0.371578,
           "median": -0.412292,
-          "alpha": -0.248731,
+          "alpha": -0.246719,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-08"
         },
         "current": {
-          "return": -0.405971,
+          "return": -0.406265,
           "median": -0.459052,
-          "alpha": -0.276596,
+          "alpha": -0.276798,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-15"
@@ -42553,7 +42554,7 @@
         "1D": {
           "return": -0.086162,
           "median": -0.086162,
-          "alpha": -0.082392,
+          "alpha": null,
           "hitRate": 0.0,
           "members": 1,
           "asOf": "2026-09-08"
@@ -42561,7 +42562,7 @@
         "5D": {
           "return": 0.071584,
           "median": 0.071584,
-          "alpha": 0.092543,
+          "alpha": null,
           "hitRate": 1.0,
           "members": 1,
           "asOf": "2026-09-14"
@@ -42569,7 +42570,7 @@
         "10D": {
           "return": 0.115481,
           "median": 0.115481,
-          "alpha": 0.12344,
+          "alpha": null,
           "hitRate": 1.0,
           "members": 1,
           "asOf": "2026-09-21"
@@ -42577,7 +42578,7 @@
         "20D": {
           "return": -0.140557,
           "median": -0.140557,
-          "alpha": -0.07493,
+          "alpha": null,
           "hitRate": 0.0,
           "members": 1,
           "asOf": "2026-10-13"
@@ -42585,15 +42586,15 @@
         "60D": {
           "return": -0.389687,
           "median": -0.389687,
-          "alpha": -0.266839,
+          "alpha": null,
           "hitRate": 0.0,
           "members": 1,
           "asOf": "2026-12-08"
         },
         "current": {
-          "return": -0.404156,
-          "median": -0.404156,
-          "alpha": -0.274781,
+          "return": -0.407093,
+          "median": -0.407093,
+          "alpha": null,
           "hitRate": 0.0,
           "members": 1,
           "asOf": "2026-12-15"
@@ -43630,43 +43631,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.086162,
-          "benchmark": -0.00377,
-          "alpha": -0.082392,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-08",
           "mature": true
         },
         "5D": {
           "return": 0.071584,
-          "benchmark": -0.020959,
-          "alpha": 0.092543,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-14",
           "mature": true
         },
         "10D": {
           "return": 0.115481,
-          "benchmark": -0.007959,
-          "alpha": 0.12344,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-21",
           "mature": true
         },
         "20D": {
           "return": -0.140557,
-          "benchmark": -0.065627,
-          "alpha": -0.07493,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-13",
           "mature": true
         },
         "60D": {
           "return": -0.389687,
-          "benchmark": -0.122848,
-          "alpha": -0.266839,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-08",
           "mature": true
         },
         "current": {
-          "return": -0.404156,
-          "benchmark": -0.129375,
-          "alpha": -0.274781,
+          "return": -0.407093,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -43682,7 +43683,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -46636,7 +46637,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -52376,7 +52377,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -58773,7 +58774,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -65064,7 +65065,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -66524,7 +66525,7 @@
         "1D": {
           "return": 0.024923,
           "median": 0.020417,
-          "alpha": 0.023777,
+          "alpha": 0.021227,
           "hitRate": 0.7,
           "members": 10,
           "asOf": "2026-09-14"
@@ -66532,7 +66533,7 @@
         "5D": {
           "return": 0.046566,
           "median": 0.042741,
-          "alpha": 0.039317,
+          "alpha": 0.040047,
           "hitRate": 0.9,
           "members": 10,
           "asOf": "2026-09-18"
@@ -66540,7 +66541,7 @@
         "10D": {
           "return": -0.078687,
           "median": -0.086975,
-          "alpha": -0.0487,
+          "alpha": -0.043879,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-09-28"
@@ -66548,7 +66549,7 @@
         "20D": {
           "return": -0.160158,
           "median": -0.190759,
-          "alpha": -0.093024,
+          "alpha": -0.08732,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-10-19"
@@ -66556,15 +66557,15 @@
         "60D": {
           "return": -0.341524,
           "median": -0.371759,
-          "alpha": -0.234998,
+          "alpha": -0.226905,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-14"
         },
         "current": {
-          "return": -0.354055,
+          "return": -0.354342,
           "median": -0.382773,
-          "alpha": -0.244338,
+          "alpha": -0.237306,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-15"
@@ -66723,7 +66724,7 @@
         "1D": {
           "return": 0.031467,
           "median": 0.047872,
-          "alpha": 0.030321,
+          "alpha": 0.02827,
           "hitRate": 0.666667,
           "members": 9,
           "asOf": "2026-09-14"
@@ -66731,7 +66732,7 @@
         "5D": {
           "return": 0.06307,
           "median": 0.045481,
-          "alpha": 0.055821,
+          "alpha": 0.058704,
           "hitRate": 0.888889,
           "members": 9,
           "asOf": "2026-09-18"
@@ -66739,7 +66740,7 @@
         "10D": {
           "return": -0.04737,
           "median": -0.072736,
-          "alpha": -0.017383,
+          "alpha": -0.008045,
           "hitRate": 0.222222,
           "members": 9,
           "asOf": "2026-09-28"
@@ -66747,7 +66748,7 @@
         "20D": {
           "return": -0.116758,
           "median": -0.174838,
-          "alpha": -0.049624,
+          "alpha": -0.037782,
           "hitRate": 0.222222,
           "members": 9,
           "asOf": "2026-10-19"
@@ -66755,15 +66756,15 @@
         "60D": {
           "return": -0.312255,
           "median": -0.330969,
-          "alpha": -0.205729,
+          "alpha": -0.192966,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-12-14"
         },
         "current": {
-          "return": -0.325644,
+          "return": -0.325963,
           "median": -0.339243,
-          "alpha": -0.215927,
+          "alpha": -0.204465,
           "hitRate": 0.0,
           "members": 9,
           "asOf": "2026-12-15"
@@ -66925,7 +66926,7 @@
         "1D": {
           "return": 0.01103,
           "median": 0.001773,
-          "alpha": 0.009884,
+          "alpha": 0.000674,
           "hitRate": 0.6,
           "members": 5,
           "asOf": "2026-09-14"
@@ -66933,7 +66934,7 @@
         "5D": {
           "return": 0.057134,
           "median": 0.045481,
-          "alpha": 0.049885,
+          "alpha": 0.054168,
           "hitRate": 1.0,
           "members": 5,
           "asOf": "2026-09-18"
@@ -66941,7 +66942,7 @@
         "10D": {
           "return": -0.08792,
           "median": -0.074468,
-          "alpha": -0.057933,
+          "alpha": -0.049394,
           "hitRate": 0.0,
           "members": 5,
           "asOf": "2026-09-28"
@@ -66949,7 +66950,7 @@
         "20D": {
           "return": -0.219468,
           "median": -0.211489,
-          "alpha": -0.152334,
+          "alpha": -0.154329,
           "hitRate": 0.0,
           "members": 5,
           "asOf": "2026-10-19"
@@ -66957,15 +66958,15 @@
         "60D": {
           "return": -0.385969,
           "median": -0.414362,
-          "alpha": -0.279443,
+          "alpha": -0.272345,
           "hitRate": 0.0,
           "members": 5,
           "asOf": "2026-12-14"
         },
         "current": {
-          "return": -0.396876,
-          "median": -0.41734,
-          "alpha": -0.287159,
+          "return": -0.39745,
+          "median": -0.420213,
+          "alpha": -0.282043,
           "hitRate": 0.0,
           "members": 5,
           "asOf": "2026-12-15"
@@ -68470,43 +68471,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": 0.047872,
-          "benchmark": 0.001146,
-          "alpha": 0.046726,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-14",
           "mature": true
         },
         "5D": {
           "return": 0.04,
-          "benchmark": 0.007249,
-          "alpha": 0.032751,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-18",
           "mature": true
         },
         "10D": {
           "return": -0.122074,
-          "benchmark": -0.029987,
-          "alpha": -0.092088,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-28",
           "mature": true
         },
         "20D": {
           "return": -0.211489,
-          "benchmark": -0.067134,
-          "alpha": -0.144356,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-19",
           "mature": true
         },
         "60D": {
           "return": -0.414362,
-          "benchmark": -0.106526,
-          "alpha": -0.307835,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-14",
           "mature": true
         },
         "current": {
-          "return": -0.41734,
-          "benchmark": -0.109717,
-          "alpha": -0.307623,
+          "return": -0.420213,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -68522,7 +68523,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -71296,7 +71297,7 @@
       "issues": [
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
@@ -71459,7 +71460,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -72424,7 +72425,7 @@
         "1D": {
           "return": 0.003092,
           "median": -0.002389,
-          "alpha": 0.008405,
+          "alpha": 0.013587,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-09-15"
@@ -72432,7 +72433,7 @@
         "5D": {
           "return": 0.130024,
           "median": 0.074084,
-          "alpha": 0.115325,
+          "alpha": 0.077076,
           "hitRate": 0.9,
           "members": 10,
           "asOf": "2026-09-21"
@@ -72440,7 +72441,7 @@
         "10D": {
           "return": 0.083166,
           "median": 0.011516,
-          "alpha": 0.111911,
+          "alpha": 0.037429,
           "hitRate": 0.7,
           "members": 10,
           "asOf": "2026-09-29"
@@ -72448,23 +72449,23 @@
         "20D": {
           "return": -0.038547,
           "median": -0.084395,
-          "alpha": 0.03336,
+          "alpha": -0.039429,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-20"
         },
         "60D": {
-          "return": -0.189668,
+          "return": -0.19004,
           "median": -0.236909,
-          "alpha": -0.080177,
+          "alpha": -0.122864,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": -0.189668,
+          "return": -0.19004,
           "median": -0.236909,
-          "alpha": -0.080177,
+          "alpha": -0.122864,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -72557,7 +72558,7 @@
         "1D": {
           "return": 0.006211,
           "median": -0.002717,
-          "alpha": 0.011524,
+          "alpha": 0.017052,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-09-15"
@@ -72565,7 +72566,7 @@
         "5D": {
           "return": 0.121899,
           "median": 0.057513,
-          "alpha": 0.1072,
+          "alpha": 0.068049,
           "hitRate": 0.9,
           "members": 10,
           "asOf": "2026-09-21"
@@ -72573,7 +72574,7 @@
         "10D": {
           "return": 0.070662,
           "median": 0.009725,
-          "alpha": 0.099407,
+          "alpha": 0.023536,
           "hitRate": 0.6,
           "members": 10,
           "asOf": "2026-09-29"
@@ -72581,23 +72582,23 @@
         "20D": {
           "return": -0.053509,
           "median": -0.08864,
-          "alpha": 0.018399,
+          "alpha": -0.056052,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-20"
         },
         "60D": {
-          "return": -0.234416,
+          "return": -0.234789,
           "median": -0.300241,
-          "alpha": -0.124926,
+          "alpha": -0.172585,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": -0.234416,
+          "return": -0.234789,
           "median": -0.300241,
-          "alpha": -0.124926,
+          "alpha": -0.172585,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -72623,7 +72624,7 @@
         "1D": {
           "return": 0.000108,
           "median": -0.003461,
-          "alpha": 0.005421,
+          "alpha": 0.010271,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-09-15"
@@ -72631,7 +72632,7 @@
         "5D": {
           "return": 0.132312,
           "median": 0.092213,
-          "alpha": 0.117613,
+          "alpha": 0.079619,
           "hitRate": 0.9,
           "members": 10,
           "asOf": "2026-09-21"
@@ -72639,7 +72640,7 @@
         "10D": {
           "return": 0.082915,
           "median": 0.009725,
-          "alpha": 0.11166,
+          "alpha": 0.03715,
           "hitRate": 0.6,
           "members": 10,
           "asOf": "2026-09-29"
@@ -72647,23 +72648,23 @@
         "20D": {
           "return": -0.050302,
           "median": -0.084395,
-          "alpha": 0.021606,
+          "alpha": -0.052489,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-20"
         },
         "60D": {
-          "return": -0.210131,
+          "return": -0.210504,
           "median": -0.298413,
-          "alpha": -0.100641,
+          "alpha": -0.145602,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": -0.210131,
+          "return": -0.210504,
           "median": -0.298413,
-          "alpha": -0.100641,
+          "alpha": -0.145602,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -72826,7 +72827,7 @@
         "1D": {
           "return": -0.029687,
           "median": -0.029687,
-          "alpha": -0.024374,
+          "alpha": -0.010518,
           "hitRate": 0.0,
           "members": 2,
           "asOf": "2026-09-15"
@@ -72834,7 +72835,7 @@
         "5D": {
           "return": 0.315442,
           "median": 0.315442,
-          "alpha": 0.300743,
+          "alpha": 0.141926,
           "hitRate": 1.0,
           "members": 2,
           "asOf": "2026-09-21"
@@ -72842,7 +72843,7 @@
         "10D": {
           "return": 0.448225,
           "median": 0.448225,
-          "alpha": 0.47697,
+          "alpha": 0.17169,
           "hitRate": 1.0,
           "members": 2,
           "asOf": "2026-09-29"
@@ -72850,23 +72851,23 @@
         "20D": {
           "return": 0.279839,
           "median": 0.279839,
-          "alpha": 0.351746,
+          "alpha": 0.015037,
           "hitRate": 0.5,
           "members": 2,
           "asOf": "2026-10-20"
         },
         "60D": {
-          "return": 0.083195,
-          "median": 0.083195,
-          "alpha": 0.192685,
+          "return": 0.081334,
+          "median": 0.081334,
+          "alpha": 0.081363,
           "hitRate": 0.5,
           "members": 2,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": 0.083195,
-          "median": 0.083195,
-          "alpha": 0.192685,
+          "return": 0.081334,
+          "median": 0.081334,
+          "alpha": 0.081363,
           "hitRate": 0.5,
           "members": 2,
           "asOf": "2026-12-15"
@@ -73835,43 +73836,43 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.043543,
-          "benchmark": -0.005313,
-          "alpha": -0.03823,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-15",
           "mature": true
         },
         "5D": {
           "return": 0.474259,
-          "benchmark": 0.014699,
-          "alpha": 0.45956,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-21",
           "mature": true
         },
         "10D": {
           "return": 0.753505,
-          "benchmark": -0.028745,
-          "alpha": 0.78225,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-29",
           "mature": true
         },
         "20D": {
           "return": 0.616549,
-          "benchmark": -0.071907,
-          "alpha": 0.688456,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-20",
           "mature": true
         },
         "60D": {
-          "return": 0.194517,
-          "benchmark": -0.109491,
-          "alpha": 0.304007,
+          "return": 0.190795,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15",
           "mature": true
         },
         "current": {
-          "return": 0.194517,
-          "benchmark": -0.109491,
-          "alpha": 0.304007,
+          "return": 0.190795,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -73887,7 +73888,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -76765,7 +76766,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -77783,7 +77784,7 @@
         "1D": {
           "return": -0.006329,
           "median": 0.004947,
-          "alpha": -0.013158,
+          "alpha": -0.019674,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-09-16"
@@ -77791,7 +77792,7 @@
         "5D": {
           "return": -0.021067,
           "median": -0.028137,
-          "alpha": -0.042351,
+          "alpha": -0.058438,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-09-22"
@@ -77799,7 +77800,7 @@
         "10D": {
           "return": -0.054601,
           "median": -0.09504,
-          "alpha": -0.033868,
+          "alpha": -0.041859,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-09-30"
@@ -77807,15 +77808,15 @@
         "20D": {
           "return": -0.200895,
           "median": -0.198347,
-          "alpha": -0.12495,
+          "alpha": -0.131093,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-10-21"
         },
         "current": {
-          "return": -0.307339,
+          "return": -0.307377,
           "median": -0.332741,
-          "alpha": -0.202638,
+          "alpha": -0.231212,
           "hitRate": 0.0,
           "members": 10,
           "asOf": "2026-12-15"
@@ -78137,7 +78138,7 @@
         "1D": {
           "return": 0.052534,
           "median": 0.050512,
-          "alpha": 0.045705,
+          "alpha": 0.045749,
           "hitRate": 1.0,
           "members": 6,
           "asOf": "2026-09-16"
@@ -78145,7 +78146,7 @@
         "5D": {
           "return": 0.08808,
           "median": 0.07369,
-          "alpha": 0.066796,
+          "alpha": 0.059669,
           "hitRate": 0.833333,
           "members": 6,
           "asOf": "2026-09-22"
@@ -78153,7 +78154,7 @@
         "10D": {
           "return": -0.021281,
           "median": -0.040364,
-          "alpha": -0.000549,
+          "alpha": -0.008268,
           "hitRate": 0.333333,
           "members": 6,
           "asOf": "2026-09-30"
@@ -78161,15 +78162,15 @@
         "20D": {
           "return": -0.170484,
           "median": -0.163125,
-          "alpha": -0.094538,
+          "alpha": -0.099515,
           "hitRate": 0.0,
           "members": 6,
           "asOf": "2026-10-21"
         },
         "current": {
-          "return": -0.085586,
-          "median": -0.11563,
-          "alpha": 0.019116,
+          "return": -0.085648,
+          "median": -0.115817,
+          "alpha": 0.012033,
           "hitRate": 0.333333,
           "members": 6,
           "asOf": "2026-12-15"
@@ -78743,36 +78744,36 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": 0.052316,
-          "benchmark": 0.006829,
-          "alpha": 0.045486,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-16",
           "mature": true
         },
         "5D": {
           "return": 0.123718,
-          "benchmark": 0.021284,
-          "alpha": 0.102434,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-22",
           "mature": true
         },
         "10D": {
           "return": 0.017314,
-          "benchmark": -0.020733,
-          "alpha": 0.038047,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-09-30",
           "mature": true
         },
         "20D": {
           "return": -0.145601,
-          "benchmark": -0.075946,
-          "alpha": -0.069656,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-21",
           "mature": true
         },
         "current": {
-          "return": -0.050171,
-          "benchmark": -0.104702,
-          "alpha": 0.054531,
+          "return": -0.050544,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -78788,7 +78789,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -81841,15 +81842,16 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
+        "raw-price-cross-source-incomplete:5/15",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 15,
-          "verified": 15,
-          "coveragePct": 100.0,
+          "verified": 5,
+          "coveragePct": 33.33,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
@@ -82001,7 +82003,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -87448,7 +87450,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -92379,22 +92381,23 @@
       "status": "PartiallyVerified",
       "eligibleForPerformanceComparison": false,
       "issues": [
+        "raw-price-cross-source-incomplete:1/12",
         "point-in-time-constituent-snapshot-missing"
       ],
-      "auditedAt": "2026-12-15T11:59:12+08:00",
+      "auditedAt": "2026-12-15T12:53:52+08:00",
       "note": "旧批次已完成可恢复数据的逐项复核；只有原始时点成分、因子来源和至少一个合规价格源可证明时才升级为 Verified。",
       "reverification": {
         "rawPrice": {
           "total": 12,
-          "verified": 12,
-          "coveragePct": 100.0,
+          "verified": 1,
+          "coveragePct": 8.33,
           "bseSingleSource": 0,
           "rule": "signal-day raw OHLC must agree across two independent providers within 0.1%"
         },
         "factorRecompute": {
-          "available": 0,
+          "available": 6,
           "total": 12,
-          "coveragePct": 0.0,
+          "coveragePct": 50.0,
           "cutoff": "2026-09-17",
           "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution"
         },
@@ -92544,7 +92547,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -97893,7 +97896,7 @@
         "行情"
       ]
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -101382,7 +101385,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -102633,7 +102636,7 @@
         "1D": {
           "return": 0.01986,
           "median": 0.003181,
-          "alpha": 0.029638,
+          "alpha": 0.029254,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-10-14"
@@ -102641,7 +102644,7 @@
         "5D": {
           "return": 0.018839,
           "median": -0.033667,
-          "alpha": 0.044012,
+          "alpha": 0.031698,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-10-20"
@@ -102649,7 +102652,7 @@
         "10D": {
           "return": -0.096241,
           "median": -0.227415,
-          "alpha": -0.046989,
+          "alpha": -0.034012,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-27"
@@ -102657,15 +102660,15 @@
         "20D": {
           "return": -0.039043,
           "median": -0.219894,
-          "alpha": 0.007964,
+          "alpha": 0.020926,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-11-10"
         },
         "current": {
-          "return": -0.058212,
+          "return": -0.05834,
           "median": -0.282188,
-          "alpha": 0.006437,
+          "alpha": 0.040797,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -102750,7 +102753,7 @@
         "1D": {
           "return": -0.006877,
           "median": -0.01274,
-          "alpha": 0.002901,
+          "alpha": 0.003725,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-10-14"
@@ -102758,7 +102761,7 @@
         "5D": {
           "return": 0.016084,
           "median": -0.041937,
-          "alpha": 0.041257,
+          "alpha": 0.032303,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-10-20"
@@ -102766,7 +102769,7 @@
         "10D": {
           "return": -0.070516,
           "median": -0.201614,
-          "alpha": -0.020309,
+          "alpha": -0.011163,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-11-03"
@@ -102774,15 +102777,15 @@
         "20D": {
           "return": -0.030224,
           "median": -0.209247,
-          "alpha": 0.018724,
+          "alpha": 0.034721,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-11-17"
         },
         "current": {
-          "return": -0.003052,
+          "return": -0.003433,
           "median": -0.240202,
-          "alpha": 0.061597,
+          "alpha": 0.073295,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -102808,7 +102811,7 @@
         "1D": {
           "return": -0.012916,
           "median": -0.007808,
-          "alpha": -0.003137,
+          "alpha": -0.007495,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-10-14"
@@ -102816,7 +102819,7 @@
         "5D": {
           "return": -0.032875,
           "median": -0.063464,
-          "alpha": -0.007702,
+          "alpha": -0.044213,
           "hitRate": 0.4,
           "members": 10,
           "asOf": "2026-10-20"
@@ -102824,7 +102827,7 @@
         "10D": {
           "return": -0.226251,
           "median": -0.254108,
-          "alpha": -0.176044,
+          "alpha": -0.186754,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-11-03"
@@ -102832,15 +102835,15 @@
         "20D": {
           "return": -0.216885,
           "median": -0.235634,
-          "alpha": -0.167937,
+          "alpha": -0.180677,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-11-17"
         },
         "current": {
-          "return": -0.247792,
+          "return": -0.248301,
           "median": -0.282188,
-          "alpha": -0.183143,
+          "alpha": -0.185618,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-12-15"
@@ -103044,7 +103047,7 @@
         "1D": {
           "return": -0.000935,
           "median": -0.019224,
-          "alpha": 0.008844,
+          "alpha": 0.007754,
           "hitRate": 0.25,
           "members": 12,
           "asOf": "2026-10-14"
@@ -103052,7 +103055,7 @@
         "5D": {
           "return": -0.029515,
           "median": -0.06337,
-          "alpha": -0.004342,
+          "alpha": -0.032879,
           "hitRate": 0.333333,
           "members": 12,
           "asOf": "2026-10-20"
@@ -103060,7 +103063,7 @@
         "10D": {
           "return": -0.238863,
           "median": -0.270683,
-          "alpha": -0.188815,
+          "alpha": -0.199938,
           "hitRate": 0.0,
           "members": 12,
           "asOf": "2026-11-03"
@@ -103068,15 +103071,15 @@
         "20D": {
           "return": -0.241991,
           "median": -0.262632,
-          "alpha": -0.193366,
+          "alpha": -0.208645,
           "hitRate": 0.083333,
           "members": 12,
           "asOf": "2026-11-17"
         },
         "current": {
-          "return": -0.266348,
+          "return": -0.266772,
           "median": -0.27878,
-          "alpha": -0.201699,
+          "alpha": -0.20739,
           "hitRate": 0.083333,
           "members": 12,
           "asOf": "2026-12-15"
@@ -104067,36 +104070,36 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": 0.023315,
-          "benchmark": -0.009779,
-          "alpha": 0.033094,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-14",
           "mature": true
         },
         "5D": {
           "return": 0.129671,
-          "benchmark": -0.025173,
-          "alpha": 0.154844,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-20",
           "mature": true
         },
         "10D": {
           "return": -0.213031,
-          "benchmark": -0.049252,
-          "alpha": -0.163779,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-27",
           "mature": true
         },
         "20D": {
           "return": -0.155701,
-          "benchmark": -0.047007,
-          "alpha": -0.108694,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-10",
           "mature": true
         },
         "current": {
-          "return": -0.367454,
-          "benchmark": -0.064649,
-          "alpha": -0.302806,
+          "return": -0.368732,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -104112,9 +104115,10 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "腾讯",
+            "东方财富"
           ],
-          "maxRelDiff": null,
+          "maxRelDiff": 0.0,
           "returnBasis": "qfq"
         }
       },
@@ -104127,36 +104131,36 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.014286,
-          "benchmark": -0.009779,
-          "alpha": -0.004507,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-14",
           "mature": true
         },
         "5D": {
           "return": 0.096667,
-          "benchmark": -0.025173,
-          "alpha": 0.12184,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-10-20",
           "mature": true
         },
         "10D": {
           "return": -0.161429,
-          "benchmark": -0.058803,
-          "alpha": -0.102626,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-03",
           "mature": true
         },
         "20D": {
           "return": -0.191667,
-          "benchmark": -0.066412,
-          "alpha": -0.125255,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-17",
           "mature": true
         },
         "current": {
-          "return": -0.108333,
-          "benchmark": -0.064649,
-          "alpha": -0.043685,
+          "return": -0.112143,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -104172,7 +104176,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -107029,7 +107033,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -114702,7 +114706,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -119978,7 +119982,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -125738,7 +125742,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -131530,7 +131534,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -137323,7 +137327,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -143040,7 +143044,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -148741,7 +148745,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -150195,7 +150199,7 @@
         "1D": {
           "return": -0.015463,
           "median": -0.00455,
-          "alpha": -0.013611,
+          "alpha": -0.013962,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-11-18"
@@ -150203,7 +150207,7 @@
         "5D": {
           "return": -0.013588,
           "median": -0.024907,
-          "alpha": -0.006737,
+          "alpha": -0.00748,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-11-24"
@@ -150211,23 +150215,23 @@
         "10D": {
           "return": 0.022892,
           "median": -0.019102,
-          "alpha": 6.5e-05,
+          "alpha": 0.004143,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-12-01"
         },
         "20D": {
-          "return": 0.045071,
+          "return": 0.045913,
           "median": 0.037198,
-          "alpha": 0.046873,
+          "alpha": 0.023255,
           "hitRate": 0.7,
           "members": 10,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": 0.045071,
+          "return": 0.045913,
           "median": 0.037198,
-          "alpha": 0.046873,
+          "alpha": 0.023255,
           "hitRate": 0.7,
           "members": 10,
           "asOf": "2026-12-15"
@@ -150370,7 +150374,7 @@
         "1D": {
           "return": -0.021597,
           "median": -0.009602,
-          "alpha": -0.019745,
+          "alpha": -0.020778,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-11-18"
@@ -150378,7 +150382,7 @@
         "5D": {
           "return": -0.049182,
           "median": -0.033048,
-          "alpha": -0.042332,
+          "alpha": -0.04703,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-11-24"
@@ -150386,23 +150390,23 @@
         "10D": {
           "return": -0.028394,
           "median": -0.036106,
-          "alpha": -0.051222,
+          "alpha": -0.052842,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-01"
         },
         "20D": {
-          "return": 0.020511,
+          "return": 0.021353,
           "median": 0.019751,
-          "alpha": 0.022313,
+          "alpha": -0.004033,
           "hitRate": 0.6,
           "members": 10,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": 0.020511,
+          "return": 0.021353,
           "median": 0.019751,
-          "alpha": 0.022313,
+          "alpha": -0.004033,
           "hitRate": 0.6,
           "members": 10,
           "asOf": "2026-12-15"
@@ -150490,7 +150494,7 @@
         "1D": {
           "return": -0.010655,
           "median": -0.005062,
-          "alpha": -0.008804,
+          "alpha": -0.008666,
           "hitRate": 0.384615,
           "members": 13,
           "asOf": "2026-11-18"
@@ -150498,7 +150502,7 @@
         "5D": {
           "return": -0.005293,
           "median": -0.006906,
-          "alpha": 0.001557,
+          "alpha": 0.001691,
           "hitRate": 0.461538,
           "members": 13,
           "asOf": "2026-11-24"
@@ -150506,23 +150510,23 @@
         "10D": {
           "return": -0.003791,
           "median": -0.013813,
-          "alpha": -0.026619,
+          "alpha": -0.025784,
           "hitRate": 0.384615,
           "members": 13,
           "asOf": "2026-12-01"
         },
         "20D": {
-          "return": 0.018757,
+          "return": 0.019405,
           "median": 0.023952,
-          "alpha": 0.020559,
+          "alpha": 0.000653,
           "hitRate": 0.692308,
           "members": 13,
           "asOf": "2026-12-15"
         },
         "current": {
-          "return": 0.018757,
+          "return": 0.019405,
           "median": 0.023952,
-          "alpha": 0.020559,
+          "alpha": 0.000653,
           "hitRate": 0.692308,
           "members": 13,
           "asOf": "2026-12-15"
@@ -151869,36 +151873,36 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.012302,
-          "benchmark": -0.001852,
-          "alpha": -0.010451,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-18",
           "mature": true
         },
         "5D": {
           "return": -0.006906,
-          "benchmark": -0.00685,
-          "alpha": -5.6e-05,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-24",
           "mature": true
         },
         "10D": {
           "return": -0.013813,
-          "benchmark": 0.022828,
-          "alpha": -0.036641,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-01",
           "mature": true
         },
         "20D": {
-          "return": 0.257626,
-          "benchmark": -0.001801,
-          "alpha": 0.259427,
+          "return": 0.266043,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15",
           "mature": true
         },
         "current": {
-          "return": 0.257626,
-          "benchmark": -0.001801,
-          "alpha": 0.259427,
+          "return": 0.266043,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -151914,7 +151918,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -154774,7 +154778,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -157630,7 +157634,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -163095,7 +163099,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -164743,7 +164747,7 @@
         "1D": {
           "return": 0.041999,
           "median": 0.0439,
-          "alpha": 0.026589,
+          "alpha": 0.025726,
           "hitRate": 1.0,
           "members": 6,
           "asOf": "2026-11-30"
@@ -164751,7 +164755,7 @@
         "5D": {
           "return": -0.056493,
           "median": -0.10242,
-          "alpha": -0.045118,
+          "alpha": -0.048122,
           "hitRate": 0.166667,
           "members": 6,
           "asOf": "2026-12-04"
@@ -164759,15 +164763,15 @@
         "10D": {
           "return": -0.107811,
           "median": -0.146342,
-          "alpha": -0.092477,
+          "alpha": -0.09932,
           "hitRate": 0.166667,
           "members": 6,
           "asOf": "2026-12-11"
         },
         "current": {
-          "return": -0.128222,
+          "return": -0.128391,
           "median": -0.144012,
-          "alpha": -0.111462,
+          "alpha": -0.114986,
           "hitRate": 0.166667,
           "members": 6,
           "asOf": "2026-12-15"
@@ -164844,7 +164848,7 @@
         "1D": {
           "return": 0.058633,
           "median": 0.05048,
-          "alpha": 0.043223,
+          "alpha": 0.044591,
           "hitRate": 1.0,
           "members": 10,
           "asOf": "2026-11-30"
@@ -164852,7 +164856,7 @@
         "5D": {
           "return": -0.011432,
           "median": -0.015192,
-          "alpha": -5.7e-05,
+          "alpha": 0.003281,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-12-04"
@@ -164860,15 +164864,15 @@
         "10D": {
           "return": -0.068625,
           "median": -0.07844,
-          "alpha": -0.053291,
+          "alpha": -0.052739,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-12-11"
         },
         "current": {
-          "return": -0.075346,
-          "median": -0.104871,
-          "alpha": -0.058586,
+          "return": -0.075447,
+          "median": -0.105378,
+          "alpha": -0.054669,
           "hitRate": 0.2,
           "members": 10,
           "asOf": "2026-12-15"
@@ -164949,7 +164953,7 @@
         "1D": {
           "return": 0.066015,
           "median": 0.069143,
-          "alpha": 0.050605,
+          "alpha": 0.060456,
           "hitRate": 1.0,
           "members": 3,
           "asOf": "2026-11-30"
@@ -164957,7 +164961,7 @@
         "5D": {
           "return": 0.001381,
           "median": 0.005857,
-          "alpha": 0.012756,
+          "alpha": 0.034183,
           "hitRate": 0.666667,
           "members": 3,
           "asOf": "2026-12-04"
@@ -164965,15 +164969,15 @@
         "10D": {
           "return": -0.014595,
           "median": -0.073594,
-          "alpha": 0.000739,
+          "alpha": 0.030239,
           "hitRate": 0.333333,
           "members": 3,
           "asOf": "2026-12-11"
         },
         "current": {
-          "return": -0.03985,
+          "return": -0.040188,
           "median": -0.099143,
-          "alpha": -0.02309,
+          "alpha": 0.012285,
           "hitRate": 0.333333,
           "members": 3,
           "asOf": "2026-12-15"
@@ -165957,29 +165961,29 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": 0.046313,
-          "benchmark": 0.01541,
-          "alpha": 0.030903,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-11-30",
           "mature": true
         },
         "5D": {
           "return": -0.041475,
-          "benchmark": -0.011375,
-          "alpha": -0.0301,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-04",
           "mature": true
         },
         "10D": {
           "return": -0.073594,
-          "benchmark": -0.015334,
-          "alpha": -0.058261,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-11",
           "mature": true
         },
         "current": {
-          "return": -0.110599,
-          "benchmark": -0.01676,
-          "alpha": -0.093839,
+          "return": -0.111613,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -165995,7 +165999,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -168892,7 +168896,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -170177,7 +170181,7 @@
         "1D": {
           "return": -0.026247,
           "median": -0.021309,
-          "alpha": -0.006624,
+          "alpha": -0.008408,
           "hitRate": 0.3,
           "members": 10,
           "asOf": "2026-12-04"
@@ -170185,15 +170189,15 @@
         "5D": {
           "return": -0.002248,
           "median": 0.008944,
-          "alpha": 0.014644,
+          "alpha": 0.002659,
           "hitRate": 0.5,
           "members": 10,
           "asOf": "2026-12-10"
         },
         "current": {
-          "return": -0.060571,
-          "median": -0.08295,
-          "alpha": -0.035608,
+          "return": -0.059953,
+          "median": -0.079863,
+          "alpha": -0.034205,
           "hitRate": 0.1,
           "members": 10,
           "asOf": "2026-12-15"
@@ -170433,7 +170437,7 @@
         "1D": {
           "return": 0.02267,
           "median": 0.02267,
-          "alpha": 0.042293,
+          "alpha": 0.075155,
           "hitRate": 0.5,
           "members": 2,
           "asOf": "2026-12-04"
@@ -170441,15 +170445,15 @@
         "5D": {
           "return": 0.032492,
           "median": 0.032492,
-          "alpha": 0.049383,
+          "alpha": -0.023746,
           "hitRate": 0.5,
           "members": 2,
           "asOf": "2026-12-10"
         },
         "current": {
-          "return": -0.100001,
-          "median": -0.100001,
-          "alpha": -0.075038,
+          "return": -0.096913,
+          "median": -0.096913,
+          "alpha": -0.101845,
           "hitRate": 0.0,
           "members": 2,
           "asOf": "2026-12-15"
@@ -171172,22 +171176,22 @@
         "source": "合规行情源未复权入场价；收益使用前复权日线",
         "1D": {
           "return": -0.010191,
-          "benchmark": -0.019623,
-          "alpha": 0.009432,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-04",
           "mature": true
         },
         "5D": {
           "return": 0.105621,
-          "benchmark": -0.016892,
-          "alpha": 0.122513,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-10",
           "mature": true
         },
         "current": {
-          "return": -0.073193,
-          "benchmark": -0.024963,
-          "alpha": -0.04823,
+          "return": -0.067017,
+          "benchmark": null,
+          "alpha": null,
           "asOf": "2026-12-15"
         },
         "MFE": {
@@ -171203,7 +171207,7 @@
           "status": "Verified",
           "basis": "raw-open",
           "providers": [
-            "腾讯"
+            "东方财富"
           ],
           "maxRelDiff": null,
           "returnBasis": "qfq"
@@ -174050,7 +174054,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
@@ -179407,7 +179411,7 @@
       "state": "等待下一交易日可成交开盘",
       "note": "信号日当天涨跌属于当日行情表现，不计作策略可交易收益。"
     },
-    "trackingUpdatedAt": "2026-12-15T12:05:38+08:00",
+    "trackingUpdatedAt": "2026-12-15T13:00:22+08:00",
     "backtestMethod": {
       "entry": "信号日后一交易日开盘",
       "exit": "第1/5/10/20/60个交易日收盘",
