@@ -20,19 +20,21 @@
       "002371": {
         "verified": true,
         "rawClose": 765.97,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002384": {
         "verified": true,
         "rawClose": 217.66,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "002916": {
@@ -173,9 +175,9 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 2,
     "total": 17,
-    "coveragePct": 0.0,
+    "coveragePct": 11.76,
     "cutoff": "2026-08-17",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
@@ -224,12 +226,20 @@
         "error": "RemoteDisconnected"
       },
       "688017": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-17",
+        "r20": 0.2037024727466099,
+        "r60": 0.05962725650253087,
+        "mta": "双周期共振"
       },
       "688072": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-08-17",
+        "r20": 0.12872624469923033,
+        "r60": 0.5542963427558016,
+        "mta": "双周期共振"
       },
       "688120": {
         "available": false,
@@ -284,5 +294,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-15T12:53:52+08:00"
+  "auditedAt": "2026-12-16T11:06:09+08:00"
 }

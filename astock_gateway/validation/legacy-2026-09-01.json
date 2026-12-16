@@ -43,10 +43,11 @@
       "000716": {
         "verified": true,
         "rawClose": 5.91,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "000998": {
@@ -133,10 +134,11 @@
       "600359": {
         "verified": true,
         "rawClose": 7.79,
-        "maxRelDiff": null,
+        "maxRelDiff": 0.0,
         "reason": null,
         "providersWithRow": [
-          "腾讯"
+          "腾讯",
+          "东方财富"
         ]
       },
       "600540": {
@@ -169,9 +171,9 @@
     }
   },
   "factorRecompute": {
-    "available": 0,
+    "available": 1,
     "total": 17,
-    "coveragePct": 0.0,
+    "coveragePct": 5.88,
     "cutoff": "2026-09-01",
     "methodology": "current safe qfq factor recomputation capped at historical date; evidence only, not original-factor substitution",
     "stocks": {
@@ -212,8 +214,12 @@
         "error": "RemoteDisconnected"
       },
       "600127": {
-        "available": false,
-        "error": "RemoteDisconnected"
+        "available": true,
+        "barCount": 90,
+        "lastBarDate": "2026-09-01",
+        "r20": 1.3475177304964543,
+        "r60": 1.2327150084317036,
+        "mta": "日周月共振"
       },
       "600251": {
         "available": false,
@@ -283,5 +289,5 @@
     "available": false,
     "rule": "must have a frozen historical constituent/membership snapshot; current membership is not accepted"
   },
-  "auditedAt": "2026-12-15T12:53:52+08:00"
+  "auditedAt": "2026-12-16T11:06:09+08:00"
 }
