@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "version": "v2.9-dynamic-pattern-lab-2",
-  "updatedAt": "2026-12-17T22:19:24+08:00",
+  "updatedAt": "2026-12-17T22:41:08+08:00",
   "sourcePolicyZh": "真实冻结样本用于样本外验证；历史重建样本独立展示，仅用于研究/校准。两者不合并样本数、不合并收益、不共享可信度评级。",
   "overall": {
     "sampleCount": 542,
@@ -21,12 +21,30 @@
         "p90": 0.0585618
       },
       "2D": {
-        "members": 0,
-        "mature": false
+        "members": 503,
+        "mature": true,
+        "meanReturn": -0.00385815,
+        "medianReturn": -0.00396825,
+        "hitRate": 0.46520875,
+        "meanAlpha": -0.00051063,
+        "medianAlpha": -0.00424388,
+        "p10": -0.08790086,
+        "p25": -0.03923391,
+        "p75": 0.02748651,
+        "p90": 0.07498593
       },
       "3D": {
-        "members": 0,
-        "mature": false
+        "members": 503,
+        "mature": true,
+        "meanReturn": -0.00497518,
+        "medianReturn": -0.01390096,
+        "hitRate": 0.40755467,
+        "meanAlpha": 0.00082489,
+        "medianAlpha": -0.00901671,
+        "p10": -0.09578921,
+        "p25": -0.05395725,
+        "p75": 0.03267195,
+        "p90": 0.09491986
       },
       "5D": {
         "members": 541,
@@ -68,8 +86,17 @@
         "p90": 0.0645896
       },
       "40D": {
-        "members": 0,
-        "mature": false
+        "members": 299,
+        "mature": true,
+        "meanReturn": -0.20464536,
+        "medianReturn": -0.2323601,
+        "hitRate": 0.14046823,
+        "meanAlpha": -0.09545351,
+        "medianAlpha": -0.12160018,
+        "p10": -0.42296718,
+        "p25": -0.32879081,
+        "p75": -0.11462536,
+        "p90": 0.03024797
       },
       "60D": {
         "members": 271,
@@ -95,7 +122,7 @@
     },
     "medianMFE": 0.091113,
     "medianMAE": -0.277778,
-    "medianMaxDrawdown": null
+    "medianMaxDrawdown": -0.31258645
   },
   "horizonGroups": {
     "shortTerm": [
@@ -1208,6 +1235,20 @@
       "members": 542
     },
     {
+      "day": 2,
+      "meanReturn": -0.00385815,
+      "medianReturn": -0.00396825,
+      "meanAlpha": -0.00051063,
+      "members": 503
+    },
+    {
+      "day": 3,
+      "meanReturn": -0.00497518,
+      "medianReturn": -0.01390096,
+      "meanAlpha": 0.00082489,
+      "members": 503
+    },
+    {
       "day": 5,
       "meanReturn": -0.01185096,
       "medianReturn": -0.016418,
@@ -1227,6 +1268,13 @@
       "medianReturn": -0.108885,
       "meanAlpha": -0.055908,
       "members": 469
+    },
+    {
+      "day": 40,
+      "meanReturn": -0.20464536,
+      "medianReturn": -0.2323601,
+      "meanAlpha": -0.09545351,
+      "members": 299
     },
     {
       "day": 60,
@@ -1290,52 +1338,52 @@
     },
     "3D": {
       "horizon": "3D",
-      "members": 0,
+      "members": 503,
       "bins": [
         {
           "label": "<-5%",
-          "count": 0,
-          "share": null
+          "count": 136,
+          "share": 0.27037773
         },
         {
           "label": "-5~-3%",
-          "count": 0,
-          "share": null
+          "count": 60,
+          "share": 0.11928429
         },
         {
           "label": "-3~-1%",
-          "count": 0,
-          "share": null
+          "count": 72,
+          "share": 0.14314115
         },
         {
           "label": "-1~0%",
-          "count": 0,
-          "share": null
+          "count": 28,
+          "share": 0.055666
         },
         {
           "label": "0~1%",
-          "count": 0,
-          "share": null
+          "count": 23,
+          "share": 0.04572565
         },
         {
           "label": "1~3%",
-          "count": 0,
-          "share": null
+          "count": 54,
+          "share": 0.10735586
         },
         {
           "label": "3~5%",
-          "count": 0,
-          "share": null
+          "count": 27,
+          "share": 0.05367793
         },
         {
           "label": "5~10%",
-          "count": 0,
-          "share": null
+          "count": 57,
+          "share": 0.11332008
         },
         {
           "label": ">10%",
-          "count": 0,
-          "share": null
+          "count": 46,
+          "share": 0.09145129
         }
       ]
     },
@@ -3399,8 +3447,39 @@
   ],
   "pathClusters": {
     "methodZh": "第一期使用透明规则分型；样本量充足后再升级为无监督路径聚类，并保留版本号避免事后改口径。",
-    "matureSamples": 0,
-    "clusters": []
+    "matureSamples": 503,
+    "clusters": [
+      {
+        "name": "失败下跌型",
+        "sampleCount": 203,
+        "share": 0.40357853,
+        "medianFiveDayReturn": -0.094188
+      },
+      {
+        "name": "其他演化型",
+        "sampleCount": 95,
+        "share": 0.1888668,
+        "medianFiveDayReturn": 0.026569
+      },
+      {
+        "name": "横盘蓄势型",
+        "sampleCount": 87,
+        "share": 0.17296223,
+        "medianFiveDayReturn": -0.002133
+      },
+      {
+        "name": "快速启动型",
+        "sampleCount": 73,
+        "share": 0.14512922,
+        "medianFiveDayReturn": 0.074401
+      },
+      {
+        "name": "回踩再涨型",
+        "sampleCount": 45,
+        "share": 0.08946322,
+        "medianFiveDayReturn": 0.069128
+      }
+    ]
   },
   "successFailure": {
     "definitionZh": "成功：5日收益≥+3%；失败：5日收益≤-3%。中间样本不强行归类。",
