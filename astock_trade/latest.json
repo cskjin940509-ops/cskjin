@@ -788,111 +788,12 @@
       ]
     }
   ],
-  "setupCandidates": [
-    {
-      "code": "600690",
-      "name": "海尔智家",
-      "sector": "白色家电",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "等待触发",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 76.6,
-        "historical": {
-          "samples": 13,
-          "win5D": 0.3077,
-          "avg5D": 0.0063,
-          "avgMFE5D": 0.0335,
-          "avgMAE5D": -0.0312
-        }
-      },
-      "quote": {
-        "price": 23.21,
-        "changePct": -1.15,
-        "open": 23.29,
-        "high": 23.58,
-        "low": 23.15,
-        "dayLowToHighPct": 1.86,
-        "quoteTime": "20261217161449"
-      },
-      "entryZone": [
-        22.75,
-        23.21
-      ],
-      "triggerPrice": 22.98,
-      "stopLoss": 22.282,
-      "takeProfit1": 24.028,
-      "takeProfit2": 24.726,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 22.282",
-      "reasons": [
-        "趋势回踩",
-        "形态分 77",
-        "距MA20 +0.87 ATR",
-        "主力资金占比 +7.31%"
-      ]
-    },
-    {
-      "code": "600060",
-      "name": "海信视像",
-      "sector": "彩电",
-      "official": false,
-      "tailCore": false,
-      "poolTags": [],
-      "action": "等待触发",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 73.5,
-        "historical": {
-          "samples": 14,
-          "win5D": 0.2143,
-          "avg5D": -0.0058,
-          "avgMFE5D": 0.0184,
-          "avgMAE5D": -0.041
-        }
-      },
-      "quote": {
-        "price": 29.18,
-        "changePct": -2.24,
-        "open": 29.32,
-        "high": 30.18,
-        "low": 29.05,
-        "dayLowToHighPct": 3.89,
-        "quoteTime": "20261217161446"
-      },
-      "entryZone": [
-        28.835,
-        29.417
-      ],
-      "triggerPrice": 29.126,
-      "stopLoss": 27.972,
-      "takeProfit1": 30.856,
-      "takeProfit2": 32.01,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 27.972",
-      "reasons": [
-        "趋势回踩",
-        "形态分 73",
-        "距MA20 +0.90 ATR",
-        "主力资金占比 -7.58%"
-      ]
-    }
-  ],
+  "setupCandidates": [],
   "summary": {
     "official": 18,
     "officialBuy": 0,
     "officialWatch": 0,
-    "expandedSetupCandidates": 2
+    "expandedSetupCandidates": 0
   },
   "rules": {
     "entry": "只在形态+价格区间同时满足时给“买入候选”；过度延伸、破位或接近涨停默认不追。",
@@ -905,5 +806,10 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ]
+  ],
+  "marketSetupScan": {
+    "state": "skipped",
+    "reason": "outside-exchange-scan-window",
+    "checkedAt": "2026-12-17T19:20:54.867694+08:00"
+  }
 }
