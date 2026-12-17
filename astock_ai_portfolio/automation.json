@@ -7,17 +7,17 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261217-093653",
-  "lastRunAt": "2026-12-17T09:36:53+08:00",
-  "lastSuccessAt": "2026-12-17T09:36:53+08:00",
+  "cycleId": "20261217-095055",
+  "lastRunAt": "2026-12-17T09:50:55+08:00",
+  "lastSuccessAt": "2026-12-17T09:50:55+08:00",
   "lastTradeAt": "2026-12-16T09:40:53+08:00",
-  "status": "BLOCKED_STALE_RADAR",
-  "statusZh": "后台已运行，但雷达超过15分钟，禁止旧信号开仓；持仓保护已使用新行情独立检查",
+  "status": "NO_ACTION",
+  "statusZh": "30只2026-12-15收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
   "runSource": "local-validation",
   "sessionOpen": true,
-  "radarCapturedAt": "2026-12-16T10:11:01+08:00",
-  "radarFresh": false,
-  "radarAgeSeconds": 84352.7,
+  "radarCapturedAt": "2026-12-17T09:37:33+08:00",
+  "radarFresh": true,
+  "radarAgeSeconds": 802.1,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
@@ -55,8 +55,8 @@
           "name": "芒果超媒",
           "rank": 1,
           "limitPrice": 23.4318,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价23.43"
         },
         {
           "batchId": "B0038-2026-12-14",
@@ -125,8 +125,8 @@
           "name": "宁德时代",
           "rank": 9,
           "limitPrice": 203.644,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价203.64"
         },
         {
           "batchId": "B0038-2026-12-14",
@@ -245,8 +245,8 @@
           "name": "斯菱智驱",
           "rank": 21,
           "limitPrice": 122.6666,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价122.67"
         },
         {
           "batchId": "B0038-2026-12-14",
