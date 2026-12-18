@@ -7,17 +7,17 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261218-102558",
-  "lastRunAt": "2026-12-18T10:25:58+08:00",
-  "lastSuccessAt": "2026-12-18T10:25:58+08:00",
+  "cycleId": "20261218-104054",
+  "lastRunAt": "2026-12-18T10:40:54+08:00",
+  "lastSuccessAt": "2026-12-18T10:40:54+08:00",
   "lastTradeAt": "2026-12-18T09:30:23+08:00",
-  "status": "BLOCKED_STALE_RADAR",
-  "statusZh": "后台已运行，但雷达超过15分钟，禁止旧信号开仓；持仓保护已使用新行情独立检查",
+  "status": "NO_ACTION",
+  "statusZh": "30只2026-12-17收盘候选已冻结；T+1按98%低吸限价或收盘窗口兜底执行",
   "runSource": "local-validation",
   "sessionOpen": true,
-  "radarCapturedAt": "2026-12-18T09:40:14+08:00",
-  "radarFresh": false,
-  "radarAgeSeconds": 2744.7,
+  "radarCapturedAt": "2026-12-18T10:36:16+08:00",
+  "radarFresh": true,
+  "radarAgeSeconds": 278.7,
   "actionsThisCycle": 0,
   "buyActionsThisCycle": 0,
   "sellActionsThisCycle": 0,
@@ -105,8 +105,8 @@
           "name": "长华集团",
           "rank": 6,
           "limitPrice": 11.0838,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价11.08"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0039-2026-12-15",
@@ -135,8 +135,8 @@
           "name": "宝信软件",
           "rank": 9,
           "limitPrice": 16.4934,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价16.49"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0039-2026-12-15",
@@ -205,8 +205,8 @@
           "name": "华阳集团",
           "rank": 16,
           "limitPrice": 22.9222,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价22.92"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0039-2026-12-15",
@@ -225,8 +225,8 @@
           "name": "万丰奥威",
           "rank": 18,
           "limitPrice": 8.2124,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价8.21"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0039-2026-12-15",
@@ -345,8 +345,8 @@
           "name": "三六零",
           "rank": 3,
           "limitPrice": 8.0752,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价8.08"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         }
       ],
       "pendingExits": [],
