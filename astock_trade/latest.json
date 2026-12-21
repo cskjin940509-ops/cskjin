@@ -1,14 +1,858 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T14:15:09+08:00",
+  "generatedAt": "2026-12-21T14:33:37+08:00",
   "phase": "LIVE",
   "officialDate": "2026-12-09",
-  "officialPlans": [],
+  "officialPlans": [
+    {
+      "code": "001306",
+      "name": "夏厦精密",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "action": "买入候选",
+      "setup": {
+        "type": "TREND_PULLBACK",
+        "label": "趋势回踩",
+        "score": 87.9,
+        "historical": {
+          "samples": 10,
+          "win5D": 0.7,
+          "avg5D": 0.0073,
+          "avgMFE5D": 0.0625,
+          "avgMAE5D": -0.0365
+        }
+      },
+      "quote": {
+        "price": 66.67,
+        "changePct": -0.99,
+        "open": 67.35,
+        "high": 68.34,
+        "low": 65.5,
+        "dayLowToHighPct": 4.34,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": [
+        65.544,
+        66.868
+      ],
+      "triggerPrice": 66.206,
+      "stopLoss": 62.234,
+      "takeProfit1": 72.165,
+      "takeProfit2": 76.137,
+      "riskReward1": 1.5,
+      "preferredWindow": "09:40-11:00 / 13:15-14:45",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "收盘/有效价格跌破 62.234",
+      "reasons": [
+        "趋势回踩",
+        "形态分 88",
+        "距MA20 +1.70 ATR",
+        "主力资金占比 +4.63%"
+      ]
+    },
+    {
+      "code": "603040",
+      "name": "新坐标",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 51.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 50.08,
+        "changePct": 0.85,
+        "open": 50.43,
+        "high": 51.25,
+        "low": 49.2,
+        "dayLowToHighPct": 4.17,
+        "quoteTime": "20261221143333"
+      },
+      "entryZone": null,
+      "triggerPrice": 48.33,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 51",
+        "距MA20 +1.96 ATR",
+        "主力资金占比 +11.79%"
+      ]
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "sector": "IPv6",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "OVEREXTENDED",
+        "label": "过度延伸/追高风险",
+        "score": 51.0,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.65,
+        "changePct": 7.29,
+        "open": 7.45,
+        "high": 7.82,
+        "low": 7.27,
+        "dayLowToHighPct": 7.57,
+        "quoteTime": "20261221143334"
+      },
+      "entryZone": null,
+      "triggerPrice": 7.839,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "过度延伸/追高风险",
+        "形态分 51",
+        "距MA20 +0.79 ATR",
+        "主力资金占比 +47.69%"
+      ]
+    },
+    {
+      "code": "300456",
+      "name": "赛微电子",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B2",
+        "B3",
+        "B4",
+        "B23"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 50.5,
+        "historical": {}
+      },
+      "quote": {
+        "price": 25.99,
+        "changePct": -1.85,
+        "open": 26.25,
+        "high": 26.47,
+        "low": 25.71,
+        "dayLowToHighPct": 2.96,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 25.453,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 51",
+        "距MA20 +0.87 ATR",
+        "主力资金占比 +7.59%"
+      ]
+    },
+    {
+      "code": "601579",
+      "name": "会稽山",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 49.6,
+        "historical": {}
+      },
+      "quote": {
+        "price": 24.98,
+        "changePct": 4.3,
+        "open": 23.99,
+        "high": 25.5,
+        "low": 23.99,
+        "dayLowToHighPct": 6.29,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 25.601,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 50",
+        "距MA20 +1.06 ATR",
+        "主力资金占比 +3.15%"
+      ]
+    },
+    {
+      "code": "600498",
+      "name": "烽火通信",
+      "sector": "IPv6",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 48.7,
+        "historical": {}
+      },
+      "quote": {
+        "price": 28.88,
+        "changePct": 1.76,
+        "open": 28.37,
+        "high": 29.37,
+        "low": 28.3,
+        "dayLowToHighPct": 3.78,
+        "quoteTime": "20261221143333"
+      },
+      "entryZone": null,
+      "triggerPrice": 29.503,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 49",
+        "距MA20 +0.12 ATR",
+        "主力资金占比 -1.72%"
+      ]
+    },
+    {
+      "code": "688469",
+      "name": "芯联集成-U",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B2"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 48.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 6.78,
+        "changePct": 0.44,
+        "open": 6.74,
+        "high": 6.83,
+        "low": 6.7,
+        "dayLowToHighPct": 1.94,
+        "quoteTime": "20261221143335"
+      },
+      "entryZone": null,
+      "triggerPrice": 6.774,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 -0.36 ATR",
+        "主力资金占比 -2.86%"
+      ]
+    },
+    {
+      "code": "688820",
+      "name": "盛合晶微",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B2"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 48.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 137.9,
+        "changePct": -5.47,
+        "open": 144.0,
+        "high": 144.99,
+        "low": 135.0,
+        "dayLowToHighPct": 7.4,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 151.256,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 +0.01 ATR",
+        "主力资金占比 -2.92%"
+      ]
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "sector": "IPv6",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "OVEREXTENDED",
+        "label": "过度延伸/追高风险",
+        "score": 48.2,
+        "historical": {}
+      },
+      "quote": {
+        "price": 7.55,
+        "changePct": 10.06,
+        "open": 7.18,
+        "high": 7.55,
+        "low": 6.98,
+        "dayLowToHighPct": 8.17,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 6.713,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "过度延伸/追高风险",
+        "形态分 48",
+        "距MA20 +2.82 ATR",
+        "主力资金占比 +11.17%",
+        "接近涨停，按追高风险处理"
+      ]
+    },
+    {
+      "code": "603273",
+      "name": "天元智能",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 47.9,
+        "historical": {}
+      },
+      "quote": {
+        "price": 13.83,
+        "changePct": 3.52,
+        "open": 13.4,
+        "high": 13.97,
+        "low": 13.35,
+        "dayLowToHighPct": 4.64,
+        "quoteTime": "20261221143335"
+      },
+      "entryZone": null,
+      "triggerPrice": 14.137,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 +0.64 ATR",
+        "主力资金占比 -5.38%"
+      ]
+    },
+    {
+      "code": "688396",
+      "name": "华润微",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B2"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 47.8,
+        "historical": {}
+      },
+      "quote": {
+        "price": 48.18,
+        "changePct": 0.58,
+        "open": 47.85,
+        "high": 48.63,
+        "low": 47.69,
+        "dayLowToHighPct": 1.97,
+        "quoteTime": "20261221143335"
+      },
+      "entryZone": null,
+      "triggerPrice": 48.816,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 -0.21 ATR",
+        "主力资金占比 -5.81%"
+      ]
+    },
+    {
+      "code": "000521",
+      "name": "长虹美菱",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "NONE",
+        "label": "暂无可买形态",
+        "score": 47.6,
+        "historical": {}
+      },
+      "quote": {
+        "price": 5.32,
+        "changePct": 3.91,
+        "open": 5.01,
+        "high": 5.5,
+        "low": 4.96,
+        "dayLowToHighPct": 10.89,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 5.919,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "暂无可买形态",
+        "形态分 48",
+        "距MA20 +0.02 ATR",
+        "主力资金占比 -6.94%"
+      ]
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "sector": "昨日连板",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "OVEREXTENDED",
+        "label": "过度延伸/追高风险",
+        "score": 47.4,
+        "historical": {}
+      },
+      "quote": {
+        "price": 29.31,
+        "changePct": 6.31,
+        "open": 27.88,
+        "high": 30.33,
+        "low": 27.15,
+        "dayLowToHighPct": 11.71,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 23.582,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "过度延伸/追高风险",
+        "形态分 47",
+        "距MA20 +5.83 ATR",
+        "主力资金占比 +6.84%"
+      ]
+    },
+    {
+      "code": "300921",
+      "name": "南凌科技",
+      "sector": "IPv6",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "OVEREXTENDED",
+        "label": "过度延伸/追高风险",
+        "score": 46.8,
+        "historical": {}
+      },
+      "quote": {
+        "price": 15.06,
+        "changePct": 12.56,
+        "open": 13.48,
+        "high": 15.66,
+        "low": 13.45,
+        "dayLowToHighPct": 16.43,
+        "quoteTime": "20261221143333"
+      },
+      "entryZone": null,
+      "triggerPrice": 13.347,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "过度延伸/追高风险",
+        "形态分 47",
+        "距MA20 +2.34 ATR",
+        "主力资金占比 +4.03%"
+      ]
+    },
+    {
+      "code": "300369",
+      "name": "绿盟科技",
+      "sector": "IPv6",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "OVEREXTENDED",
+        "label": "过度延伸/追高风险",
+        "score": 46.7,
+        "historical": {}
+      },
+      "quote": {
+        "price": 15.87,
+        "changePct": 11.68,
+        "open": 14.7,
+        "high": 16.77,
+        "low": 14.39,
+        "dayLowToHighPct": 16.54,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 13.63,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "过度延伸/追高风险",
+        "形态分 47",
+        "距MA20 +2.50 ATR",
+        "主力资金占比 +3.43%"
+      ]
+    },
+    {
+      "code": "001255",
+      "name": "博菲电气",
+      "sector": "昨日打二板以上表现",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 41.3,
+        "historical": {}
+      },
+      "quote": {
+        "price": 20.94,
+        "changePct": 2.1,
+        "open": 20.48,
+        "high": 21.04,
+        "low": 20.3,
+        "dayLowToHighPct": 3.65,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 24.417,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 41",
+        "距MA20 -0.78 ATR",
+        "主力资金占比 +11.47%"
+      ]
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B2",
+        "B3",
+        "B4",
+        "B23"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 40.3,
+        "historical": {}
+      },
+      "quote": {
+        "price": 117.1,
+        "changePct": -2.54,
+        "open": 120.0,
+        "high": 120.0,
+        "low": 117.06,
+        "dayLowToHighPct": 2.51,
+        "quoteTime": "20261221143336"
+      },
+      "entryZone": null,
+      "triggerPrice": 123.405,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -1.81 ATR",
+        "主力资金占比 +6.65%"
+      ]
+    },
+    {
+      "code": "688347",
+      "name": "华虹宏力",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B12",
+        "B13",
+        "B23"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 39.9,
+        "historical": {}
+      },
+      "quote": {
+        "price": 180.83,
+        "changePct": -4.98,
+        "open": 188.88,
+        "high": 190.3,
+        "low": 179.5,
+        "dayLowToHighPct": 6.02,
+        "quoteTime": "20261221143334"
+      },
+      "entryZone": null,
+      "triggerPrice": 199.718,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 40",
+        "距MA20 -1.52 ATR",
+        "主力资金占比 +4.72%"
+      ]
+    },
+    {
+      "code": "688249",
+      "name": "晶合集成",
+      "sector": "集成电路制造",
+      "official": true,
+      "tailCore": false,
+      "poolTags": [
+        "B1",
+        "B2",
+        "B12"
+      ],
+      "action": "不建议买",
+      "setup": {
+        "type": "BROKEN",
+        "label": "跌破趋势支撑",
+        "score": 38.3,
+        "historical": {}
+      },
+      "quote": {
+        "price": 27.51,
+        "changePct": 0.11,
+        "open": 27.26,
+        "high": 27.84,
+        "low": 27.2,
+        "dayLowToHighPct": 2.35,
+        "quoteTime": "20261221143333"
+      },
+      "entryZone": null,
+      "triggerPrice": 27.728,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward1": null,
+      "preferredWindow": "触发价出现后再评估",
+      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
+      "tPlusOne": true,
+      "invalidation": "未形成可执行入场，不设交易止损",
+      "reasons": [
+        "跌破趋势支撑",
+        "形态分 38",
+        "距MA20 -0.56 ATR",
+        "主力资金占比 -3.49%"
+      ]
+    }
+  ],
   "setupCandidates": [],
   "summary": {
-    "official": 0,
-    "officialBuy": 0,
+    "official": 19,
+    "officialBuy": 1,
     "officialWatch": 0,
     "expandedSetupCandidates": 0
   },
@@ -23,5 +867,9 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ]
+  ],
+  "marketSetupScan": {
+    "state": "skipped",
+    "reason": "official-has-live-buy"
+  }
 }
