@@ -4,30 +4,30 @@
   "mode": "A股原选股池 · T+1八批轮动模拟执行",
   "simulated": true,
   "disclaimerZh": "这是按真实时点数据生成的模拟影子组合，不会向券商发送订单，也不代表收益保证。",
-  "updatedAt": "2026-12-21T14:34:38+08:00",
-  "radarCapturedAt": "2026-12-21T09:40:36+08:00",
+  "updatedAt": "2026-12-21T14:51:40+08:00",
+  "radarCapturedAt": "2026-12-21T14:51:12+08:00",
   "radarStatus": "RadarLive",
   "summary": {
     "initialCapital": 20000000.0,
     "capitalCapacity": 20000000.0,
     "inceptionCapital": 1000000.0,
-    "totalAssets": 19650751.88,
+    "totalAssets": 19648480.21,
     "fundUnits": 19341487.5886677,
-    "unitNav": 1.01599,
-    "cumulativeNav": 1.01599,
-    "cash": 19297852.88,
-    "marketValue": 352899.0,
-    "positionPct": 1.8,
-    "cashPct": 98.2,
-    "todayReturnPct": -0.026666386423623845,
-    "cumulativeReturnPct": 1.599,
+    "unitNav": 1.015872,
+    "cumulativeNav": 1.015872,
+    "cash": 17551345.21,
+    "marketValue": 2097135.0,
+    "positionPct": 10.67,
+    "cashPct": 89.33,
+    "todayReturnPct": -0.038223460539665854,
+    "cumulativeReturnPct": 1.587,
     "realizedPnl": -346912.7,
-    "floatingPnl": -2358.36,
+    "floatingPnl": -4629.54,
     "maxDrawdownPct": -4.7992,
     "maxDrawdownFrequency": "DAILY_CLOSE_UNIT_NAV",
     "intradayObservedMaxDrawdownPct": -5.736,
     "missingBackendBusinessDays": 20,
-    "positionCount": 2,
+    "positionCount": 6,
     "sellDecisionCount": 512,
     "profitableSellCount": 210,
     "winRatePct": 41.02,
@@ -38,6 +38,214 @@
     "dailyCloseDrawdownStatus": "VALID"
   },
   "positions": [
+    {
+      "code": "002842",
+      "name": "翔鹭钨业",
+      "sector": "钨",
+      "qty": 19400,
+      "avgCost": 22.5557,
+      "costAmount": 437581.16,
+      "entryPrice": 22.55,
+      "entryReferencePrice": 22.54,
+      "entryPriceSource": "T+1实时行情/日内最低价触发",
+      "entryTimestamp": "2026-12-21T14:51:38+08:00",
+      "entryDate": "2026-12-21",
+      "initialWeightTarget": 0.0225,
+      "lastPrice": 22.54,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
+      "missingRadarCount": 0,
+      "partialProfitTaken": false,
+      "seenTradeDates": [
+        "2026-12-21"
+      ],
+      "buyScore": 73.03,
+      "buyReasonZh": "T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "dailyBuyQty": {
+        "2026-12-21": 19400
+      },
+      "currentPrice": 22.54,
+      "marketValue": 437276.0,
+      "floatingPnl": -304.58,
+      "floatingReturnPct": -0.07,
+      "currentWeightPct": 2.23,
+      "tradingDaysObserved": 1,
+      "currentActionZh": "继续持有并跟踪",
+      "valuationQuoteAt": "20261221145130",
+      "marketChangePct": 4.788470478847029,
+      "decisionPlan": {
+        "actionZh": "继续持有并跟踪",
+        "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
+        "hardStopPrice": null,
+        "trailingStopPrice": null,
+        "takeProfitZh": "完整日线到达后冻结主动止盈目标。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
+        "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
+      },
+      "holdingState": null,
+      "hardStopPrice": null,
+      "trailingStopPrice": null,
+      "atrFallback": null,
+      "completeObservedDays": null,
+      "invalidDayStreak": null,
+      "profitPlan50": null
+    },
+    {
+      "code": "000657",
+      "name": "中钨高新",
+      "sector": "钨",
+      "qty": 11900,
+      "avgCost": 36.6793,
+      "costAmount": 436483.88,
+      "entryPrice": 36.67,
+      "entryReferencePrice": 36.65,
+      "entryPriceSource": "T+1实时行情/日内最低价触发",
+      "entryTimestamp": "2026-12-21T14:51:38+08:00",
+      "entryDate": "2026-12-21",
+      "initialWeightTarget": 0.0225,
+      "lastPrice": 36.65,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
+      "missingRadarCount": 0,
+      "partialProfitTaken": false,
+      "seenTradeDates": [
+        "2026-12-21"
+      ],
+      "buyScore": 74.12,
+      "buyReasonZh": "T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "dailyBuyQty": {
+        "2026-12-21": 11900
+      },
+      "currentPrice": 36.65,
+      "marketValue": 436135.0,
+      "floatingPnl": -348.67,
+      "floatingReturnPct": -0.08,
+      "currentWeightPct": 2.22,
+      "tradingDaysObserved": 1,
+      "currentActionZh": "继续持有并跟踪",
+      "valuationQuoteAt": "20261221145130",
+      "marketChangePct": 1.8621456364647182,
+      "decisionPlan": {
+        "actionZh": "继续持有并跟踪",
+        "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
+        "hardStopPrice": null,
+        "trailingStopPrice": null,
+        "takeProfitZh": "完整日线到达后冻结主动止盈目标。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
+        "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
+      },
+      "holdingState": null,
+      "hardStopPrice": null,
+      "trailingStopPrice": null,
+      "atrFallback": null,
+      "completeObservedDays": null,
+      "invalidDayStreak": null,
+      "profitPlan50": null
+    },
+    {
+      "code": "002378",
+      "name": "章源钨业",
+      "sector": "钨",
+      "qty": 27300,
+      "avgCost": 16.0241,
+      "costAmount": 437457.13,
+      "entryPrice": 16.02,
+      "entryReferencePrice": 16.01,
+      "entryPriceSource": "T+1实时行情/日内最低价触发",
+      "entryTimestamp": "2026-12-21T14:51:38+08:00",
+      "entryDate": "2026-12-21",
+      "initialWeightTarget": 0.0225,
+      "lastPrice": 16.01,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
+      "missingRadarCount": 0,
+      "partialProfitTaken": false,
+      "seenTradeDates": [
+        "2026-12-21"
+      ],
+      "buyScore": 74.07,
+      "buyReasonZh": "T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "dailyBuyQty": {
+        "2026-12-21": 27300
+      },
+      "currentPrice": 16.01,
+      "marketValue": 437073.0,
+      "floatingPnl": -384.93,
+      "floatingReturnPct": -0.09,
+      "currentWeightPct": 2.22,
+      "tradingDaysObserved": 1,
+      "currentActionZh": "继续持有并跟踪",
+      "valuationQuoteAt": "20261221145130",
+      "marketChangePct": 1.0732323232323315,
+      "decisionPlan": {
+        "actionZh": "继续持有并跟踪",
+        "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
+        "hardStopPrice": null,
+        "trailingStopPrice": null,
+        "takeProfitZh": "完整日线到达后冻结主动止盈目标。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
+        "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
+      },
+      "holdingState": null,
+      "hardStopPrice": null,
+      "trailingStopPrice": null,
+      "atrFallback": null,
+      "completeObservedDays": null,
+      "invalidDayStreak": null,
+      "profitPlan50": null
+    },
+    {
+      "code": "600549",
+      "name": "厦门钨业",
+      "sector": "钨",
+      "qty": 12500,
+      "avgCost": 34.7988,
+      "costAmount": 434985.5,
+      "entryPrice": 34.79,
+      "entryReferencePrice": 34.77,
+      "entryPriceSource": "T+1实时行情/日内最低价触发",
+      "entryTimestamp": "2026-12-21T14:51:38+08:00",
+      "entryDate": "2026-12-21",
+      "initialWeightTarget": 0.0225,
+      "lastPrice": 34.77,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
+      "missingRadarCount": 0,
+      "partialProfitTaken": false,
+      "seenTradeDates": [
+        "2026-12-21"
+      ],
+      "buyScore": 79.26,
+      "buyReasonZh": "T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "dailyBuyQty": {
+        "2026-12-21": 12500
+      },
+      "currentPrice": 34.77,
+      "marketValue": 434625.0,
+      "floatingPnl": -360.0,
+      "floatingReturnPct": -0.08,
+      "currentWeightPct": 2.21,
+      "tradingDaysObserved": 1,
+      "currentActionZh": "继续持有并跟踪",
+      "valuationQuoteAt": "20261221145129",
+      "marketChangePct": 2.5663716814159354,
+      "decisionPlan": {
+        "actionZh": "继续持有并跟踪",
+        "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
+        "hardStopPrice": null,
+        "trailingStopPrice": null,
+        "takeProfitZh": "完整日线到达后冻结主动止盈目标。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
+        "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
+      },
+      "holdingState": null,
+      "hardStopPrice": null,
+      "trailingStopPrice": null,
+      "atrFallback": null,
+      "completeObservedDays": null,
+      "invalidDayStreak": null,
+      "profitPlan50": null
+    },
     {
       "code": "600690",
       "name": "海尔智家",
@@ -51,8 +259,8 @@
       "entryTimestamp": "2026-12-07T14:50:58+08:00",
       "entryDate": "2026-12-07",
       "initialWeightTarget": 0.0225,
-      "lastPrice": 23.05,
-      "lastPriceAt": "2026-12-21T14:34:35+08:00",
+      "lastPrice": 22.98,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
       "missingRadarCount": 0,
       "partialProfitTaken": false,
       "seenTradeDates": [
@@ -82,15 +290,15 @@
         "target2": 26.2152,
         "queuedStages": []
       },
-      "currentPrice": 23.05,
-      "marketValue": 186705.0,
-      "floatingPnl": 2059.02,
-      "floatingReturnPct": 1.12,
+      "currentPrice": 22.98,
+      "marketValue": 186138.0,
+      "floatingPnl": 1492.02,
+      "floatingReturnPct": 0.81,
       "currentWeightPct": 0.95,
       "tradingDaysObserved": 1,
       "currentActionZh": "继续持有并跟踪",
-      "valuationQuoteAt": "20261221143427",
-      "marketChangePct": -1.4957264957264904,
+      "valuationQuoteAt": "20261221145130",
+      "marketChangePct": -1.7948717948717885,
       "decisionPlan": {
         "actionZh": "继续持有并跟踪",
         "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
@@ -113,8 +321,8 @@
       "entryTimestamp": "2026-12-07T14:50:58+08:00",
       "entryDate": "2026-12-07",
       "initialWeightTarget": 0.0225,
-      "lastPrice": 92.33,
-      "lastPriceAt": "2026-12-21T14:34:35+08:00",
+      "lastPrice": 92.16,
+      "lastPriceAt": "2026-12-21T14:51:38+08:00",
       "missingRadarCount": 0,
       "partialProfitTaken": false,
       "seenTradeDates": [
@@ -144,15 +352,15 @@
         "target2": 109.0017,
         "queuedStages": []
       },
-      "currentPrice": 92.33,
-      "marketValue": 166194.0,
-      "floatingPnl": -4417.38,
-      "floatingReturnPct": -2.59,
-      "currentWeightPct": 0.85,
+      "currentPrice": 92.16,
+      "marketValue": 165888.0,
+      "floatingPnl": -4723.38,
+      "floatingReturnPct": -2.77,
+      "currentWeightPct": 0.84,
       "tradingDaysObserved": 1,
       "currentActionZh": "继续持有并跟踪",
-      "valuationQuoteAt": "20261221143427",
-      "marketChangePct": -1.039657020364415,
+      "valuationQuoteAt": "20261221145130",
+      "marketChangePct": -1.221864951768492,
       "decisionPlan": {
         "actionZh": "继续持有并跟踪",
         "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
@@ -384,253 +592,173 @@
       "requestedQty": 2100,
       "partialFill": false,
       "fillRatioPct": 100.0
+    },
+    {
+      "decisionId": "20261221-145138-00651",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "600549",
+      "name": "厦门钨业",
+      "sector": "钨",
+      "qty": 12500,
+      "price": 34.79,
+      "referencePrice": 34.77,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 434875.0,
+      "fee": 110.5,
+      "targetWeightPct": 2.25,
+      "decisionScore": 79.26,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 12500,
+      "capacityRequestedQty": 12500,
+      "filledQty": 12500,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.614,
+      "marketImpactBps": 1.614,
+      "participationPct": 0.0407,
+      "intradayAmount": 1068056639.0,
+      "adv20Amount": 1054777500.0,
+      "advSampleDays": 8,
+      "capacityAmount": 8544453.11,
+      "dailyCapacityAmount": 16020849.58,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 37.29,
+      "lowerLimit": 30.51
+    },
+    {
+      "decisionId": "20261221-145138-00652",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "000657",
+      "name": "中钨高新",
+      "sector": "钨",
+      "qty": 11900,
+      "price": 36.67,
+      "referencePrice": 36.65,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 436373.0,
+      "fee": 110.88,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.12,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 11900,
+      "capacityRequestedQty": 11900,
+      "filledQty": 11900,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.528,
+      "marketImpactBps": 1.528,
+      "participationPct": 0.0365,
+      "intradayAmount": 1195679456.79,
+      "adv20Amount": 1863373000.0,
+      "advSampleDays": 10,
+      "capacityAmount": 9565435.65,
+      "dailyCapacityAmount": 17935191.85,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 39.58,
+      "lowerLimit": 32.38
+    },
+    {
+      "decisionId": "20261221-145138-00653",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002378",
+      "name": "章源钨业",
+      "sector": "钨",
+      "qty": 27300,
+      "price": 16.02,
+      "referencePrice": 16.01,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437346.0,
+      "fee": 111.13,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.07,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 27300,
+      "capacityRequestedQty": 27300,
+      "filledQty": 27300,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 6.208,
+      "marketImpactBps": 3.208,
+      "participationPct": 0.1609,
+      "intradayAmount": 271763317.36,
+      "adv20Amount": 699575000.0,
+      "advSampleDays": 2,
+      "capacityAmount": 2174106.54,
+      "dailyCapacityAmount": 4076449.76,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 17.42,
+      "lowerLimit": 14.26
+    },
+    {
+      "decisionId": "20261221-145138-00654",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002842",
+      "name": "翔鹭钨业",
+      "sector": "钨",
+      "qty": 19400,
+      "price": 22.55,
+      "referencePrice": 22.54,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437470.0,
+      "fee": 111.16,
+      "targetWeightPct": 2.25,
+      "decisionScore": 73.03,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 19400,
+      "capacityRequestedQty": 19400,
+      "filledQty": 19400,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 5.007,
+      "marketImpactBps": 2.007,
+      "participationPct": 0.063,
+      "intradayAmount": 694829478.45,
+      "adv20Amount": 619602500.0,
+      "advSampleDays": 4,
+      "capacityAmount": 5558635.83,
+      "dailyCapacityAmount": 10422442.18,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 23.66,
+      "lowerLimit": 19.36
     }
   ],
   "recentDecisions": [
-    {
-      "decisionId": "20261204-142101-00551",
-      "timestamp": "2026-12-04T14:21:01+08:00",
-      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "mode": "AI影子实盘",
-      "simulated": true,
-      "side": "SELL",
-      "sideZh": "减仓",
-      "code": "601988",
-      "name": "中国银行",
-      "sector": "国有大型银行Ⅲ",
-      "qty": 100,
-      "price": 7.27,
-      "referencePrice": 7.27,
-      "priceSource": "腾讯实时行情/雷达行情",
-      "amount": 727.0,
-      "fee": 5.4,
-      "realizedPnl": -14.59,
-      "realizedReturnPct": -1.25,
-      "reasonZh": "组合风险优先降仓",
-      "remainingQty": 32800,
-      "executionModel": "v3-liquidity-capacity-point-in-time",
-      "capacityRequestedQty": 100,
-      "filledQty": 100,
-      "slippageBps": 3.054,
-      "marketImpactBps": 0.054,
-      "participationPct": 0.0,
-      "intradayAmount": 1569030000.0,
-      "adv20Amount": 1962592000.0,
-      "advSampleDays": 20,
-      "capacityAmount": 12552240.0,
-      "dailyCapacityAmount": 23535450.0,
-      "liquidityBasisZh": "当时累计成交额+历史ADV20",
-      "priceLimitPct": 10.0,
-      "upperLimit": 7.92,
-      "lowerLimit": 6.48,
-      "targetWeightPct": 0.0,
-      "requestedQty": 100,
-      "partialFill": false,
-      "fillRatioPct": 100.0,
-      "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "sleeve": "CORE",
-      "reasonCode": "PORTFOLIO_RISK",
-      "signalSnapshot": {
-        "cap": 0.1,
-        "allowNew": false,
-        "date": "2026-12-04",
-        "asOf": "2026-12-04T14:21:01+08:00",
-        "dailyUnitReturnPct": -0.014081422695744195,
-        "confirmedCloseDrawdownPct": -4.102565612097875,
-        "dailyRiskDataReady": true,
-        "paused": false,
-        "currentEvidenceReady": true,
-        "defensiveConfirmed": false,
-        "defensiveConfirmations": 0,
-        "forceReduction": true,
-        "executionPolicyZh": "风险独立检查；防守大盘2个至少间隔60秒的新快照确认后立即分批降至上限，不等普通窗口和换手额度"
-      },
-      "effectiveFrom": "2026-09-06T00:51:22+08:00",
-      "orderRequestedQty": 100
-    },
-    {
-      "decisionId": "20261204-142101-00552",
-      "timestamp": "2026-12-04T14:21:01+08:00",
-      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "mode": "AI影子实盘",
-      "simulated": true,
-      "side": "SELL",
-      "sideZh": "减仓",
-      "code": "601318",
-      "name": "中国平安",
-      "sector": "保险Ⅱ",
-      "qty": 100,
-      "price": 54.88,
-      "referencePrice": 54.9,
-      "priceSource": "腾讯实时行情/雷达行情",
-      "amount": 5488.0,
-      "fee": 8.04,
-      "realizedPnl": 66.58,
-      "realizedReturnPct": 1.38,
-      "reasonZh": "组合风险优先降仓",
-      "remainingQty": 3900,
-      "executionModel": "v3-liquidity-capacity-point-in-time",
-      "capacityRequestedQty": 100,
-      "filledQty": 100,
-      "slippageBps": 3.118,
-      "marketImpactBps": 0.118,
-      "participationPct": 0.0002,
-      "intradayAmount": 2510830000.0,
-      "adv20Amount": 3577490000.0,
-      "advSampleDays": 20,
-      "capacityAmount": 20086640.0,
-      "dailyCapacityAmount": 37662450.0,
-      "liquidityBasisZh": "当时累计成交额+历史ADV20",
-      "priceLimitPct": 10.0,
-      "upperLimit": 61.07,
-      "lowerLimit": 49.97,
-      "targetWeightPct": 0.0,
-      "requestedQty": 100,
-      "partialFill": false,
-      "fillRatioPct": 100.0,
-      "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "sleeve": "CORE",
-      "reasonCode": "PORTFOLIO_RISK",
-      "signalSnapshot": {
-        "cap": 0.1,
-        "allowNew": false,
-        "date": "2026-12-04",
-        "asOf": "2026-12-04T14:21:01+08:00",
-        "dailyUnitReturnPct": -0.014081422695744195,
-        "confirmedCloseDrawdownPct": -4.102565612097875,
-        "dailyRiskDataReady": true,
-        "paused": false,
-        "currentEvidenceReady": true,
-        "defensiveConfirmed": false,
-        "defensiveConfirmations": 0,
-        "forceReduction": true,
-        "executionPolicyZh": "风险独立检查；防守大盘2个至少间隔60秒的新快照确认后立即分批降至上限，不等普通窗口和换手额度"
-      },
-      "effectiveFrom": "2026-09-06T00:51:22+08:00",
-      "orderRequestedQty": 100
-    },
-    {
-      "decisionId": "20261207-093155-00553",
-      "timestamp": "2026-12-07T09:31:55+08:00",
-      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "mode": "AI影子实盘",
-      "simulated": true,
-      "side": "SELL",
-      "sideZh": "减仓",
-      "code": "002371",
-      "name": "北方华创",
-      "sector": "昨日涨停_含一字",
-      "qty": 200,
-      "price": 544.73,
-      "referencePrice": 545.0,
-      "priceSource": "腾讯实时行情/雷达行情",
-      "amount": 108946.0,
-      "fee": 82.16,
-      "realizedPnl": -3688.76,
-      "realizedReturnPct": -3.2,
-      "reasonZh": "组合风险优先降仓",
-      "remainingQty": 500,
-      "executionModel": "v3-liquidity-capacity-point-in-time",
-      "capacityRequestedQty": 200,
-      "filledQty": 200,
-      "slippageBps": 4.887,
-      "marketImpactBps": 1.887,
-      "participationPct": 0.0556,
-      "intradayAmount": 195860000.0,
-      "adv20Amount": 5466059500.0,
-      "advSampleDays": 20,
-      "capacityAmount": 1566880.0,
-      "dailyCapacityAmount": 2937900.0,
-      "liquidityBasisZh": "当时累计成交额+历史ADV20",
-      "priceLimitPct": 10.0,
-      "upperLimit": 603.76,
-      "lowerLimit": 493.98,
-      "targetWeightPct": 0.0,
-      "requestedQty": 200,
-      "partialFill": false,
-      "fillRatioPct": 100.0,
-      "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "sleeve": "CORE",
-      "reasonCode": "PORTFOLIO_RISK",
-      "signalSnapshot": {
-        "cap": 0.1,
-        "allowNew": false,
-        "date": "2026-12-04",
-        "asOf": "2026-12-04T13:20:41+08:00",
-        "dailyUnitReturnPct": -0.04816293216441947,
-        "confirmedCloseDrawdownPct": -4.102565612097875,
-        "dailyRiskDataReady": true,
-        "paused": false,
-        "currentEvidenceReady": true,
-        "defensiveConfirmed": false,
-        "defensiveConfirmations": 0,
-        "forceReduction": true,
-        "executionPolicyZh": "风险独立检查；防守大盘2个至少间隔60秒的新快照确认后立即分批降至上限，不等普通窗口和换手额度"
-      },
-      "effectiveFrom": "2026-09-06T00:51:22+08:00",
-      "orderRequestedQty": 200
-    },
-    {
-      "decisionId": "20261207-093155-00554",
-      "timestamp": "2026-12-07T09:31:55+08:00",
-      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "mode": "AI影子实盘",
-      "simulated": true,
-      "side": "SELL",
-      "sideZh": "减仓",
-      "code": "600598",
-      "name": "北大荒",
-      "sector": "粮食种植",
-      "qty": 3500,
-      "price": 12.96,
-      "referencePrice": 12.97,
-      "priceSource": "腾讯实时行情/雷达行情",
-      "amount": 45360.0,
-      "fee": 34.21,
-      "realizedPnl": -45.76,
-      "realizedReturnPct": -0.03,
-      "reasonZh": "组合风险优先降仓",
-      "remainingQty": 30300,
-      "executionModel": "v3-liquidity-capacity-point-in-time",
-      "capacityRequestedQty": 6500,
-      "filledQty": 3500,
-      "slippageBps": 10.127,
-      "marketImpactBps": 7.127,
-      "participationPct": 0.793,
-      "intradayAmount": 5720000.0,
-      "adv20Amount": 273078888.89,
-      "advSampleDays": 9,
-      "capacityAmount": 45760.0,
-      "dailyCapacityAmount": 85800.0,
-      "liquidityBasisZh": "当时累计成交额+历史ADV20",
-      "priceLimitPct": 10.0,
-      "upperLimit": 14.18,
-      "lowerLimit": 11.6,
-      "targetWeightPct": 0.0,
-      "requestedQty": 6500,
-      "partialFill": true,
-      "fillRatioPct": 53.85,
-      "ruleVersion": "v6.1-eight-batch-no-four-index-position-control",
-      "sleeve": "CORE",
-      "reasonCode": "PORTFOLIO_RISK",
-      "signalSnapshot": {
-        "cap": 0.1,
-        "allowNew": false,
-        "date": "2026-12-04",
-        "asOf": "2026-12-04T13:20:41+08:00",
-        "dailyUnitReturnPct": -0.04816293216441947,
-        "confirmedCloseDrawdownPct": -4.102565612097875,
-        "dailyRiskDataReady": true,
-        "paused": false,
-        "currentEvidenceReady": true,
-        "defensiveConfirmed": false,
-        "defensiveConfirmations": 0,
-        "forceReduction": true,
-        "executionPolicyZh": "风险独立检查；防守大盘2个至少间隔60秒的新快照确认后立即分批降至上限，不等普通窗口和换手额度"
-      },
-      "effectiveFrom": "2026-09-06T00:51:22+08:00",
-      "orderRequestedQty": 6500
-    },
     {
       "decisionId": "20261207-093155-00555",
       "timestamp": "2026-12-07T09:31:55+08:00",
@@ -5808,6 +5936,170 @@
       "requestedQty": 2100,
       "partialFill": false,
       "fillRatioPct": 100.0
+    },
+    {
+      "decisionId": "20261221-145138-00651",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "600549",
+      "name": "厦门钨业",
+      "sector": "钨",
+      "qty": 12500,
+      "price": 34.79,
+      "referencePrice": 34.77,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 434875.0,
+      "fee": 110.5,
+      "targetWeightPct": 2.25,
+      "decisionScore": 79.26,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 12500,
+      "capacityRequestedQty": 12500,
+      "filledQty": 12500,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.614,
+      "marketImpactBps": 1.614,
+      "participationPct": 0.0407,
+      "intradayAmount": 1068056639.0,
+      "adv20Amount": 1054777500.0,
+      "advSampleDays": 8,
+      "capacityAmount": 8544453.11,
+      "dailyCapacityAmount": 16020849.58,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 37.29,
+      "lowerLimit": 30.51
+    },
+    {
+      "decisionId": "20261221-145138-00652",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "000657",
+      "name": "中钨高新",
+      "sector": "钨",
+      "qty": 11900,
+      "price": 36.67,
+      "referencePrice": 36.65,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 436373.0,
+      "fee": 110.88,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.12,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 11900,
+      "capacityRequestedQty": 11900,
+      "filledQty": 11900,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.528,
+      "marketImpactBps": 1.528,
+      "participationPct": 0.0365,
+      "intradayAmount": 1195679456.79,
+      "adv20Amount": 1863373000.0,
+      "advSampleDays": 10,
+      "capacityAmount": 9565435.65,
+      "dailyCapacityAmount": 17935191.85,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 39.58,
+      "lowerLimit": 32.38
+    },
+    {
+      "decisionId": "20261221-145138-00653",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002378",
+      "name": "章源钨业",
+      "sector": "钨",
+      "qty": 27300,
+      "price": 16.02,
+      "referencePrice": 16.01,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437346.0,
+      "fee": 111.13,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.07,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 27300,
+      "capacityRequestedQty": 27300,
+      "filledQty": 27300,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 6.208,
+      "marketImpactBps": 3.208,
+      "participationPct": 0.1609,
+      "intradayAmount": 271763317.36,
+      "adv20Amount": 699575000.0,
+      "advSampleDays": 2,
+      "capacityAmount": 2174106.54,
+      "dailyCapacityAmount": 4076449.76,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 17.42,
+      "lowerLimit": 14.26
+    },
+    {
+      "decisionId": "20261221-145138-00654",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002842",
+      "name": "翔鹭钨业",
+      "sector": "钨",
+      "qty": 19400,
+      "price": 22.55,
+      "referencePrice": 22.54,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437470.0,
+      "fee": 111.16,
+      "targetWeightPct": 2.25,
+      "decisionScore": 73.03,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 19400,
+      "capacityRequestedQty": 19400,
+      "filledQty": 19400,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 5.007,
+      "marketImpactBps": 2.007,
+      "participationPct": 0.063,
+      "intradayAmount": 694829478.45,
+      "adv20Amount": 619602500.0,
+      "advSampleDays": 4,
+      "capacityAmount": 5558635.83,
+      "dailyCapacityAmount": 10422442.18,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 23.66,
+      "lowerLimit": 19.36
     }
   ],
   "allDecisions": [
@@ -39910,6 +40202,170 @@
       "requestedQty": 2100,
       "partialFill": false,
       "fillRatioPct": 100.0
+    },
+    {
+      "decisionId": "20261221-145138-00651",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "600549",
+      "name": "厦门钨业",
+      "sector": "钨",
+      "qty": 12500,
+      "price": 34.79,
+      "referencePrice": 34.77,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 434875.0,
+      "fee": 110.5,
+      "targetWeightPct": 2.25,
+      "decisionScore": 79.26,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 12500,
+      "capacityRequestedQty": 12500,
+      "filledQty": 12500,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.614,
+      "marketImpactBps": 1.614,
+      "participationPct": 0.0407,
+      "intradayAmount": 1068056639.0,
+      "adv20Amount": 1054777500.0,
+      "advSampleDays": 8,
+      "capacityAmount": 8544453.11,
+      "dailyCapacityAmount": 16020849.58,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 37.29,
+      "lowerLimit": 30.51
+    },
+    {
+      "decisionId": "20261221-145138-00652",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "000657",
+      "name": "中钨高新",
+      "sector": "钨",
+      "qty": 11900,
+      "price": 36.67,
+      "referencePrice": 36.65,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 436373.0,
+      "fee": 110.88,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.12,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 11900,
+      "capacityRequestedQty": 11900,
+      "filledQty": 11900,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 4.528,
+      "marketImpactBps": 1.528,
+      "participationPct": 0.0365,
+      "intradayAmount": 1195679456.79,
+      "adv20Amount": 1863373000.0,
+      "advSampleDays": 10,
+      "capacityAmount": 9565435.65,
+      "dailyCapacityAmount": 17935191.85,
+      "liquidityBasisZh": "当时累计成交额+历史ADV20",
+      "priceLimitPct": 10.0,
+      "upperLimit": 39.58,
+      "lowerLimit": 32.38
+    },
+    {
+      "decisionId": "20261221-145138-00653",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002378",
+      "name": "章源钨业",
+      "sector": "钨",
+      "qty": 27300,
+      "price": 16.02,
+      "referencePrice": 16.01,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437346.0,
+      "fee": 111.13,
+      "targetWeightPct": 2.25,
+      "decisionScore": 74.07,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 27300,
+      "capacityRequestedQty": 27300,
+      "filledQty": 27300,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 6.208,
+      "marketImpactBps": 3.208,
+      "participationPct": 0.1609,
+      "intradayAmount": 271763317.36,
+      "adv20Amount": 699575000.0,
+      "advSampleDays": 2,
+      "capacityAmount": 2174106.54,
+      "dailyCapacityAmount": 4076449.76,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 17.42,
+      "lowerLimit": 14.26
+    },
+    {
+      "decisionId": "20261221-145138-00654",
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "002842",
+      "name": "翔鹭钨业",
+      "sector": "钨",
+      "qty": 19400,
+      "price": 22.55,
+      "referencePrice": 22.54,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 437470.0,
+      "fee": 111.16,
+      "targetWeightPct": 2.25,
+      "decisionScore": 73.03,
+      "reasonZh": "T日候选；T+1收盘窗口兜底成交；T日候选；T+1收盘窗口兜底成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 19400,
+      "capacityRequestedQty": 19400,
+      "filledQty": 19400,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 5.007,
+      "marketImpactBps": 2.007,
+      "participationPct": 0.063,
+      "intradayAmount": 694829478.45,
+      "adv20Amount": 619602500.0,
+      "advSampleDays": 4,
+      "capacityAmount": 5558635.83,
+      "dailyCapacityAmount": 10422442.18,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 10.0,
+      "upperLimit": 23.66,
+      "lowerLimit": 19.36
     }
   ],
   "capitalEvents": [
@@ -40667,34 +41123,6 @@
     }
   ],
   "navHistory": [
-    {
-      "timestamp": "2026-11-17T14:45:38+08:00",
-      "date": "2026-11-17",
-      "time": "14:45:38",
-      "nav": 19604280.68,
-      "cash": 18633432.68,
-      "marketValue": 970848.0,
-      "positionCount": 5,
-      "fundUnits": 19341487.5886677,
-      "unitNav": 1.01358702,
-      "cumulativeNav": 1.01358702,
-      "cumulativeReturnPct": 1.3587,
-      "radarCapturedAt": "2026-11-17T14:41:15+08:00"
-    },
-    {
-      "timestamp": "2026-11-17T14:51:06+08:00",
-      "date": "2026-11-17",
-      "time": "14:51:06",
-      "nav": 19602525.68,
-      "cash": 18633432.68,
-      "marketValue": 969093.0,
-      "positionCount": 5,
-      "fundUnits": 19341487.5886677,
-      "unitNav": 1.01349628,
-      "cumulativeNav": 1.01349628,
-      "cumulativeReturnPct": 1.3496,
-      "radarCapturedAt": "2026-11-17T14:46:07+08:00"
-    },
     {
       "timestamp": "2026-11-17T14:55:50+08:00",
       "date": "2026-11-17",
@@ -54729,19 +55157,47 @@
       "cumulativeNav": 1.01598968,
       "cumulativeReturnPct": 1.599,
       "radarCapturedAt": "2026-12-21T09:40:36+08:00"
+    },
+    {
+      "timestamp": "2026-12-21T14:47:29+08:00",
+      "date": "2026-12-21",
+      "time": "14:47:29",
+      "nav": 19650598.88,
+      "cash": 19297852.88,
+      "marketValue": 352746.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.01598177,
+      "cumulativeNav": 1.01598177,
+      "cumulativeReturnPct": 1.5982,
+      "radarCapturedAt": "2026-12-21T09:40:36+08:00"
+    },
+    {
+      "timestamp": "2026-12-21T14:51:38+08:00",
+      "date": "2026-12-21",
+      "time": "14:51:38",
+      "nav": 19648480.21,
+      "cash": 17551345.21,
+      "marketValue": 2097135.0,
+      "positionCount": 6,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.01587223,
+      "cumulativeNav": 1.01587223,
+      "cumulativeReturnPct": 1.5872,
+      "radarCapturedAt": "2026-12-21T14:51:12+08:00"
     }
   ],
   "performanceReport": {
     "valuation": {
       "method": "UNIT_NAV_SUBSCRIPTION_REDEMPTION",
-      "unitNav": 1.01599,
-      "cumulativeNav": 1.01599,
+      "unitNav": 1.015872,
+      "cumulativeNav": 1.015872,
       "fundUnits": 19341487.5886677,
       "netSubscriptions": 19000000.0,
       "noteZh": "增资按增资前单位净值申购新增份额，单位净值和历史收益不重置。"
     },
     "returns": {
-      "cumulativeReturnPct": 1.599,
+      "cumulativeReturnPct": 1.5872,
       "daily": [
         {
           "date": "2026-09-07",
@@ -55477,29 +55933,33 @@
       "closeVerificationNoteZh": "仅使用确认的日终估值；旧版盘中替代收盘统计另列保留"
     },
     "exposure": {
-      "grossExposurePct": 1.8,
-      "netExposurePct": 1.8,
-      "cashPct": 98.2,
-      "top1ConcentrationPct": 0.95,
-      "top5ConcentrationPct": 1.8,
+      "grossExposurePct": 10.67,
+      "netExposurePct": 10.67,
+      "cashPct": 89.33,
+      "top1ConcentrationPct": 2.23,
+      "top5ConcentrationPct": 9.83,
       "sectorExposure": [
+        {
+          "sector": "钨",
+          "weightPct": 8.88
+        },
         {
           "sector": "冰洗",
           "weightPct": 0.95
         },
         {
           "sector": "白色家电",
-          "weightPct": 0.85
+          "weightPct": 0.84
         }
       ]
     },
     "transactions": {
-      "decisionCount": 650,
-      "buyDecisionCount": 138,
+      "decisionCount": 654,
+      "buyDecisionCount": 142,
       "sellDecisionCount": 512,
-      "grossBuyAmount": 65540764.0,
+      "grossBuyAmount": 67286828.0,
       "grossSellAmount": 64904742.0,
-      "totalFees": 66125.12,
+      "totalFees": 66568.79,
       "profitableSellCount": 210,
       "winRatePct": 41.02,
       "avgWinPnl": 7024.85,
@@ -55509,125 +55969,26 @@
     "liquidityAndCapacity": {
       "executionModel": "v3-liquidity-capacity-point-in-time",
       "capacityCapital": 20000000.0,
-      "modeledFillCount": 634,
+      "modeledFillCount": 638,
       "legacyFixedSlippageFillCount": 16,
       "partialFillCount": 115,
-      "averageSlippageBps": 5.765,
-      "grossTradedAmount": 130445506.0,
-      "turnoverPctOfCurrentAssets": 663.819,
+      "averageSlippageBps": 5.761,
+      "grossTradedAmount": 132191570.0,
+      "turnoverPctOfCurrentAssets": 672.783,
       "recentRejections": [
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "301366",
-          "name": "一博科技",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "603882",
+          "name": "金域医学",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 9300,
+          "requestedQty": 15200,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "301176",
-          "name": "逸豪新材",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 13000,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "300657",
-          "name": "弘信电子",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 15400,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "002916",
-          "name": "深南电路",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 2000,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "300456",
-          "name": "赛微电子",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 16900,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "301660",
-          "name": "粤芯半导-U",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 15300,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "600539",
-          "name": "狮头股份",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 41100,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "603402",
-          "name": "陕西旅游",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 8700,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "688981",
-          "name": "中芯国际",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 3700,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
-          "code": "002059",
-          "name": "云南旅游",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 123000,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "600749",
           "name": "西藏旅游",
           "side": "BUY",
@@ -55638,7 +55999,29 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "300244",
+          "name": "迪安诊断",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 21500,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "301073",
+          "name": "君亭酒店",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 25600,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "603956",
           "name": "威派格",
           "side": "BUY",
@@ -55649,7 +56032,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "000428",
           "name": "华天酒店",
           "side": "BUY",
@@ -55660,7 +56043,40 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "000651",
+          "name": "格力电器",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 11100,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "002707",
+          "name": "众信旅游",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 85800,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "600754",
+          "name": "锦江酒店",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 19400,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "000978",
           "name": "桂林旅游",
           "side": "BUY",
@@ -55671,7 +56087,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "600593",
           "name": "大连圣亚",
           "side": "BUY",
@@ -55682,7 +56098,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "600576",
           "name": "祥源文旅",
           "side": "BUY",
@@ -55693,7 +56109,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "603099",
+          "name": "长白山",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 14000,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "600250",
           "name": "南京商旅",
           "side": "BUY",
@@ -55704,35 +56131,68 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "300676",
+          "name": "华大基因",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 11800,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "000521",
+          "name": "长虹美菱",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 81600,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "600706",
           "name": "曲江文旅",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 66400,
+          "requestedQty": 65400,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
+          "code": "300144",
+          "name": "宋城演艺",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 84300,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "000558",
           "name": "天府文旅",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 149400,
+          "requestedQty": 149300,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-21T09:51:39+08:00",
+          "timestamp": "2026-12-21T14:51:38+08:00",
           "code": "000430",
           "name": "张家界",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 76500,
+          "requestedQty": 76400,
           "intradayAmount": null,
           "capacityAmount": null
         }
@@ -56520,14 +56980,14 @@
     },
     {
       "date": "2026-12-21",
-      "closeUnitNav": 1.01599,
-      "closeCumulativeNav": 1.01599,
-      "cumulativeReturnPct": 1.599,
-      "dailyReturnPct": -0.0267,
-      "periodReturnPct": -0.0267,
+      "closeUnitNav": 1.015872,
+      "closeCumulativeNav": 1.015872,
+      "cumulativeReturnPct": 1.5872,
+      "dailyReturnPct": -0.0382,
+      "periodReturnPct": -0.0382,
       "observationGapBusinessDays": 0,
       "coverageStatus": "COMPLETE",
-      "pointCount": 36
+      "pointCount": 38
     }
   ],
   "selection45": {
@@ -56549,8 +57009,8 @@
       "cap": 1.0,
       "allowNew": true,
       "date": "2026-12-21",
-      "asOf": "2026-12-21T14:34:35+08:00",
-      "dailyUnitReturnPct": -0.026666386423623845,
+      "asOf": "2026-12-21T14:51:38+08:00",
+      "dailyUnitReturnPct": -0.038223460539665854,
       "confirmedCloseDrawdownPct": -4.1200111052626,
       "dailyRiskDataReady": true,
       "paused": false,
@@ -56640,7 +57100,7 @@
         "sectorRank": 0.5,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 7.43,
           "buyZoneHigh": 7.43,
           "initialProtectionPrice": 7.0936,
@@ -56664,7 +57124,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -56719,7 +57179,7 @@
         "sectorRank": 0.14705882352941177,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.33,
           "buyZoneHigh": 5.33,
           "initialProtectionPrice": 5.1168,
@@ -56742,7 +57202,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -56797,7 +57257,7 @@
         "sectorRank": 0.11764705882352941,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.87,
           "buyZoneHigh": 5.87,
           "initialProtectionPrice": 5.6107,
@@ -56819,7 +57279,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -56874,7 +57334,7 @@
         "sectorRank": 0.08823529411764706,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.69,
           "buyZoneHigh": 5.69,
           "initialProtectionPrice": 5.4624,
@@ -56896,7 +57356,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -56953,7 +57413,7 @@
         "sectorRank": 0.2647058823529412,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 7.22,
           "buyZoneHigh": 7.22,
           "initialProtectionPrice": 6.8204,
@@ -56978,7 +57438,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57063,7 +57523,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57119,7 +57579,7 @@
         "sectorRank": 0.20588235294117646,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 14.98,
           "buyZoneHigh": 14.98,
           "initialProtectionPrice": 13.7816,
@@ -57143,7 +57603,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57199,7 +57659,7 @@
         "sectorRank": 0.4117647058823529,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 7.5,
           "buyZoneHigh": 7.5,
           "initialProtectionPrice": 7.2,
@@ -57223,7 +57683,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57279,7 +57739,7 @@
         "sectorRank": 0.17647058823529413,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.56,
           "buyZoneHigh": 5.56,
           "initialProtectionPrice": 5.2354,
@@ -57303,7 +57763,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57385,7 +57845,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57441,7 +57901,7 @@
         "sectorRank": 0.5,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 3.59,
           "buyZoneHigh": 3.59,
           "initialProtectionPrice": 3.4464,
@@ -57465,7 +57925,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57521,7 +57981,7 @@
         "sectorRank": 0.38235294117647056,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.06,
           "buyZoneHigh": 5.06,
           "initialProtectionPrice": 4.8576,
@@ -57545,7 +58005,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57601,7 +58061,7 @@
         "sectorRank": 0.3235294117647059,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 10.07,
           "buyZoneHigh": 10.07,
           "initialProtectionPrice": 9.6672,
@@ -57625,7 +58085,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57711,7 +58171,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [],
@@ -57767,7 +58227,7 @@
         "sectorRank": 0.2,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 17.15,
           "buyZoneHigh": 17.15,
           "initialProtectionPrice": 16.0657,
@@ -57793,7 +58253,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -57852,7 +58312,7 @@
         "sectorRank": 0.47058823529411764,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.26,
           "buyZoneHigh": 5.26,
           "initialProtectionPrice": 5.0496,
@@ -57879,7 +58339,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -57937,7 +58397,7 @@
         "sectorRank": 0.23529411764705882,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 7.01,
           "buyZoneHigh": 7.01,
           "initialProtectionPrice": 6.7296,
@@ -57963,7 +58423,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58021,7 +58481,7 @@
         "sectorRank": 0.6176470588235294,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 4.92,
           "buyZoneHigh": 4.92,
           "initialProtectionPrice": 4.7232,
@@ -58047,7 +58507,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58137,7 +58597,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58195,7 +58655,7 @@
         "sectorRank": 0.5294117647058824,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 9.13,
           "buyZoneHigh": 9.13,
           "initialProtectionPrice": 8.5761,
@@ -58221,7 +58681,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58309,7 +58769,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58401,7 +58861,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58460,7 +58920,7 @@
         "sectorRank": 0.7058823529411765,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 5.44,
           "buyZoneHigh": 5.44,
           "initialProtectionPrice": 5.2224,
@@ -58487,7 +58947,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58546,7 +59006,7 @@
         "sectorRank": 0.7941176470588235,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 4.85,
           "buyZoneHigh": 4.85,
           "initialProtectionPrice": 4.6529,
@@ -58573,7 +59033,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58631,7 +59091,7 @@
         "sectorRank": 0.5882352941176471,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 7.55,
           "buyZoneHigh": 7.55,
           "initialProtectionPrice": 7.248,
@@ -58657,7 +59117,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58715,7 +59175,7 @@
         "sectorRank": 0.35294117647058826,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 9.87,
           "buyZoneHigh": 9.87,
           "initialProtectionPrice": 9.3729,
@@ -58741,7 +59201,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58799,7 +59259,7 @@
         "sectorRank": 0.6764705882352942,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 4.2,
           "buyZoneHigh": 4.2,
           "initialProtectionPrice": 4.032,
@@ -58825,7 +59285,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58884,7 +59344,7 @@
         "sectorRank": 0.7647058823529411,
         "dataAt": "2026-09-14T09:43:49+08:00",
         "decisionPlan": {
-          "actionZh": "候选保留，等待有效行情",
+          "actionZh": "候选已排序，等待下一有效买入时段",
           "buyZoneLow": 11.21,
           "buyZoneHigh": 11.21,
           "initialProtectionPrice": 10.3882,
@@ -58911,7 +59371,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：综合分不足64 数据缺口：ADV20尚未取得20个完整交易日；B1；B2；完整5/20日成交额量比尚未取得；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；第二行情缺失/过期，使用主行情并降低仓位；等待完整日线与至少3个有效盘中快照"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -58996,7 +59456,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：板块不处于潜在/确认阶段；盘中样本间隔不足或断档，等待连续确认；综合分不足64 数据缺口：B1；B2；B3；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；板块独立证据尚未取齐"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -59088,7 +59548,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：完整5/20日成交额量比未通过1.2–2.5；板块不处于潜在/确认阶段；盘中样本间隔不足或断档，等待连续确认；综合分不足64 数据缺口：B1；B2；B3；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；板块独立证据尚未取齐"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -59183,7 +59643,7 @@
           "invalidationZh": "板块转弱、资金证据失效或触及保护线时重新评估；不因单纯下跌补仓。",
           "forecastZh": "参考数据时间：2026-09-14T09:43:49+08:00；目标仓位：1.0%。所列买入价格为候选参考，实际成交前重验行情与容量。 排序提示：完整5/20日成交额量比未通过1.2–2.5；板块不处于潜在/确认阶段；盘中样本间隔不足或断档，等待连续确认；综合分不足64 数据缺口：B1；B2；B3；板块/个股5日收益尚未取齐；板块完整样本排名尚未返回；板块独立证据尚未取齐"
         },
-        "executionStatus": "WAIT_FRESH_QUOTE",
+        "executionStatus": "OUTSIDE_ENTRY_SESSION",
         "dataConfidence": "DEGRADED",
         "degradedEntry": true,
         "rankingWarnings": [
@@ -61234,7 +61694,7 @@
   "strategyResearch": {
     "schemaVersion": 1,
     "version": "v4.6-forward-evidence",
-    "updatedAt": "2026-12-21T14:34:35.715932+08:00",
+    "updatedAt": "2026-12-21T14:51:38.755023+08:00",
     "activatedAt": "2026-10-01T15:16:10.166297+08:00",
     "objectiveZh": "提前发现潜力，优化买入与退出，最后验证做T增益；以扣费超额收益和回撤衡量。",
     "productionStatusZh": "生产策略正常运行；新版研究样本独立累计，不阻断选股、仓位或模拟交易。",
@@ -61331,7 +61791,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-21T14:34:35.715932+08:00",
+        "checkedAt": "2026-12-21T14:51:38.755023+08:00",
         "reasonZh": "仅统计本次启用后的完整成员样本；不等于2017年至今历史覆盖审计。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61341,7 +61801,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-21T14:34:35.715932+08:00",
+        "checkedAt": "2026-12-21T14:51:38.755023+08:00",
         "reasonZh": "使用首次观察时保存的成员；后续不以今天成员替换。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61351,7 +61811,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-21T14:34:35.715932+08:00",
+        "checkedAt": "2026-12-21T14:51:38.755023+08:00",
         "reasonZh": "两融/ETF必须具备真实availableAt且不晚于决策；仅写T+1不能通过。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61361,7 +61821,7 @@
         "status": "PENDING_REVIEW",
         "completed": 0,
         "total": 60,
-        "checkedAt": "2026-12-21T14:34:35.715932+08:00",
+        "checkedAt": "2026-12-21T14:51:38.755023+08:00",
         "reasonZh": "按信号日汇总，重叠窗口仍相关；需补除权、可成交成本、全市场基准与独立样本外验证。",
         "evidencePath": "astock_ai_portfolio/state.json#research46"
       },
@@ -61371,7 +61831,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-21T14:34:35.715932+08:00",
+        "checkedAt": "2026-12-21T14:51:38.755023+08:00",
         "reasonZh": "校验首次冻结内容哈希；仅证明未改写，不等于策略有效。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       }
@@ -61407,7 +61867,7 @@
     "activatedAt": "2026-09-21T22:33:31+08:00",
     "batchCount": 41,
     "activeBatchCount": 8,
-    "pendingOrderCount": 86,
+    "pendingOrderCount": 82,
     "pendingExitCount": 0,
     "lastSignalDate": "2026-12-18",
     "pendingOrders": [
@@ -61438,8 +61898,8 @@
         "name": "三六零",
         "rank": 3,
         "limitPrice": 8.0752,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价8.08"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61448,8 +61908,8 @@
         "name": "紫金矿业",
         "rank": 4,
         "limitPrice": 24.7352,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价24.74"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61508,8 +61968,8 @@
         "name": "国投智能",
         "rank": 10,
         "limitPrice": 10.7702,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价10.77"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61588,8 +62048,8 @@
         "name": "国民技术",
         "rank": 18,
         "limitPrice": 18.3064,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价18.31"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61648,8 +62108,8 @@
         "name": "启明信息",
         "rank": 24,
         "limitPrice": 13.4456,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价13.45"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61688,8 +62148,8 @@
         "name": "博敏电子",
         "rank": 28,
         "limitPrice": 12.3578,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价12.36"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0040-2026-12-17",
@@ -61708,8 +62168,8 @@
         "name": "全志科技",
         "rank": 30,
         "limitPrice": 27.3126,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价27.31"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       }
     ],
     "pendingExits": [],
@@ -61734,22 +62194,22 @@
     "appRequired": false,
     "engineLocation": "GitHub Actions云端定时任务",
     "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-    "cycleId": "20261221-143435",
-    "lastRunAt": "2026-12-21T14:34:35+08:00",
-    "lastSuccessAt": "2026-12-21T14:34:35+08:00",
-    "lastTradeAt": "2026-12-21T09:39:44+08:00",
-    "status": "BLOCKED_STALE_RADAR",
-    "statusZh": "后台已运行，但雷达超过15分钟，禁止旧信号开仓；持仓保护已使用新行情独立检查",
+    "cycleId": "20261221-145138",
+    "lastRunAt": "2026-12-21T14:51:38+08:00",
+    "lastSuccessAt": "2026-12-21T14:51:38+08:00",
+    "lastTradeAt": "2026-12-21T14:51:38+08:00",
+    "status": "TRADED",
+    "statusZh": "后台自动模拟成交4笔；持仓保护独立执行",
     "runSource": "local-validation",
     "sessionOpen": true,
-    "radarCapturedAt": "2026-12-21T09:40:36+08:00",
-    "radarFresh": false,
-    "radarAgeSeconds": 17639.6,
-    "actionsThisCycle": 0,
-    "buyActionsThisCycle": 0,
+    "radarCapturedAt": "2026-12-21T14:51:12+08:00",
+    "radarFresh": true,
+    "radarAgeSeconds": 26.7,
+    "actionsThisCycle": 4,
+    "buyActionsThisCycle": 4,
     "sellActionsThisCycle": 0,
-    "ledgerDecisionCount": 650,
-    "positionCount": 2,
+    "ledgerDecisionCount": 654,
+    "positionCount": 6,
     "capitalCapacity": 20000000.0,
     "error": null,
     "knownIncident": {
@@ -61771,7 +62231,7 @@
         "activatedAt": "2026-09-21T22:33:31+08:00",
         "batchCount": 41,
         "activeBatchCount": 8,
-        "pendingOrderCount": 86,
+        "pendingOrderCount": 82,
         "pendingExitCount": 0,
         "lastSignalDate": "2026-12-18",
         "pendingOrders": [
@@ -61802,8 +62262,8 @@
             "name": "三六零",
             "rank": 3,
             "limitPrice": 8.0752,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价8.08"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -61812,8 +62272,8 @@
             "name": "紫金矿业",
             "rank": 4,
             "limitPrice": 24.7352,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价24.74"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -61872,8 +62332,8 @@
             "name": "国投智能",
             "rank": 10,
             "limitPrice": 10.7702,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价10.77"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -61952,8 +62412,8 @@
             "name": "国民技术",
             "rank": 18,
             "limitPrice": 18.3064,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价18.31"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -62012,8 +62472,8 @@
             "name": "启明信息",
             "rank": 24,
             "limitPrice": 13.4456,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价13.45"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -62052,8 +62512,8 @@
             "name": "博敏电子",
             "rank": 28,
             "limitPrice": 12.3578,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价12.36"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0040-2026-12-17",
@@ -62072,8 +62532,8 @@
             "name": "全志科技",
             "rank": 30,
             "limitPrice": 27.3126,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价27.31"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           }
         ],
         "pendingExits": [],
@@ -62103,8 +62563,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600795",
@@ -62119,8 +62579,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "601991",
@@ -62134,8 +62594,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600578",
@@ -62149,8 +62609,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600744",
@@ -62167,8 +62627,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "601008",
@@ -62187,7 +62647,7 @@
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600396",
@@ -62203,8 +62663,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000791",
@@ -62220,8 +62680,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600726",
@@ -62237,8 +62697,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600021",
@@ -62256,7 +62716,7 @@
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000767",
@@ -62272,8 +62732,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600023",
@@ -62289,8 +62749,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000899",
@@ -62306,8 +62766,8 @@
           ],
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "002040",
@@ -62327,7 +62787,7 @@
           "dataConfidence": "DEGRADED",
           "rankingWarnings": [],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "300244",
@@ -62345,8 +62805,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000690",
@@ -62365,8 +62825,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600011",
@@ -62384,8 +62844,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600027",
@@ -62403,8 +62863,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "001896",
@@ -62426,7 +62886,7 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000905",
@@ -62444,8 +62904,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600157",
@@ -62466,7 +62926,7 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "002669",
@@ -62489,7 +62949,7 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000539",
@@ -62508,8 +62968,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "600863",
@@ -62528,8 +62988,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000543",
@@ -62547,8 +63007,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000037",
@@ -62566,8 +63026,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000966",
@@ -62585,8 +63045,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000582",
@@ -62605,8 +63065,8 @@
           "rankingWarnings": [
             "综合分不足64"
           ],
-          "executionReasonZh": "候选保留，等待有效行情",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionReasonZh": "候选已排序，等待下一有效买入时段",
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "000011",
@@ -62628,7 +63088,7 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "001979",
@@ -62653,7 +63113,7 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         },
         {
           "code": "002517",
@@ -62679,15 +63139,15 @@
             "综合分不足64"
           ],
           "executionReasonZh": "不符合买入条件",
-          "executionStatus": "WAIT_FRESH_QUOTE"
+          "executionStatus": "OUTSIDE_ENTRY_SESSION"
         }
       ]
     }
   },
   "capitalMigrationThisCycle": null,
   "dataFreshness": {
-    "radarFresh": false,
-    "radarAgeSeconds": 17639.6,
+    "radarFresh": true,
+    "radarAgeSeconds": 26.7,
     "maxAllowedAgeSeconds": 900
   }
 }
