@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "strategyVersion": "v1.0-execution-assistant-5m",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T14:57:11+08:00",
+  "generatedAt": "2026-12-23T14:58:56+08:00",
   "phase": "收盘集合竞价",
   "refreshIntervalMin": 5,
   "isMarketOpen": true,
   "candidateSources": {
     "priorOfficialDate": "2026-12-22",
-    "tailStatus": null,
-    "tailCapturedAt": null,
+    "tailStatus": "TailLive",
+    "tailCapturedAt": "2026-12-23T14:56:39+08:00",
     "approvedMarketData": [
       "Tushare兼容stock_api",
       "同花顺",
@@ -18,6 +18,101 @@
     ]
   },
   "stocks": {
+    "603196": {
+      "code": "603196",
+      "name": "璞源材料",
+      "sector": "昨日首板",
+      "source": "TailCore",
+      "sourceDate": "2026-12-23",
+      "pools": [
+        "TB0",
+        "TB3",
+        "TailCore"
+      ],
+      "score": 69.06,
+      "entryScore": 64.0,
+      "entryAction": "不新增追价",
+      "entryReason": "14:57后进入收盘集合竞价，避免把连续竞价规则直接套用",
+      "signalReasons": [
+        "尾盘核心池",
+        "主力资金正向",
+        "日内位置适中",
+        "涨幅未过热"
+      ],
+      "holdingAction": "持有观察",
+      "holdingReason": "未触发明确保护条件",
+      "price": 17.12,
+      "changePct": 4.45,
+      "dayHigh": 18.03,
+      "dayLow": 15.9,
+      "dayRangePct": 13.396,
+      "rangePositionPct": 57.28,
+      "vwap": null,
+      "entryZoneLow": 16.709,
+      "entryZoneHigh": 17.221,
+      "riskPct": 4.5,
+      "protectiveStop": 16.202,
+      "target1R": 17.728,
+      "target2R": 18.492,
+      "mainFlowPct": 3.96,
+      "quoteSource": "腾讯行情",
+      "firstActionableAt": null,
+      "firstActionablePrice": null,
+      "maxFavorablePctAfterSignal": null,
+      "maxAdversePctAfterSignal": null,
+      "bestObservedTimeAfterSignal": null,
+      "worstObservedTimeAfterSignal": null,
+      "postSignalMetricPrecision": null,
+      "quoteTime": "20261223145855",
+      "newPositionSellableToday": false
+    },
+    "000721": {
+      "code": "000721",
+      "name": "西安饮食",
+      "sector": "餐饮",
+      "source": "TailCore",
+      "sourceDate": "2026-12-23",
+      "pools": [
+        "TB0",
+        "TB3",
+        "TailCore"
+      ],
+      "score": 80.52,
+      "entryScore": 55.0,
+      "entryAction": "不新增追价",
+      "entryReason": "14:57后进入收盘集合竞价，避免把连续竞价规则直接套用",
+      "signalReasons": [
+        "尾盘核心池",
+        "日内位置适中",
+        "涨幅未过热"
+      ],
+      "holdingAction": "持有观察",
+      "holdingReason": "未触发明确保护条件",
+      "price": 10.13,
+      "changePct": 3.9,
+      "dayHigh": 10.5,
+      "dayLow": 9.18,
+      "dayRangePct": 14.379,
+      "rangePositionPct": 71.97,
+      "vwap": null,
+      "entryZoneLow": 9.682,
+      "entryZoneHigh": 9.998,
+      "riskPct": 4.5,
+      "protectiveStop": 9.397,
+      "target1R": 10.283,
+      "target2R": 10.726,
+      "mainFlowPct": 1.91,
+      "quoteSource": "腾讯行情",
+      "firstActionableAt": null,
+      "firstActionablePrice": null,
+      "maxFavorablePctAfterSignal": null,
+      "maxAdversePctAfterSignal": null,
+      "bestObservedTimeAfterSignal": null,
+      "worstObservedTimeAfterSignal": null,
+      "postSignalMetricPrecision": null,
+      "quoteTime": "20261223145857",
+      "newPositionSellableToday": false
+    },
     "002582": {
       "code": "002582",
       "name": "好想你",
@@ -61,7 +156,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145857",
       "newPositionSellableToday": false
     },
     "600111": {
@@ -107,7 +202,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145854",
       "newPositionSellableToday": false
     },
     "688160": {
@@ -152,7 +247,53 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145711",
+      "quoteTime": "20261223145853",
+      "newPositionSellableToday": false
+    },
+    "301268": {
+      "code": "301268",
+      "name": "铭利达",
+      "sector": "昨日首板",
+      "source": "TailCore",
+      "sourceDate": "2026-12-23",
+      "pools": [
+        "TB0",
+        "TB3",
+        "TailCore"
+      ],
+      "score": 76.41,
+      "entryScore": 45.0,
+      "entryAction": "不新增追价",
+      "entryReason": "14:57后进入收盘集合竞价，避免把连续竞价规则直接套用",
+      "signalReasons": [
+        "尾盘核心池",
+        "主力资金正向"
+      ],
+      "holdingAction": "持有观察",
+      "holdingReason": "未触发明确保护条件",
+      "price": 12.1,
+      "changePct": 9.6,
+      "dayHigh": 12.45,
+      "dayLow": 10.71,
+      "dayRangePct": 16.246,
+      "rangePositionPct": 79.89,
+      "vwap": null,
+      "entryZoneLow": 11.371,
+      "entryZoneHigh": 11.789,
+      "riskPct": 6.5,
+      "protectiveStop": 10.827,
+      "target1R": 12.333,
+      "target2R": 13.085,
+      "mainFlowPct": 3.23,
+      "quoteSource": "腾讯行情",
+      "firstActionableAt": null,
+      "firstActionablePrice": null,
+      "maxFavorablePctAfterSignal": null,
+      "maxAdversePctAfterSignal": null,
+      "bestObservedTimeAfterSignal": null,
+      "worstObservedTimeAfterSignal": null,
+      "postSignalMetricPrecision": null,
+      "quoteTime": "20261223145848",
       "newPositionSellableToday": false
     },
     "300508": {
@@ -198,7 +339,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145848",
       "newPositionSellableToday": false
     },
     "000560": {
@@ -244,7 +385,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145857",
       "newPositionSellableToday": false
     },
     "603777": {
@@ -290,7 +431,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145708",
+      "quoteTime": "20261223145853",
       "newPositionSellableToday": false
     },
     "002472": {
@@ -337,7 +478,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145857",
       "newPositionSellableToday": false
     },
     "301368": {
@@ -386,7 +527,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145848",
       "newPositionSellableToday": false
     },
     "600259": {
@@ -434,7 +575,7 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145708",
+      "quoteTime": "20261223145853",
       "newPositionSellableToday": false
     },
     "000795": {
@@ -482,21 +623,72 @@
       "bestObservedTimeAfterSignal": null,
       "worstObservedTimeAfterSignal": null,
       "postSignalMetricPrecision": null,
-      "quoteTime": "20261223145709",
+      "quoteTime": "20261223145857",
+      "newPositionSellableToday": false
+    },
+    "002368": {
+      "code": "002368",
+      "name": "太极股份",
+      "sector": "昨日打二板以上表现",
+      "source": "TailCore",
+      "sourceDate": "2026-12-23",
+      "pools": [
+        "TB0",
+        "TB3",
+        "TailCore"
+      ],
+      "score": 79.51,
+      "entryScore": -5.0,
+      "entryAction": "不新增追价",
+      "entryReason": "14:57后进入收盘集合竞价，避免把连续竞价规则直接套用",
+      "signalReasons": [
+        "尾盘核心池",
+        "主力资金偏弱",
+        "涨幅过大，追高风险"
+      ],
+      "holdingAction": "持有观察",
+      "holdingReason": "未触发明确保护条件",
+      "price": 18.36,
+      "changePct": 7.56,
+      "dayHigh": 18.77,
+      "dayLow": 15.36,
+      "dayRangePct": 22.201,
+      "rangePositionPct": 87.98,
+      "vwap": null,
+      "entryZoneLow": 16.656,
+      "entryZoneHigh": 17.474,
+      "riskPct": 4.5,
+      "protectiveStop": 16.297,
+      "target1R": 17.833,
+      "target2R": 18.601,
+      "mainFlowPct": -0.78,
+      "quoteSource": "腾讯行情",
+      "firstActionableAt": null,
+      "firstActionablePrice": null,
+      "maxFavorablePctAfterSignal": null,
+      "maxAdversePctAfterSignal": null,
+      "bestObservedTimeAfterSignal": null,
+      "worstObservedTimeAfterSignal": null,
+      "postSignalMetricPrecision": null,
+      "quoteTime": "20261223145857",
       "newPositionSellableToday": false
     }
   },
   "ranking": [
+    "603196",
+    "000721",
     "002582",
     "600111",
     "688160",
+    "301268",
     "300508",
     "000560",
     "603777",
     "002472",
     "301368",
     "600259",
-    "000795"
+    "000795",
+    "002368"
   ],
   "rules": {
     "newEntry": "昨日正式综合池用于次日延续观察；当日14:30后TailCore用于尾盘新仓。介入信号要求价格位置、资金和池强度共振，并避开明显追高。",
