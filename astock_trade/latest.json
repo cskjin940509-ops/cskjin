@@ -1,151 +1,14 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T14:25:30+08:00",
+  "generatedAt": "2026-12-23T14:40:39+08:00",
   "phase": "LIVE",
   "officialDate": "2026-12-09",
-  "officialPlans": [
-    {
-      "code": "002212",
-      "name": "天融信",
-      "sector": "IPv6",
-      "official": true,
-      "tailCore": false,
-      "poolTags": [
-        "B0",
-        "B3"
-      ],
-      "action": "买入候选",
-      "setup": {
-        "type": "TREND_PULLBACK",
-        "label": "趋势回踩",
-        "score": 90.2,
-        "historical": {
-          "samples": 5,
-          "win5D": 0.8,
-          "avg5D": 0.0369,
-          "avgMFE5D": 0.1594,
-          "avgMAE5D": -0.0457
-        }
-      },
-      "quote": {
-        "price": 6.93,
-        "changePct": -0.86,
-        "open": 6.9,
-        "high": 7.27,
-        "low": 6.79,
-        "dayLowToHighPct": 7.07,
-        "quoteTime": "20261223142527"
-      },
-      "entryZone": [
-        6.801,
-        6.939
-      ],
-      "triggerPrice": 6.87,
-      "stopLoss": 6.458,
-      "takeProfit1": 7.488,
-      "takeProfit2": 7.901,
-      "riskReward1": 1.5,
-      "preferredWindow": "09:40-11:00 / 13:15-14:45",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "收盘/有效价格跌破 6.458",
-      "reasons": [
-        "趋势回踩",
-        "形态分 90",
-        "距MA20 +1.04 ATR",
-        "主力资金占比 +11.17%"
-      ]
-    },
-    {
-      "code": "688469",
-      "name": "芯联集成-U",
-      "sector": "集成电路制造",
-      "official": true,
-      "tailCore": false,
-      "poolTags": [
-        "B2"
-      ],
-      "action": "不建议买",
-      "setup": {
-        "type": "BROKEN",
-        "label": "跌破趋势支撑",
-        "score": 38.4,
-        "historical": {}
-      },
-      "quote": {
-        "price": 6.48,
-        "changePct": -2.41,
-        "open": 6.62,
-        "high": 6.72,
-        "low": 6.48,
-        "dayLowToHighPct": 3.7,
-        "quoteTime": "20261223142529"
-      },
-      "entryZone": null,
-      "triggerPrice": 6.75,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward1": null,
-      "preferredWindow": "触发价出现后再评估",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "未形成可执行入场，不设交易止损",
-      "reasons": [
-        "跌破趋势支撑",
-        "形态分 38",
-        "距MA20 -1.44 ATR",
-        "主力资金占比 -2.86%"
-      ]
-    },
-    {
-      "code": "688396",
-      "name": "华润微",
-      "sector": "集成电路制造",
-      "official": true,
-      "tailCore": false,
-      "poolTags": [
-        "B2"
-      ],
-      "action": "不建议买",
-      "setup": {
-        "type": "BROKEN",
-        "label": "跌破趋势支撑",
-        "score": 37.8,
-        "historical": {}
-      },
-      "quote": {
-        "price": 45.58,
-        "changePct": -2.73,
-        "open": 46.9,
-        "high": 47.17,
-        "low": 45.5,
-        "dayLowToHighPct": 3.67,
-        "quoteTime": "20261223142529"
-      },
-      "entryZone": null,
-      "triggerPrice": 48.5,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward1": null,
-      "preferredWindow": "触发价出现后再评估",
-      "sellRule": "买入当日仅预警；次一交易日起：跌破失效位退出；到TP1可减仓，TP2或跌破10日趋势线继续减/退出。",
-      "tPlusOne": true,
-      "invalidation": "未形成可执行入场，不设交易止损",
-      "reasons": [
-        "跌破趋势支撑",
-        "形态分 38",
-        "距MA20 -1.40 ATR",
-        "主力资金占比 -5.81%"
-      ]
-    }
-  ],
+  "officialPlans": [],
   "setupCandidates": [],
   "summary": {
-    "official": 3,
-    "officialBuy": 1,
+    "official": 0,
+    "officialBuy": 0,
     "officialWatch": 0,
     "expandedSetupCandidates": 0
   },
@@ -160,9 +23,5 @@
     "东方财富板块成分/前复权日线",
     "Official冻结池",
     "TailCore（如当日存在）"
-  ],
-  "marketSetupScan": {
-    "state": "skipped",
-    "reason": "official-has-live-buy"
-  }
+  ]
 }
