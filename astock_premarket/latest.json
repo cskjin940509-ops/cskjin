@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "version": "v1.0-premarket-prediction-point-in-time",
   "state": "ready",
-  "targetDate": "2026-12-23",
-  "generatedAt": "2026-12-23T14:17:18+08:00",
+  "targetDate": "2026-12-24",
+  "generatedAt": "2026-12-23T15:10:27+08:00",
   "sourceOfficialDate": "2026-12-22",
   "factorDataDate": "2026-12-22",
   "slowMoneyFresh": true,
@@ -86,8 +86,8 @@
     "candidateCount": 15,
     "tierCounts": {
       "一级优先": 1,
-      "二级观察": 5,
-      "等竞价确认": 9
+      "二级观察": 4,
+      "等竞价确认": 10
     },
     "noteZh": "一级优先仍需竞价/开盘确认；若B1/B2尚未更新则不会给出一级优先。"
   },
@@ -118,31 +118,6 @@
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
-      "code": "000795",
-      "name": "英洛华",
-      "sector": "机器人执行器",
-      "priorityScore": 86.31,
-      "tierZh": "等竞价确认",
-      "memberships": [
-        "B0",
-        "B1",
-        "B3",
-        "B4",
-        "B13"
-      ],
-      "baseScore": 74.38,
-      "slowCompositeScore": 77.31,
-      "marginScore": 80.0,
-      "etfScore": 57.14,
-      "mainFlowPct": 36.09,
-      "mainlineStage": "CONFIRMING",
-      "chaseRisk": "HIGH",
-      "previousChangePct": 9.95,
-      "reasonZh": "B13 双因子确认；基础/综合强度 77.3；主线确认中；两融评分 80；ETF评分 57",
-      "riskZh": "追高风险高；上一交易日已上涨9.95%",
-      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
-    },
-    {
       "code": "000560",
       "name": "我爱我家",
       "sector": "房产租赁经纪",
@@ -168,6 +143,31 @@
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
+      "code": "000795",
+      "name": "英洛华",
+      "sector": "机器人执行器",
+      "priorityScore": 81.31,
+      "tierZh": "等竞价确认",
+      "memberships": [
+        "B0",
+        "B1",
+        "B3",
+        "B4",
+        "B13"
+      ],
+      "baseScore": 74.38,
+      "slowCompositeScore": 77.31,
+      "marginScore": 80.0,
+      "etfScore": 57.14,
+      "mainFlowPct": 36.09,
+      "mainlineStage": null,
+      "chaseRisk": "HIGH",
+      "previousChangePct": 9.95,
+      "reasonZh": "B13 双因子确认；基础/综合强度 77.3；两融评分 80；ETF评分 57",
+      "riskZh": "追高风险高；上一交易日已上涨9.95%",
+      "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
+    },
+    {
       "code": "300946",
       "name": "恒而达",
       "sector": "机器人执行器",
@@ -189,29 +189,6 @@
       "reasonZh": "B3 单源/多源确认；基础/综合强度 67.7；两融评分 58；ETF评分 57",
       "riskZh": "上一交易日已上涨4.66%；暂无双因子交叉确认",
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
-    },
-    {
-      "code": "600259",
-      "name": "中稀有色",
-      "sector": "稀土",
-      "priorityScore": 70.13,
-      "tierZh": "二级观察",
-      "memberships": [
-        "B0",
-        "B3",
-        "B4"
-      ],
-      "baseScore": 77.72,
-      "slowCompositeScore": 64.13,
-      "marginScore": 22.0,
-      "etfScore": 58.57,
-      "mainFlowPct": 11.95,
-      "mainlineStage": "ESTABLISHED",
-      "chaseRisk": "MEDIUM",
-      "previousChangePct": 4.11,
-      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.1；主线已形成；两融评分 22；ETF评分 59",
-      "riskZh": "追高风险中；暂无双因子交叉确认",
-      "auctionConfirmZh": "等待9:25附近竞价方向与量能确认；弱于预期则降级。"
     },
     {
       "code": "300508",
@@ -259,6 +236,29 @@
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
     {
+      "code": "600259",
+      "name": "中稀有色",
+      "sector": "稀土",
+      "priorityScore": 69.13,
+      "tierZh": "二级观察",
+      "memberships": [
+        "B0",
+        "B3",
+        "B4"
+      ],
+      "baseScore": 77.72,
+      "slowCompositeScore": 64.13,
+      "marginScore": 22.0,
+      "etfScore": 58.57,
+      "mainFlowPct": 11.95,
+      "mainlineStage": null,
+      "chaseRisk": "MEDIUM",
+      "previousChangePct": 4.11,
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.1；两融评分 22；ETF评分 59",
+      "riskZh": "追高风险中；暂无双因子交叉确认",
+      "auctionConfirmZh": "等待9:25附近竞价方向与量能确认；弱于预期则降级。"
+    },
+    {
       "code": "002472",
       "name": "双环传动",
       "sector": "机器人执行器",
@@ -284,8 +284,8 @@
       "code": "600111",
       "name": "北方稀土",
       "sector": "稀土",
-      "priorityScore": 66.49,
-      "tierZh": "二级观察",
+      "priorityScore": 65.49,
+      "tierZh": "等竞价确认",
       "memberships": [
         "B3",
         "B4"
@@ -295,10 +295,10 @@
       "marginScore": 18.5,
       "etfScore": 58.57,
       "mainFlowPct": 17.62,
-      "mainlineStage": "ESTABLISHED",
+      "mainlineStage": null,
       "chaseRisk": "MEDIUM",
       "previousChangePct": 4.89,
-      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.5；主线已形成；两融评分 18；ETF评分 59",
+      "reasonZh": "B3 单源/多源确认；基础/综合强度 64.5；两融评分 18；ETF评分 59",
       "riskZh": "追高风险中；上一交易日已上涨4.89%；暂无双因子交叉确认",
       "auctionConfirmZh": "9:15-9:25必须检查是否高开过度/虚假强势；不直接追价。"
     },
