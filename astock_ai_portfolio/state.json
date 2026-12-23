@@ -11922,6 +11922,21 @@
       "cumulativeReturnPct": 3.0811,
       "radarCapturedAt": "2026-12-23T15:12:43+08:00",
       "isVerifiedClose": true
+    },
+    {
+      "timestamp": "2026-12-23T17:49:03+08:00",
+      "date": "2026-12-23",
+      "time": "17:49:03",
+      "nav": 19937416.18,
+      "cash": 19555006.18,
+      "marketValue": 382410.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.0308109,
+      "cumulativeNav": 1.0308109,
+      "cumulativeReturnPct": 3.0811,
+      "radarCapturedAt": "2026-12-23T15:12:43+08:00",
+      "isVerifiedClose": true
     }
   ],
   "dailyControl": {
@@ -12338,11 +12353,11 @@
     "2026-12-23": {
       "newBuys": 0,
       "sells": 0,
-      "lastDecisionAt": "2026-12-23T16:39:52+08:00"
+      "lastDecisionAt": "2026-12-23T17:49:03+08:00"
     }
   },
   "createdAt": "2026-08-20T11:14:42+08:00",
-  "updatedAt": "2026-12-23T16:40:06+08:00",
+  "updatedAt": "2026-12-23T17:49:03+08:00",
   "capitalEvents": [
     {
       "eventId": "capital-20260903-232335",
@@ -50018,7 +50033,7 @@
       "cap": 0.0,
       "allowNew": false,
       "date": "2026-12-23",
-      "asOf": "2026-12-23T16:39:52+08:00",
+      "asOf": "2026-12-23T17:49:03+08:00",
       "dailyUnitReturnPct": 0.014508159940063159,
       "confirmedCloseDrawdownPct": -2.7613656076560633,
       "dailyRiskDataReady": true,
@@ -1143070,40 +1143085,63 @@
     "sectorRanks": {
       "白色家电": {
         "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "钼": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "餐饮": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "工程机械整机": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "空调": {
-        "complete": false,
-        "total": 4,
-        "observed": 4,
+        "total": 12,
+        "observed": 11,
         "ranks": {
-          "000333": 0.25,
-          "000921": 0.5,
-          "000651": 0.75,
-          "600854": 1.0
+          "000333": 0.09090909090909091,
+          "000921": 0.18181818181818182,
+          "000651": 0.2727272727272727,
+          "000521": 0.36363636363636365,
+          "600690": 0.45454545454545453,
+          "600983": 0.5454545454545454,
+          "002668": 0.6363636363636364,
+          "200521": 0.7272727272727273,
+          "600854": 0.8181818181818182,
+          "001387": 0.9090909090909091,
+          "600336": 1.0
         },
         "rows": {
+          "600983": {
+            "price": 10.29,
+            "changePct": 4.36,
+            "amount": 96524568.0,
+            "mainFlowPct": -3.18
+          },
           "600854": {
             "price": 4.14,
             "changePct": -0.96,
             "amount": 45395676.0,
             "mainFlowPct": -2.03
+          },
+          "600690": {
+            "price": 23.34,
+            "changePct": 0.43,
+            "amount": 746143311.0,
+            "mainFlowPct": 4.96
+          },
+          "600336": {
+            "price": 4.85,
+            "changePct": -2.22,
+            "amount": 34460886.0,
+            "mainFlowPct": -10.58
+          },
+          "200521": {
+            "price": 2.61,
+            "changePct": 1.16,
+            "amount": 111026.0,
+            "mainFlowPct": 0.0
+          },
+          "002668": {
+            "price": 10.26,
+            "changePct": 1.79,
+            "amount": 112599574.84,
+            "mainFlowPct": 1.05
+          },
+          "001387": {
+            "price": 9.75,
+            "changePct": -2.99,
+            "amount": 26558721.0,
+            "mainFlowPct": 1.33
           },
           "000921": {
             "price": 25.85,
@@ -1143117,6 +1143155,12 @@
             "amount": 1344269935.61,
             "mainFlowPct": 6.31
           },
+          "000521": {
+            "price": 4.84,
+            "changePct": 0.62,
+            "amount": 363339232.15,
+            "mainFlowPct": 4.65
+          },
           "000333": {
             "price": 94.68,
             "changePct": 1.05,
@@ -1143124,97 +1143168,371 @@
             "mainFlowPct": 8.76
           }
         },
-        "availableAt": "2026-12-23T16:22:52.533612+08:00"
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       },
-      "厨房小家电": {
-        "complete": false,
-        "total": 11,
-        "observed": 11,
+      "钼": {
+        "complete": true,
+        "total": 3,
+        "observed": 3,
         "ranks": {
-          "002005": 0.09090909090909091,
-          "002242": 0.18181818181818182,
-          "002705": 0.2727272727272727,
-          "603215": 0.36363636363636365,
-          "200512": 0.45454545454545453,
-          "002959": 0.5454545454545454,
-          "002403": 0.6363636363636364,
-          "002032": 0.7272727272727273,
-          "920926": 0.8181818181818182,
-          "001259": 0.9090909090909091,
-          "300824": 1.0
+          "601958": 0.3333333333333333,
+          "001257": 0.6666666666666666,
+          "000688": 1.0
         },
         "rows": {
-          "920926": {
-            "price": 7.58,
-            "changePct": -3.44,
-            "amount": 4262110.97,
-            "mainFlowPct": -12.5
+          "601958": {
+            "price": 17.43,
+            "changePct": 1.28,
+            "amount": 1033962886.0,
+            "mainFlowPct": 8.8
           },
-          "603215": {
-            "price": 15.57,
-            "changePct": 1.43,
-            "amount": 88054868.0,
-            "mainFlowPct": 0.49
+          "001257": {
+            "price": 17.35,
+            "changePct": 0.75,
+            "amount": 215635525.29,
+            "mainFlowPct": 7.96
           },
-          "300824": {
-            "price": 8.34,
-            "changePct": -6.61,
-            "amount": 166057980.59,
-            "mainFlowPct": -8.32
-          },
-          "200512": {
-            "price": 1.9,
-            "changePct": -0.52,
-            "amount": 150052.0,
-            "mainFlowPct": 0.0
-          },
-          "002959": {
-            "price": 36.68,
-            "changePct": -2.39,
-            "amount": 200127609.73,
-            "mainFlowPct": 0.3
-          },
-          "002705": {
-            "price": 11.44,
-            "changePct": 0.7,
-            "amount": 54127431.98,
-            "mainFlowPct": 1.84
-          },
-          "002403": {
-            "price": 10.17,
-            "changePct": -4.51,
-            "amount": 102804141.0,
-            "mainFlowPct": -6.32
-          },
-          "002242": {
-            "price": 37.03,
-            "changePct": 10.01,
-            "amount": 5032032192.77,
-            "mainFlowPct": 14.63
-          },
-          "002032": {
-            "price": 55.52,
-            "changePct": -1.02,
-            "amount": 188857981.9,
-            "mainFlowPct": -13.33
-          },
-          "002005": {
-            "price": 2.18,
-            "changePct": 10.1,
-            "amount": 34559330.72,
-            "mainFlowPct": 43.76
-          },
-          "001259": {
-            "price": 32.95,
-            "changePct": -6.58,
-            "amount": 98194109.85,
-            "mainFlowPct": -7.66
+          "000688": {
+            "price": 19.0,
+            "changePct": -0.78,
+            "amount": 643884874.06,
+            "mainFlowPct": 2.94
           }
         },
-        "availableAt": "2026-12-23T16:22:52.533612+08:00"
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
+      },
+      "纺织鞋类制造": {
+        "complete": true,
+        "total": 1,
+        "observed": 1,
+        "ranks": {
+          "300979": 1.0
+        },
+        "rows": {
+          "300979": {
+            "price": 41.1,
+            "changePct": 1.51,
+            "amount": 113730639.32,
+            "mainFlowPct": 4.46
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
+      },
+      "第四代半导体": {
+        "complete": true,
+        "total": 5,
+        "observed": 5,
+        "ranks": {
+          "300346": 0.2,
+          "301575": 0.4,
+          "300487": 0.6,
+          "688261": 0.8,
+          "600208": 1.0
+        },
+        "rows": {
+          "688261": {
+            "price": 47.97,
+            "changePct": -4.37,
+            "amount": 112140599.0,
+            "mainFlowPct": -1.75
+          },
+          "600208": {
+            "price": 2.18,
+            "changePct": -2.68,
+            "amount": 108132235.0,
+            "mainFlowPct": -10.6
+          },
+          "301575": {
+            "price": 34.95,
+            "changePct": 0.84,
+            "amount": 567324576.05,
+            "mainFlowPct": 1.95
+          },
+          "300487": {
+            "price": 64.42,
+            "changePct": 0.39,
+            "amount": 163567758.43,
+            "mainFlowPct": -7.4
+          },
+          "300346": {
+            "price": 44.56,
+            "changePct": 4.28,
+            "amount": 2383330171.37,
+            "mainFlowPct": 6.94
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
+      },
+      "冰洗": {
+        "complete": false,
+        "total": 8,
+        "observed": 7,
+        "ranks": {
+          "000521": 0.14285714285714285,
+          "600690": 0.2857142857142857,
+          "600983": 0.42857142857142855,
+          "002668": 0.5714285714285714,
+          "200521": 0.7142857142857143,
+          "001387": 0.8571428571428571,
+          "600336": 1.0
+        },
+        "rows": {
+          "600983": {
+            "price": 10.29,
+            "changePct": 4.36,
+            "amount": 96524568.0,
+            "mainFlowPct": -3.18
+          },
+          "600690": {
+            "price": 23.34,
+            "changePct": 0.43,
+            "amount": 746143311.0,
+            "mainFlowPct": 4.96
+          },
+          "600336": {
+            "price": 4.85,
+            "changePct": -2.22,
+            "amount": 34460886.0,
+            "mainFlowPct": -10.58
+          },
+          "200521": {
+            "price": 2.61,
+            "changePct": 1.16,
+            "amount": 111026.0,
+            "mainFlowPct": 0.0
+          },
+          "002668": {
+            "price": 10.26,
+            "changePct": 1.79,
+            "amount": 112599574.84,
+            "mainFlowPct": 1.05
+          },
+          "001387": {
+            "price": 9.75,
+            "changePct": -2.99,
+            "amount": 26558721.0,
+            "mainFlowPct": 1.33
+          },
+          "000521": {
+            "price": 4.84,
+            "changePct": 0.62,
+            "amount": 363339232.15,
+            "mainFlowPct": 4.65
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
+      },
+      "餐饮": {
+        "complete": true,
+        "total": 4,
+        "observed": 4,
+        "ranks": {
+          "605108": 0.25,
+          "002186": 0.5,
+          "000721": 0.75,
+          "002306": 1.0
+        },
+        "rows": {
+          "605108": {
+            "price": 13.5,
+            "changePct": 10.02,
+            "amount": 121733252.0,
+            "mainFlowPct": 29.41
+          },
+          "002306": {
+            "price": 1.01,
+            "changePct": -3.81,
+            "amount": 16334149.0,
+            "mainFlowPct": -7.88
+          },
+          "002186": {
+            "price": 9.51,
+            "changePct": 1.28,
+            "amount": 80713022.49,
+            "mainFlowPct": 6.92
+          },
+          "000721": {
+            "price": 10.16,
+            "changePct": 4.21,
+            "amount": 1600123460.07,
+            "mainFlowPct": 2.02
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
+      },
+      "工程机械整机": {
+        "complete": true,
+        "total": 23,
+        "observed": 23,
+        "ranks": {
+          "000425": 0.043478260869565216,
+          "002685": 0.08695652173913043,
+          "920174": 0.13043478260869565,
+          "000680": 0.17391304347826086,
+          "000157": 0.21739130434782608,
+          "920599": 0.2608695652173913,
+          "603338": 0.30434782608695654,
+          "600761": 0.34782608695652173,
+          "000528": 0.391304347826087,
+          "600031": 0.43478260869565216,
+          "603194": 0.4782608695652174,
+          "920101": 0.5217391304347826,
+          "600815": 0.5652173913043478,
+          "603298": 0.6086956521739131,
+          "002097": 0.6521739130434783,
+          "603273": 0.6956521739130435,
+          "920706": 0.7391304347826086,
+          "603611": 0.782608695652174,
+          "688425": 0.8260869565217391,
+          "603280": 0.8695652173913043,
+          "600984": 0.9130434782608695,
+          "605305": 0.9565217391304348,
+          "300201": 1.0
+        },
+        "rows": {
+          "920706": {
+            "price": 11.83,
+            "changePct": -2.95,
+            "amount": 10093549.64,
+            "mainFlowPct": -3.53
+          },
+          "920599": {
+            "price": 16.82,
+            "changePct": 0.0,
+            "amount": 32135563.0,
+            "mainFlowPct": 4.04
+          },
+          "920174": {
+            "price": 25.5,
+            "changePct": 4.29,
+            "amount": 52429067.59,
+            "mainFlowPct": 3.39
+          },
+          "920101": {
+            "price": 14.42,
+            "changePct": -1.23,
+            "amount": 3899435.03,
+            "mainFlowPct": 0.0
+          },
+          "688425": {
+            "price": 4.07,
+            "changePct": -0.25,
+            "amount": 50173793.0,
+            "mainFlowPct": -12.62
+          },
+          "605305": {
+            "price": 25.4,
+            "changePct": -1.55,
+            "amount": 44412089.0,
+            "mainFlowPct": -12.84
+          },
+          "603611": {
+            "price": 14.93,
+            "changePct": 0.13,
+            "amount": 40352298.0,
+            "mainFlowPct": -9.33
+          },
+          "603338": {
+            "price": 67.51,
+            "changePct": 2.23,
+            "amount": 223055590.0,
+            "mainFlowPct": 0.06
+          },
+          "603298": {
+            "price": 27.0,
+            "changePct": 2.16,
+            "amount": 341529034.0,
+            "mainFlowPct": -6.48
+          },
+          "603280": {
+            "price": 21.97,
+            "changePct": -2.7,
+            "amount": 21035351.0,
+            "mainFlowPct": -10.49
+          },
+          "603273": {
+            "price": 13.22,
+            "changePct": -2.15,
+            "amount": 44292348.0,
+            "mainFlowPct": -3.2
+          },
+          "603194": {
+            "price": 33.99,
+            "changePct": 0.27,
+            "amount": 32219546.0,
+            "mainFlowPct": -1.44
+          },
+          "600984": {
+            "price": 2.79,
+            "changePct": -1.41,
+            "amount": 26496870.0,
+            "mainFlowPct": -12.9
+          },
+          "600815": {
+            "price": 2.4,
+            "changePct": -2.04,
+            "amount": 88256517.0,
+            "mainFlowPct": 0.81
+          },
+          "600761": {
+            "price": 16.32,
+            "changePct": 1.24,
+            "amount": 131849826.0,
+            "mainFlowPct": -0.18
+          },
+          "600031": {
+            "price": 17.97,
+            "changePct": 0.96,
+            "amount": 835377323.0,
+            "mainFlowPct": -2.45
+          },
+          "300201": {
+            "price": 10.59,
+            "changePct": -4.42,
+            "amount": 243934157.5,
+            "mainFlowPct": -18.19
+          },
+          "002685": {
+            "price": 6.73,
+            "changePct": 2.12,
+            "amount": 2130558111.87,
+            "mainFlowPct": 7.47
+          },
+          "002097": {
+            "price": 5.56,
+            "changePct": -2.11,
+            "amount": 42011205.5,
+            "mainFlowPct": -2.84
+          },
+          "000680": {
+            "price": 8.35,
+            "changePct": 1.21,
+            "amount": 165378889.45,
+            "mainFlowPct": 7.78
+          },
+          "000528": {
+            "price": 7.89,
+            "changePct": 1.41,
+            "amount": 189010018.38,
+            "mainFlowPct": -2.8
+          },
+          "000425": {
+            "price": 6.6,
+            "changePct": 3.13,
+            "amount": 936955908.2,
+            "mainFlowPct": 6.56
+          },
+          "000157": {
+            "price": 6.3,
+            "changePct": 1.12,
+            "amount": 474353251.68,
+            "mainFlowPct": 4.16
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       },
       "油服工程": {
-        "complete": false,
+        "complete": true,
         "total": 11,
         "observed": 11,
         "ranks": {
@@ -1143298,10 +1143616,10 @@
             "mainFlowPct": -6.06
           }
         },
-        "availableAt": "2026-12-23T16:22:52.533612+08:00"
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       },
       "租售同权": {
-        "complete": false,
+        "complete": true,
         "total": 23,
         "observed": 23,
         "ranks": {
@@ -1143469,81 +1143787,137 @@
             "mainFlowPct": -24.79
           }
         },
-        "availableAt": "2026-12-23T16:22:52.533612+08:00"
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       },
-      "纺织鞋类制造": {
-        "complete": false,
-        "error": "URLError",
-        "httpStatus": null
-      },
-      "第四代半导体": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "冰洗": {
-        "complete": false,
-        "total": 8,
-        "observed": 7,
+      "空调": {
+        "complete": true,
+        "total": 4,
+        "observed": 4,
         "ranks": {
-          "000521": 0.14285714285714285,
-          "600690": 0.2857142857142857,
-          "600983": 0.42857142857142855,
-          "002668": 0.5714285714285714,
-          "200521": 0.7142857142857143,
-          "001387": 0.8571428571428571,
-          "600336": 1.0
+          "000333": 0.25,
+          "000921": 0.5,
+          "000651": 0.75,
+          "600854": 1.0
         },
         "rows": {
-          "600983": {
-            "price": 10.29,
-            "changePct": 4.36,
-            "amount": 96524568.0,
-            "mainFlowPct": -3.18
+          "600854": {
+            "price": 4.14,
+            "changePct": -0.96,
+            "amount": 45395676.0,
+            "mainFlowPct": -2.03
           },
-          "600690": {
-            "price": 23.34,
-            "changePct": 0.43,
-            "amount": 746143311.0,
-            "mainFlowPct": 4.96
+          "000921": {
+            "price": 25.85,
+            "changePct": 1.13,
+            "amount": 238711024.4,
+            "mainFlowPct": 5.11
           },
-          "600336": {
-            "price": 4.85,
-            "changePct": -2.22,
-            "amount": 34460886.0,
-            "mainFlowPct": -10.58
+          "000651": {
+            "price": 39.5,
+            "changePct": 0.3,
+            "amount": 1344269935.61,
+            "mainFlowPct": 6.31
           },
-          "200521": {
-            "price": 2.61,
-            "changePct": 1.16,
-            "amount": 111026.0,
-            "mainFlowPct": 0.0
-          },
-          "002668": {
-            "price": 10.26,
-            "changePct": 1.79,
-            "amount": 112599574.84,
-            "mainFlowPct": 1.05
-          },
-          "001387": {
-            "price": 9.75,
-            "changePct": -2.99,
-            "amount": 26558721.0,
-            "mainFlowPct": 1.33
-          },
-          "000521": {
-            "price": 4.84,
-            "changePct": 0.62,
-            "amount": 363339232.15,
-            "mainFlowPct": 4.65
+          "000333": {
+            "price": 94.68,
+            "changePct": 1.05,
+            "amount": 2337107029.69,
+            "mainFlowPct": 8.76
           }
         },
-        "availableAt": "2026-12-23T16:22:52.533612+08:00"
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       },
       "传媒": {
         "complete": false,
         "error": "HTTPError",
         "httpStatus": 502
+      },
+      "厨房小家电": {
+        "complete": true,
+        "total": 11,
+        "observed": 11,
+        "ranks": {
+          "002005": 0.09090909090909091,
+          "002242": 0.18181818181818182,
+          "002705": 0.2727272727272727,
+          "603215": 0.36363636363636365,
+          "200512": 0.45454545454545453,
+          "002959": 0.5454545454545454,
+          "002403": 0.6363636363636364,
+          "002032": 0.7272727272727273,
+          "920926": 0.8181818181818182,
+          "001259": 0.9090909090909091,
+          "300824": 1.0
+        },
+        "rows": {
+          "920926": {
+            "price": 7.58,
+            "changePct": -3.44,
+            "amount": 4262110.97,
+            "mainFlowPct": -12.5
+          },
+          "603215": {
+            "price": 15.57,
+            "changePct": 1.43,
+            "amount": 88054868.0,
+            "mainFlowPct": 0.49
+          },
+          "300824": {
+            "price": 8.34,
+            "changePct": -6.61,
+            "amount": 166057980.59,
+            "mainFlowPct": -8.32
+          },
+          "200512": {
+            "price": 1.9,
+            "changePct": -0.52,
+            "amount": 150052.0,
+            "mainFlowPct": 0.0
+          },
+          "002959": {
+            "price": 36.68,
+            "changePct": -2.39,
+            "amount": 200127609.73,
+            "mainFlowPct": 0.3
+          },
+          "002705": {
+            "price": 11.44,
+            "changePct": 0.7,
+            "amount": 54127431.98,
+            "mainFlowPct": 1.84
+          },
+          "002403": {
+            "price": 10.17,
+            "changePct": -4.51,
+            "amount": 102804141.0,
+            "mainFlowPct": -6.32
+          },
+          "002242": {
+            "price": 37.03,
+            "changePct": 10.01,
+            "amount": 5032032192.77,
+            "mainFlowPct": 14.63
+          },
+          "002032": {
+            "price": 55.52,
+            "changePct": -1.02,
+            "amount": 188857981.9,
+            "mainFlowPct": -13.33
+          },
+          "002005": {
+            "price": 2.18,
+            "changePct": 10.1,
+            "amount": 34559330.72,
+            "mainFlowPct": 43.76
+          },
+          "001259": {
+            "price": 32.95,
+            "changePct": -6.58,
+            "amount": 98194109.85,
+            "mainFlowPct": -7.66
+          }
+        },
+        "availableAt": "2026-12-23T17:37:49.422092+08:00"
       }
     },
     "marketSessions": [
@@ -1147825,7 +1148199,7 @@
         "reasonZh": "日线与昨收价格基准不一致，等待除权/复权校验"
       }
     },
-    "collectedAt": "2026-12-23T16:22:52.533612+08:00",
+    "collectedAt": "2026-12-23T17:37:49.422092+08:00",
     "secondaryQuoteRefresh": {
       "status": "ERROR",
       "requested": 21,
