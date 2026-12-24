@@ -4,30 +4,30 @@
   "mode": "A股原选股池 · T+1八批轮动模拟执行",
   "simulated": true,
   "disclaimerZh": "这是按真实时点数据生成的模拟影子组合，不会向券商发送订单，也不代表收益保证。",
-  "updatedAt": "2026-12-24T09:40:31+08:00",
-  "radarCapturedAt": "2026-12-24T09:31:06+08:00",
+  "updatedAt": "2026-12-24T09:55:36+08:00",
+  "radarCapturedAt": "2026-12-24T09:52:54+08:00",
   "radarStatus": "RadarLive",
   "summary": {
     "initialCapital": 20000000.0,
     "capitalCapacity": 20000000.0,
     "inceptionCapital": 1000000.0,
-    "totalAssets": 19524652.14,
+    "totalAssets": 19519905.62,
     "fundUnits": 19341487.5886677,
-    "unitNav": 1.00947,
-    "cumulativeNav": 1.00947,
-    "cash": 19085214.14,
-    "marketValue": 439438.0,
-    "positionPct": 2.25,
-    "cashPct": 97.75,
-    "todayReturnPct": -0.6051646400513366,
-    "cumulativeReturnPct": 0.947,
+    "unitNav": 1.009225,
+    "cumulativeNav": 1.009225,
+    "cash": 18650175.62,
+    "marketValue": 869730.0,
+    "positionPct": 4.46,
+    "cashPct": 95.54,
+    "todayReturnPct": -0.6293273114258646,
+    "cumulativeReturnPct": 0.922,
     "realizedPnl": -477123.12,
-    "floatingPnl": 1752.16,
+    "floatingPnl": -2994.34,
     "maxDrawdownPct": -4.7992,
     "maxDrawdownFrequency": "DAILY_CLOSE_UNIT_NAV",
     "intradayObservedMaxDrawdownPct": -5.736,
     "missingBackendBusinessDays": 20,
-    "positionCount": 1,
+    "positionCount": 2,
     "sellDecisionCount": 519,
     "profitableSellCount": 212,
     "winRatePct": 40.85,
@@ -51,8 +51,8 @@
       "entryTimestamp": "2026-12-23T09:51:04+08:00",
       "entryDate": "2026-12-23",
       "initialWeightTarget": 0.0225,
-      "lastPrice": 18.86,
-      "lastPriceAt": "2026-12-24T09:40:28+08:00",
+      "lastPrice": 18.68,
+      "lastPriceAt": "2026-12-24T09:55:33+08:00",
       "missingRadarCount": 0,
       "partialProfitTaken": false,
       "seenTradeDates": [
@@ -71,7 +71,7 @@
       "trailingStopPrice": 0.0,
       "atrFallback": false,
       "atr14": 0.985,
-      "stopDistancePct": 7.834040296924709,
+      "stopDistancePct": 7.909528907922912,
       "holdingState": "HOLD",
       "completeObservedDays": 0,
       "invalidDayStreak": 0,
@@ -82,15 +82,15 @@
         "target2": 21.6025,
         "queuedStages": []
       },
-      "currentPrice": 18.86,
-      "marketValue": 439438.0,
-      "floatingPnl": 1752.16,
-      "floatingReturnPct": 0.4,
-      "currentWeightPct": 2.25,
+      "currentPrice": 18.68,
+      "marketValue": 435244.0,
+      "floatingPnl": -2441.84,
+      "floatingReturnPct": -0.56,
+      "currentWeightPct": 2.23,
       "tradingDaysObserved": 1,
       "currentActionZh": "继续持有并跟踪",
-      "valuationQuoteAt": "20261224094021",
-      "marketChangePct": -0.736842105263158,
+      "valuationQuoteAt": "20261224095524",
+      "marketChangePct": -1.684210526315788,
       "decisionPlan": {
         "actionZh": "继续持有并跟踪",
         "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
@@ -99,6 +99,58 @@
         "takeProfitZh": "主动止盈目标一 20.2876、目标二 21.6025；进入区间并确认滞涨转弱后分两档兑现；已提交档位 []。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
         "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
       }
+    },
+    {
+      "code": "300730",
+      "name": "科创信息",
+      "sector": "互联网医疗",
+      "qty": 44200,
+      "avgCost": 9.8425,
+      "costAmount": 435038.52,
+      "entryPrice": 9.84,
+      "entryReferencePrice": 9.83,
+      "entryPriceSource": "T+1实时行情/日内最低价触发",
+      "entryTimestamp": "2026-12-24T09:55:33+08:00",
+      "entryDate": "2026-12-24",
+      "initialWeightTarget": 0.0225,
+      "lastPrice": 9.83,
+      "lastPriceAt": "2026-12-24T09:55:33+08:00",
+      "missingRadarCount": 0,
+      "partialProfitTaken": false,
+      "seenTradeDates": [
+        "2026-12-24"
+      ],
+      "buyScore": 48.59,
+      "buyReasonZh": "T日候选；T+1低吸限价成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "dailyBuyQty": {
+        "2026-12-24": 44200
+      },
+      "currentPrice": 9.83,
+      "marketValue": 434486.0,
+      "floatingPnl": -552.5,
+      "floatingReturnPct": -0.13,
+      "currentWeightPct": 2.23,
+      "tradingDaysObserved": 1,
+      "currentActionZh": "继续持有并跟踪",
+      "valuationQuoteAt": "20261224095524",
+      "marketChangePct": 0.3061224489795844,
+      "decisionPlan": {
+        "actionZh": "继续持有并跟踪",
+        "reasonZh": "当前未触发退出；掉出候选名单只停止加仓",
+        "hardStopPrice": null,
+        "trailingStopPrice": null,
+        "takeProfitZh": "完整日线到达后冻结主动止盈目标。趋势延续保留剩余仓位；峰值盈利15%/25%后移动保护距离上限收紧至5%/3%。",
+        "tPolicyZh": "震荡才研究小比例做T；总收益须与独立无T组合对比，趋势强时保留底仓。"
+      },
+      "holdingState": null,
+      "hardStopPrice": null,
+      "trailingStopPrice": null,
+      "atrFallback": null,
+      "completeObservedDays": null,
+      "invalidDayStreak": null,
+      "profitPlan50": null
     }
   ],
   "todayDecisions": [
@@ -251,50 +303,50 @@
       },
       "effectiveFrom": "2026-09-06T00:51:22+08:00",
       "orderRequestedQty": 19400
-    }
-  ],
-  "recentDecisions": [
+    },
     {
-      "decisionId": "20261207-093848-00563",
-      "timestamp": "2026-12-07T09:38:48+08:00",
+      "decisionId": "20261224-095533-00663",
+      "timestamp": "2026-12-24T09:55:33+08:00",
       "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
       "mode": "AI影子实盘",
       "simulated": true,
       "side": "BUY",
       "sideZh": "买入",
-      "code": "000426",
-      "name": "兴业银锡",
-      "sector": "白银",
-      "qty": 20800,
-      "price": 21.02,
-      "referencePrice": 21.01,
+      "code": "300730",
+      "name": "科创信息",
+      "sector": "互联网医疗",
+      "qty": 44200,
+      "price": 9.84,
+      "referencePrice": 9.83,
       "priceSource": "T+1实时行情/日内最低价触发",
-      "amount": 437216.0,
-      "fee": 111.1,
+      "amount": 434928.0,
+      "fee": 110.52,
       "targetWeightPct": 2.25,
-      "decisionScore": 71.28,
+      "decisionScore": 48.59,
       "reasonZh": "T日候选；T+1低吸限价成交；T日候选；T+1低吸限价成交",
       "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
       "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
       "executionModel": "v3-liquidity-capacity-point-in-time",
-      "requestedQty": 20800,
-      "capacityRequestedQty": 20800,
-      "filledQty": 20800,
+      "requestedQty": 44200,
+      "capacityRequestedQty": 44200,
+      "filledQty": 44200,
       "partialFill": false,
       "fillRatioPct": 100.0,
-      "slippageBps": 6.042,
-      "marketImpactBps": 3.042,
-      "participationPct": 0.1446,
-      "intradayAmount": 302313613.04,
-      "adv20Amount": 1615151250.0,
-      "advSampleDays": 8,
-      "capacityAmount": 2418508.9,
-      "dailyCapacityAmount": 4534704.2,
-      "liquidityBasisZh": "当时累计成交额+历史ADV20",
-      "priceLimitPct": 10.0,
-      "upperLimit": 22.55,
-      "lowerLimit": 18.45
-    },
+      "slippageBps": 8.473,
+      "marketImpactBps": 5.473,
+      "participationPct": 0.4686,
+      "intradayAmount": 92817928.0,
+      "adv20Amount": 202060000.0,
+      "advSampleDays": 3,
+      "capacityAmount": 742543.42,
+      "dailyCapacityAmount": 1392268.92,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 20.0,
+      "upperLimit": 11.76,
+      "lowerLimit": 7.84
+    }
+  ],
+  "recentDecisions": [
     {
       "decisionId": "20261207-093848-00564",
       "timestamp": "2026-12-07T09:38:48+08:00",
@@ -5591,6 +5643,47 @@
       },
       "effectiveFrom": "2026-09-06T00:51:22+08:00",
       "orderRequestedQty": 19400
+    },
+    {
+      "decisionId": "20261224-095533-00663",
+      "timestamp": "2026-12-24T09:55:33+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "300730",
+      "name": "科创信息",
+      "sector": "互联网医疗",
+      "qty": 44200,
+      "price": 9.84,
+      "referencePrice": 9.83,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 434928.0,
+      "fee": 110.52,
+      "targetWeightPct": 2.25,
+      "decisionScore": 48.59,
+      "reasonZh": "T日候选；T+1低吸限价成交；T日候选；T+1低吸限价成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 44200,
+      "capacityRequestedQty": 44200,
+      "filledQty": 44200,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 8.473,
+      "marketImpactBps": 5.473,
+      "participationPct": 0.4686,
+      "intradayAmount": 92817928.0,
+      "adv20Amount": 202060000.0,
+      "advSampleDays": 3,
+      "capacityAmount": 742543.42,
+      "dailyCapacityAmount": 1392268.92,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 20.0,
+      "upperLimit": 11.76,
+      "lowerLimit": 7.84
     }
   ],
   "allDecisions": [
@@ -40221,6 +40314,47 @@
       },
       "effectiveFrom": "2026-09-06T00:51:22+08:00",
       "orderRequestedQty": 19400
+    },
+    {
+      "decisionId": "20261224-095533-00663",
+      "timestamp": "2026-12-24T09:55:33+08:00",
+      "strategyVersion": "v6.1-eight-batch-no-four-index-position-control",
+      "mode": "AI影子实盘",
+      "simulated": true,
+      "side": "BUY",
+      "sideZh": "买入",
+      "code": "300730",
+      "name": "科创信息",
+      "sector": "互联网医疗",
+      "qty": 44200,
+      "price": 9.84,
+      "referencePrice": 9.83,
+      "priceSource": "T+1实时行情/日内最低价触发",
+      "amount": 434928.0,
+      "fee": 110.52,
+      "targetWeightPct": 2.25,
+      "decisionScore": 48.59,
+      "reasonZh": "T日候选；T+1低吸限价成交；T日候选；T+1低吸限价成交",
+      "invalidationZh": "目标仓位降为0、主线/资金恶化或保护性止损触发",
+      "expectedHorizonZh": "动态持有；每轮行情重新计算目标仓位，不设固定持有天数",
+      "executionModel": "v3-liquidity-capacity-point-in-time",
+      "requestedQty": 44200,
+      "capacityRequestedQty": 44200,
+      "filledQty": 44200,
+      "partialFill": false,
+      "fillRatioPct": 100.0,
+      "slippageBps": 8.473,
+      "marketImpactBps": 5.473,
+      "participationPct": 0.4686,
+      "intradayAmount": 92817928.0,
+      "adv20Amount": 202060000.0,
+      "advSampleDays": 3,
+      "capacityAmount": 742543.42,
+      "dailyCapacityAmount": 1392268.92,
+      "liquidityBasisZh": "当时累计成交额（ADV20样本不足，使用更保守日内上限）",
+      "priceLimitPct": 20.0,
+      "upperLimit": 11.76,
+      "lowerLimit": 7.84
     }
   ],
   "capitalEvents": [
@@ -41016,34 +41150,6 @@
     }
   ],
   "navHistory": [
-    {
-      "timestamp": "2026-11-19T14:15:30+08:00",
-      "date": "2026-11-19",
-      "time": "14:15:30",
-      "nav": 19689815.06,
-      "cash": 16300635.06,
-      "marketValue": 3389180.0,
-      "positionCount": 11,
-      "fundUnits": 19341487.5886677,
-      "unitNav": 1.01800934,
-      "cumulativeNav": 1.01800934,
-      "cumulativeReturnPct": 1.8009,
-      "radarCapturedAt": "2026-11-19T14:00:55+08:00"
-    },
-    {
-      "timestamp": "2026-11-19T14:20:40+08:00",
-      "date": "2026-11-19",
-      "time": "14:20:40",
-      "nav": 19676310.06,
-      "cash": 16300635.06,
-      "marketValue": 3375675.0,
-      "positionCount": 11,
-      "fundUnits": 19341487.5886677,
-      "unitNav": 1.0173111,
-      "cumulativeNav": 1.0173111,
-      "cumulativeReturnPct": 1.7311,
-      "radarCapturedAt": "2026-11-19T14:16:01+08:00"
-    },
     {
       "timestamp": "2026-11-19T14:25:41+08:00",
       "date": "2026-11-19",
@@ -55078,19 +55184,47 @@
       "cumulativeNav": 1.00947003,
       "cumulativeReturnPct": 0.947,
       "radarCapturedAt": "2026-12-24T09:31:06+08:00"
+    },
+    {
+      "timestamp": "2026-12-24T09:52:11+08:00",
+      "date": "2026-12-24",
+      "time": "09:52:11",
+      "nav": 19520924.14,
+      "cash": 19085214.14,
+      "marketValue": 435710.0,
+      "positionCount": 1,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.00927729,
+      "cumulativeNav": 1.00927729,
+      "cumulativeReturnPct": 0.9277,
+      "radarCapturedAt": "2026-12-24T09:31:06+08:00"
+    },
+    {
+      "timestamp": "2026-12-24T09:55:33+08:00",
+      "date": "2026-12-24",
+      "time": "09:55:33",
+      "nav": 19519905.62,
+      "cash": 18650175.62,
+      "marketValue": 869730.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.00922463,
+      "cumulativeNav": 1.00922463,
+      "cumulativeReturnPct": 0.9225,
+      "radarCapturedAt": "2026-12-24T09:52:54+08:00"
     }
   ],
   "performanceReport": {
     "valuation": {
       "method": "UNIT_NAV_SUBSCRIPTION_REDEMPTION",
-      "unitNav": 1.00947,
-      "cumulativeNav": 1.00947,
+      "unitNav": 1.009225,
+      "cumulativeNav": 1.009225,
       "fundUnits": 19341487.5886677,
       "netSubscriptions": 19000000.0,
       "noteZh": "增资按增资前单位净值申购新增份额，单位净值和历史收益不重置。"
     },
     "returns": {
-      "cumulativeReturnPct": 0.947,
+      "cumulativeReturnPct": 0.9225,
       "daily": [
         {
           "date": "2026-09-07",
@@ -55864,25 +55998,29 @@
       "closeVerificationNoteZh": "仅使用确认的日终估值；旧版盘中替代收盘统计另列保留"
     },
     "exposure": {
-      "grossExposurePct": 2.25,
-      "netExposurePct": 2.25,
-      "cashPct": 97.75,
-      "top1ConcentrationPct": 2.25,
-      "top5ConcentrationPct": 2.25,
+      "grossExposurePct": 4.46,
+      "netExposurePct": 4.46,
+      "cashPct": 95.54,
+      "top1ConcentrationPct": 2.23,
+      "top5ConcentrationPct": 4.46,
       "sectorExposure": [
         {
           "sector": "钼",
-          "weightPct": 2.25
+          "weightPct": 2.23
+        },
+        {
+          "sector": "互联网医疗",
+          "weightPct": 2.23
         }
       ]
     },
     "transactions": {
-      "decisionCount": 662,
-      "buyDecisionCount": 143,
+      "decisionCount": 663,
+      "buyDecisionCount": 144,
       "sellDecisionCount": 519,
-      "grossBuyAmount": 67724402.0,
+      "grossBuyAmount": 68159330.0,
       "grossSellAmount": 66877784.0,
-      "totalFees": 68167.86,
+      "totalFees": 68278.38,
       "profitableSellCount": 212,
       "winRatePct": 40.85,
       "avgWinPnl": 6965.25,
@@ -55892,26 +56030,15 @@
     "liquidityAndCapacity": {
       "executionModel": "v3-liquidity-capacity-point-in-time",
       "capacityCapital": 20000000.0,
-      "modeledFillCount": 646,
+      "modeledFillCount": 647,
       "legacyFixedSlippageFillCount": 16,
       "partialFillCount": 116,
-      "averageSlippageBps": 5.779,
-      "grossTradedAmount": 134602186.0,
-      "turnoverPctOfCurrentAssets": 689.396,
+      "averageSlippageBps": 5.783,
+      "grossTradedAmount": 135037114.0,
+      "turnoverPctOfCurrentAssets": 691.792,
       "recentRejections": [
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
-          "code": "002409",
-          "name": "雅克科技",
-          "side": "BUY",
-          "rejectCode": "NO_PREV_CLOSE",
-          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 5600,
-          "intradayAmount": null,
-          "capacityAmount": null
-        },
-        {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "688545",
           "name": "兴福电子",
           "side": "BUY",
@@ -55922,18 +56049,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "603928",
           "name": "兴业股份",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 41000,
+          "requestedQty": 41100,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "600988",
           "name": "赤峰黄金",
           "side": "BUY",
@@ -55944,7 +56071,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "002643",
           "name": "万润股份",
           "side": "BUY",
@@ -55955,18 +56082,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "603324",
           "name": "盛剑科技",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 19000,
+          "requestedQty": 19200,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "002155",
           "name": "湖南黄金",
           "side": "BUY",
@@ -55977,18 +56104,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "300139",
           "name": "晓程科技",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 13100,
+          "requestedQty": 13000,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "688549",
           "name": "中巨芯-U",
           "side": "BUY",
@@ -55999,7 +56126,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "001337",
           "name": "四川黄金",
           "side": "BUY",
@@ -56010,40 +56137,51 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "605589",
           "name": "圣泉集团",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 16900,
+          "requestedQty": 17000,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "601958",
           "name": "金钼股份",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 25100,
+          "requestedQty": 25200,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
+          "code": "000893",
+          "name": "亚钾国际",
+          "side": "BUY",
+          "rejectCode": "NO_PREV_CLOSE",
+          "reasonZh": "缺少昨收价，无法校验涨跌停价格",
+          "requestedQty": 13600,
+          "intradayAmount": null,
+          "capacityAmount": null
+        },
+        {
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "002741",
           "name": "光华科技",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 26200,
+          "requestedQty": 26300,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "601208",
           "name": "东材科技",
           "side": "BUY",
@@ -56054,7 +56192,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "688727",
           "name": "恒坤新材",
           "side": "BUY",
@@ -56065,18 +56203,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "688503",
           "name": "聚和材料",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 11400,
+          "requestedQty": 11500,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "000657",
           "name": "中钨高新",
           "side": "BUY",
@@ -56087,18 +56225,18 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "688720",
           "name": "艾森股份",
           "side": "BUY",
           "rejectCode": "NO_PREV_CLOSE",
           "reasonZh": "缺少昨收价，无法校验涨跌停价格",
-          "requestedQty": 8600,
+          "requestedQty": 8700,
           "intradayAmount": null,
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "300031",
           "name": "宝通科技",
           "side": "BUY",
@@ -56109,7 +56247,7 @@
           "capacityAmount": null
         },
         {
-          "timestamp": "2026-12-24T09:40:28+08:00",
+          "timestamp": "2026-12-24T09:55:33+08:00",
           "code": "001358",
           "name": "兴欣新材",
           "side": "BUY",
@@ -56936,14 +57074,14 @@
     },
     {
       "date": "2026-12-24",
-      "closeUnitNav": 1.00947,
-      "closeCumulativeNav": 1.00947,
-      "cumulativeReturnPct": 0.947,
-      "dailyReturnPct": -0.6052,
-      "periodReturnPct": -0.6052,
+      "closeUnitNav": 1.009225,
+      "closeCumulativeNav": 1.009225,
+      "cumulativeReturnPct": 0.9225,
+      "dailyReturnPct": -0.6293,
+      "periodReturnPct": -0.6293,
       "observationGapBusinessDays": 0,
       "coverageStatus": "COMPLETE",
-      "pointCount": 3
+      "pointCount": 5
     }
   ],
   "selection45": {
@@ -56965,8 +57103,8 @@
       "cap": 1.0,
       "allowNew": true,
       "date": "2026-12-24",
-      "asOf": "2026-12-24T09:40:28+08:00",
-      "dailyUnitReturnPct": -0.6051646400513366,
+      "asOf": "2026-12-24T09:55:33+08:00",
+      "dailyUnitReturnPct": -0.6293273114258646,
       "confirmedCloseDrawdownPct": -4.180817012702265,
       "dailyRiskDataReady": true,
       "paused": false,
@@ -61716,7 +61854,7 @@
   "strategyResearch": {
     "schemaVersion": 1,
     "version": "v4.6-forward-evidence",
-    "updatedAt": "2026-12-24T09:40:28.741962+08:00",
+    "updatedAt": "2026-12-24T09:55:33.680560+08:00",
     "activatedAt": "2026-10-01T15:16:10.166297+08:00",
     "objectiveZh": "提前发现潜力，优化买入与退出，最后验证做T增益；以扣费超额收益和回撤衡量。",
     "productionStatusZh": "生产策略正常运行；新版研究样本独立累计，不阻断选股、仓位或模拟交易。",
@@ -61813,7 +61951,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-24T09:40:28.741962+08:00",
+        "checkedAt": "2026-12-24T09:55:33.680560+08:00",
         "reasonZh": "仅统计本次启用后的完整成员样本；不等于2017年至今历史覆盖审计。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61823,7 +61961,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-24T09:40:28.741962+08:00",
+        "checkedAt": "2026-12-24T09:55:33.680560+08:00",
         "reasonZh": "使用首次观察时保存的成员；后续不以今天成员替换。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61833,7 +61971,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-24T09:40:28.741962+08:00",
+        "checkedAt": "2026-12-24T09:55:33.680560+08:00",
         "reasonZh": "两融/ETF必须具备真实availableAt且不晚于决策；仅写T+1不能通过。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       },
@@ -61843,7 +61981,7 @@
         "status": "PENDING_REVIEW",
         "completed": 0,
         "total": 60,
-        "checkedAt": "2026-12-24T09:40:28.741962+08:00",
+        "checkedAt": "2026-12-24T09:55:33.680560+08:00",
         "reasonZh": "按信号日汇总，重叠窗口仍相关；需补除权、可成交成本、全市场基准与独立样本外验证。",
         "evidencePath": "astock_ai_portfolio/state.json#research46"
       },
@@ -61853,7 +61991,7 @@
         "status": "MISSING",
         "completed": 0,
         "total": 0,
-        "checkedAt": "2026-12-24T09:40:28.741962+08:00",
+        "checkedAt": "2026-12-24T09:55:33.680560+08:00",
         "reasonZh": "校验首次冻结内容哈希；仅证明未改写，不等于策略有效。",
         "evidencePath": "astock_ai_portfolio/state.json#research46.cohorts"
       }
@@ -61889,7 +62027,7 @@
     "activatedAt": "2026-09-21T22:33:31+08:00",
     "batchCount": 44,
     "activeBatchCount": 8,
-    "pendingOrderCount": 128,
+    "pendingOrderCount": 127,
     "pendingExitCount": 0,
     "lastSignalDate": "2026-12-23",
     "pendingOrders": [
@@ -61900,8 +62038,8 @@
         "name": "上海电气",
         "rank": 1,
         "limitPrice": 6.125,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价6.12"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0042-2026-12-21",
@@ -62076,16 +62214,6 @@
       {
         "batchId": "B0042-2026-12-21",
         "signalDate": "2026-12-21",
-        "code": "300730",
-        "name": "科创信息",
-        "rank": 19,
-        "limitPrice": 10.5154,
-        "status": "WAIT_CAPACITY_OR_LIMIT",
-        "reasonZh": "实时成交容量或价格限制未通过"
-      },
-      {
-        "batchId": "B0042-2026-12-21",
-        "signalDate": "2026-12-21",
         "code": "601318",
         "name": "中国平安",
         "rank": 20,
@@ -62150,8 +62278,8 @@
         "name": "一心堂",
         "rank": 26,
         "limitPrice": 13.6514,
-        "status": "WAIT_LIMIT_PRICE",
-        "reasonZh": "等待触及低吸限价13.65"
+        "status": "WAIT_CAPACITY_OR_LIMIT",
+        "reasonZh": "实时成交容量或价格限制未通过"
       },
       {
         "batchId": "B0042-2026-12-21",
@@ -62192,6 +62320,16 @@
         "limitPrice": 11.4954,
         "status": "WAIT_LIMIT_PRICE",
         "reasonZh": "等待触及低吸限价11.50"
+      },
+      {
+        "batchId": "B0042-2026-12-21",
+        "signalDate": "2026-12-21",
+        "code": "002223",
+        "name": "鱼跃医疗",
+        "rank": 31,
+        "limitPrice": 29.302,
+        "status": "WAIT_LIMIT_PRICE",
+        "reasonZh": "等待触及低吸限价29.30"
       }
     ],
     "pendingExits": [],
@@ -62201,7 +62339,7 @@
   "targetGrossPct": 0,
   "decisionCycle": {
     "frequencyZh": "每5分钟监控；明确负面证据拒绝买入；缺失可选数据降置信度、降仓并继续筛选",
-    "actionsThisCycle": 1,
+    "actionsThisCycle": 0,
     "singleStockLimitPct": 8,
     "sectorLimitPct": 25,
     "grossLimitPct": 100,
@@ -62216,22 +62354,22 @@
     "appRequired": false,
     "engineLocation": "GitHub Actions云端定时任务",
     "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-    "cycleId": "20261224-094028",
-    "lastRunAt": "2026-12-24T09:40:28+08:00",
-    "lastSuccessAt": "2026-12-24T09:40:28+08:00",
-    "lastTradeAt": "2026-12-24T09:40:28+08:00",
+    "cycleId": "20261224-095533",
+    "lastRunAt": "2026-12-24T09:55:33+08:00",
+    "lastSuccessAt": "2026-12-24T09:55:33+08:00",
+    "lastTradeAt": "2026-12-24T09:55:33+08:00",
     "status": "TRADED",
     "statusZh": "后台自动模拟成交1笔；持仓保护独立执行",
     "runSource": "local-validation",
     "sessionOpen": true,
-    "radarCapturedAt": "2026-12-24T09:31:06+08:00",
+    "radarCapturedAt": "2026-12-24T09:52:54+08:00",
     "radarFresh": true,
-    "radarAgeSeconds": 562.6,
+    "radarAgeSeconds": 159.6,
     "actionsThisCycle": 1,
-    "buyActionsThisCycle": 0,
-    "sellActionsThisCycle": 1,
-    "ledgerDecisionCount": 662,
-    "positionCount": 1,
+    "buyActionsThisCycle": 1,
+    "sellActionsThisCycle": 0,
+    "ledgerDecisionCount": 663,
+    "positionCount": 2,
     "capitalCapacity": 20000000.0,
     "error": null,
     "knownIncident": {
@@ -62253,7 +62391,7 @@
         "activatedAt": "2026-09-21T22:33:31+08:00",
         "batchCount": 44,
         "activeBatchCount": 8,
-        "pendingOrderCount": 128,
+        "pendingOrderCount": 127,
         "pendingExitCount": 0,
         "lastSignalDate": "2026-12-23",
         "pendingOrders": [
@@ -62264,8 +62402,8 @@
             "name": "上海电气",
             "rank": 1,
             "limitPrice": 6.125,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价6.12"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0042-2026-12-21",
@@ -62440,16 +62578,6 @@
           {
             "batchId": "B0042-2026-12-21",
             "signalDate": "2026-12-21",
-            "code": "300730",
-            "name": "科创信息",
-            "rank": 19,
-            "limitPrice": 10.5154,
-            "status": "WAIT_CAPACITY_OR_LIMIT",
-            "reasonZh": "实时成交容量或价格限制未通过"
-          },
-          {
-            "batchId": "B0042-2026-12-21",
-            "signalDate": "2026-12-21",
             "code": "601318",
             "name": "中国平安",
             "rank": 20,
@@ -62514,8 +62642,8 @@
             "name": "一心堂",
             "rank": 26,
             "limitPrice": 13.6514,
-            "status": "WAIT_LIMIT_PRICE",
-            "reasonZh": "等待触及低吸限价13.65"
+            "status": "WAIT_CAPACITY_OR_LIMIT",
+            "reasonZh": "实时成交容量或价格限制未通过"
           },
           {
             "batchId": "B0042-2026-12-21",
@@ -62556,6 +62684,16 @@
             "limitPrice": 11.4954,
             "status": "WAIT_LIMIT_PRICE",
             "reasonZh": "等待触及低吸限价11.50"
+          },
+          {
+            "batchId": "B0042-2026-12-21",
+            "signalDate": "2026-12-21",
+            "code": "002223",
+            "name": "鱼跃医疗",
+            "rank": 31,
+            "limitPrice": 29.302,
+            "status": "WAIT_LIMIT_PRICE",
+            "reasonZh": "等待触及低吸限价29.30"
           }
         ],
         "pendingExits": [],
@@ -63169,7 +63307,7 @@
   "capitalMigrationThisCycle": null,
   "dataFreshness": {
     "radarFresh": true,
-    "radarAgeSeconds": 562.6,
+    "radarAgeSeconds": 159.6,
     "maxAllowedAgeSeconds": 900
   }
 }

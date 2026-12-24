@@ -7,22 +7,22 @@
   "appRequired": false,
   "engineLocation": "GitHub Actions云端定时任务",
   "scheduleZh": "A股交易时段约每5分钟检查一次；收盘后仅更新状态，不虚构成交",
-  "cycleId": "20261224-094028",
-  "lastRunAt": "2026-12-24T09:40:28+08:00",
-  "lastSuccessAt": "2026-12-24T09:40:28+08:00",
-  "lastTradeAt": "2026-12-24T09:40:28+08:00",
+  "cycleId": "20261224-095533",
+  "lastRunAt": "2026-12-24T09:55:33+08:00",
+  "lastSuccessAt": "2026-12-24T09:55:33+08:00",
+  "lastTradeAt": "2026-12-24T09:55:33+08:00",
   "status": "TRADED",
   "statusZh": "后台自动模拟成交1笔；持仓保护独立执行",
   "runSource": "local-validation",
   "sessionOpen": true,
-  "radarCapturedAt": "2026-12-24T09:31:06+08:00",
+  "radarCapturedAt": "2026-12-24T09:52:54+08:00",
   "radarFresh": true,
-  "radarAgeSeconds": 562.6,
+  "radarAgeSeconds": 159.6,
   "actionsThisCycle": 1,
-  "buyActionsThisCycle": 0,
-  "sellActionsThisCycle": 1,
-  "ledgerDecisionCount": 662,
-  "positionCount": 1,
+  "buyActionsThisCycle": 1,
+  "sellActionsThisCycle": 0,
+  "ledgerDecisionCount": 663,
+  "positionCount": 2,
   "capitalCapacity": 20000000.0,
   "error": null,
   "knownIncident": {
@@ -44,7 +44,7 @@
       "activatedAt": "2026-09-21T22:33:31+08:00",
       "batchCount": 44,
       "activeBatchCount": 8,
-      "pendingOrderCount": 128,
+      "pendingOrderCount": 127,
       "pendingExitCount": 0,
       "lastSignalDate": "2026-12-23",
       "pendingOrders": [
@@ -55,8 +55,8 @@
           "name": "上海电气",
           "rank": 1,
           "limitPrice": 6.125,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价6.12"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0042-2026-12-21",
@@ -231,16 +231,6 @@
         {
           "batchId": "B0042-2026-12-21",
           "signalDate": "2026-12-21",
-          "code": "300730",
-          "name": "科创信息",
-          "rank": 19,
-          "limitPrice": 10.5154,
-          "status": "WAIT_CAPACITY_OR_LIMIT",
-          "reasonZh": "实时成交容量或价格限制未通过"
-        },
-        {
-          "batchId": "B0042-2026-12-21",
-          "signalDate": "2026-12-21",
           "code": "601318",
           "name": "中国平安",
           "rank": 20,
@@ -305,8 +295,8 @@
           "name": "一心堂",
           "rank": 26,
           "limitPrice": 13.6514,
-          "status": "WAIT_LIMIT_PRICE",
-          "reasonZh": "等待触及低吸限价13.65"
+          "status": "WAIT_CAPACITY_OR_LIMIT",
+          "reasonZh": "实时成交容量或价格限制未通过"
         },
         {
           "batchId": "B0042-2026-12-21",
@@ -347,6 +337,16 @@
           "limitPrice": 11.4954,
           "status": "WAIT_LIMIT_PRICE",
           "reasonZh": "等待触及低吸限价11.50"
+        },
+        {
+          "batchId": "B0042-2026-12-21",
+          "signalDate": "2026-12-21",
+          "code": "002223",
+          "name": "鱼跃医疗",
+          "rank": 31,
+          "limitPrice": 29.302,
+          "status": "WAIT_LIMIT_PRICE",
+          "reasonZh": "等待触及低吸限价29.30"
         }
       ],
       "pendingExits": [],
