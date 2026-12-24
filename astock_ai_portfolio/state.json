@@ -11982,6 +11982,21 @@
       "cumulativeReturnPct": 3.0545,
       "radarCapturedAt": "2026-12-24T14:26:40+08:00",
       "isVerifiedClose": true
+    },
+    {
+      "timestamp": "2026-12-24T15:47:11+08:00",
+      "date": "2026-12-24",
+      "time": "15:47:11",
+      "nav": 19932264.18,
+      "cash": 19555006.18,
+      "marketValue": 377258.0,
+      "positionCount": 2,
+      "fundUnits": 19341487.5886677,
+      "unitNav": 1.03054453,
+      "cumulativeNav": 1.03054453,
+      "cumulativeReturnPct": 3.0545,
+      "radarCapturedAt": "2026-12-24T15:26:43+08:00",
+      "isVerifiedClose": true
     }
   ],
   "dailyControl": {
@@ -12403,11 +12418,11 @@
     "2026-12-24": {
       "newBuys": 0,
       "sells": 0,
-      "lastDecisionAt": "2026-12-24T15:06:54+08:00"
+      "lastDecisionAt": "2026-12-24T15:47:11+08:00"
     }
   },
   "createdAt": "2026-08-20T11:14:42+08:00",
-  "updatedAt": "2026-12-24T15:07:14+08:00",
+  "updatedAt": "2026-12-24T15:47:11+08:00",
   "capitalEvents": [
     {
       "eventId": "capital-20260903-232335",
@@ -50450,7 +50465,7 @@
       "baseCap": 0.0,
       "intradayCap": null,
       "allowNew": false,
-      "reasonZh": "全市场宽度延迟，前收盘核心指数平均-1.29%，采用非掘金的保守运行上限0%；全市场广度未取齐，维持盘前上限，不用候选样本冒充",
+      "reasonZh": "全市场宽度延迟，前收盘核心指数平均-1.29%，采用非掘金的保守运行上限0%；盘中大盘快照过期/时间异常，维持盘前上限并等待新证据",
       "missingEvidence": [],
       "sentiment": {
         "ready": true,
@@ -50471,7 +50486,7 @@
       "cap": 0.0,
       "allowNew": false,
       "date": "2026-12-24",
-      "asOf": "2026-12-24T15:06:55+08:00",
+      "asOf": "2026-12-24T15:47:11+08:00",
       "dailyUnitReturnPct": -0.02584082104681862,
       "confirmedCloseDrawdownPct": -2.747258071054892,
       "dailyRiskDataReady": true,
@@ -100914,6 +100929,13 @@
             "capturedAt": "2026-12-23T15:15:41+08:00",
             "dataComplete": true,
             "reasonZh": "收盘量价资金与相对板块确认"
+          },
+          "2026-12-24": {
+            "stockInvalid": null,
+            "sectorInvalid": false,
+            "capturedAt": "2026-12-24T15:47:11+08:00",
+            "dataComplete": false,
+            "reasonZh": "缺失数据为未知，不当成失效"
           }
         }
       },
@@ -101193,6 +101215,13 @@
             "capturedAt": "2026-12-23T15:15:41+08:00",
             "dataComplete": true,
             "reasonZh": "收盘量价资金与相对板块确认"
+          },
+          "2026-12-24": {
+            "stockInvalid": null,
+            "sectorInvalid": false,
+            "capturedAt": "2026-12-24T15:47:11+08:00",
+            "dataComplete": false,
+            "reasonZh": "缺失数据为未知，不当成失效"
           }
         }
       },
@@ -119229,8 +119258,8 @@
       },
       "001979": {
         "collectedDate": "2026-12-24",
-        "lastAttemptAt": "2026-12-24T14:27:55.006788+08:00",
-        "availableAt": "2026-12-24T14:27:55.006788+08:00",
+        "lastAttemptAt": "2026-12-24T15:27:21.107217+08:00",
+        "availableAt": "2026-12-24T15:27:21.107217+08:00",
         "bars": [
           {
             "date": "2026-09-16",
@@ -126177,8 +126206,8 @@
       },
       "002517": {
         "collectedDate": "2026-12-24",
-        "lastAttemptAt": "2026-12-24T14:27:55.006788+08:00",
-        "availableAt": "2026-12-24T14:27:55.006788+08:00",
+        "lastAttemptAt": "2026-12-24T15:27:21.107217+08:00",
+        "availableAt": "2026-12-24T15:27:21.107217+08:00",
         "bars": [
           {
             "date": "2026-09-16",
@@ -1143540,15 +1143569,34 @@
       "IPv6": "BK0897",
       "人形机器人": "BK1184",
       "数据安全": "BK1047",
-      "量子科技": "BK0710"
+      "量子科技": "BK0710",
+      "纺织化学制品": "BK1423",
+      "医美服务": "BK1499",
+      "其他医疗服务": "BK1599",
+      "无线充电": "BK0960"
     },
     "sectorRanks": {
-      "工程机械器件": {
+      "横向通用软件": {
         "complete": false,
         "error": "HTTPError",
         "httpStatus": 502
       },
-      "IPv6": {
+      "白银": {
+        "complete": false,
+        "error": "HTTPError",
+        "httpStatus": 502
+      },
+      "医美服务": {
+        "complete": false,
+        "error": "HTTPError",
+        "httpStatus": 502
+      },
+      "纺织化学制品": {
+        "complete": false,
+        "error": "HTTPError",
+        "httpStatus": 502
+      },
+      "图片媒体": {
         "complete": false,
         "error": "HTTPError",
         "httpStatus": 502
@@ -1143558,32 +1143606,12 @@
         "error": "HTTPError",
         "httpStatus": 502
       },
-      "人形机器人": {
+      "无线充电": {
         "complete": false,
         "error": "HTTPError",
         "httpStatus": 502
       },
-      "量子科技": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "机床工具": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "MLOps概念": {
-        "complete": false,
-        "error": "URLError",
-        "httpStatus": null
-      },
-      "横向通用软件": {
-        "complete": false,
-        "error": "HTTPError",
-        "httpStatus": 502
-      },
-      "底盘与发动机系统": {
+      "其他医疗服务": {
         "complete": false,
         "error": "HTTPError",
         "httpStatus": 502
@@ -1143593,15 +1143621,20 @@
         "error": "HTTPError",
         "httpStatus": 502
       },
+      "IPv6": {
+        "complete": false,
+        "error": "HTTPError",
+        "httpStatus": 502
+      },
+      "量子科技": {
+        "complete": false,
+        "error": "HTTPError",
+        "httpStatus": 502
+      },
       "传媒": {
         "complete": false,
-        "error": "URLError",
-        "httpStatus": null
-      },
-      "数据安全": {
-        "complete": false,
-        "error": "URLError",
-        "httpStatus": null
+        "error": "HTTPError",
+        "httpStatus": 502
       }
     },
     "marketSessions": [
@@ -1143820,7 +1143853,7 @@
         "return5Pct": null
       },
       "图片媒体": {
-        "collectedDate": "2026-12-04",
+        "collectedDate": "2026-12-24",
         "return5Pct": null,
         "error": "RemoteDisconnected",
         "httpStatus": null
@@ -1145510,8 +1145543,10 @@
         "return5Pct": 9.78451715881883
       },
       "白银": {
-        "collectedDate": "2026-12-17",
-        "return5Pct": 0.5405885668433363
+        "collectedDate": "2026-12-24",
+        "return5Pct": null,
+        "error": "RemoteDisconnected",
+        "httpStatus": null
       },
       "高带宽内存": {
         "collectedDate": "2026-12-17",
@@ -1145678,6 +1145713,30 @@
         "httpStatus": null
       },
       "量子科技": {
+        "collectedDate": "2026-12-24",
+        "return5Pct": null,
+        "error": "RemoteDisconnected",
+        "httpStatus": null
+      },
+      "纺织化学制品": {
+        "collectedDate": "2026-12-24",
+        "return5Pct": null,
+        "error": "RemoteDisconnected",
+        "httpStatus": null
+      },
+      "医美服务": {
+        "collectedDate": "2026-12-24",
+        "return5Pct": null,
+        "error": "RemoteDisconnected",
+        "httpStatus": null
+      },
+      "其他医疗服务": {
+        "collectedDate": "2026-12-24",
+        "return5Pct": null,
+        "error": "RemoteDisconnected",
+        "httpStatus": null
+      },
+      "无线充电": {
         "collectedDate": "2026-12-24",
         "return5Pct": null,
         "error": "RemoteDisconnected",
@@ -1147784,7 +1147843,7 @@
         "reasonZh": "日线与昨收价格基准不一致，等待除权/复权校验"
       }
     },
-    "collectedAt": "2026-12-24T14:27:55.006788+08:00",
+    "collectedAt": "2026-12-24T15:27:21.107217+08:00",
     "secondaryQuoteRefresh": {
       "status": "ERROR",
       "requested": 2,
