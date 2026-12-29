@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "version": "v2.9-dynamic-pattern-lab-2",
-  "updatedAt": "2026-12-29T23:48:41+08:00",
+  "updatedAt": "2026-12-30T00:04:00+08:00",
   "sourcePolicyZh": "真实冻结样本用于样本外验证；历史重建样本独立展示，仅用于研究/校准。两者不合并样本数、不合并收益、不共享可信度评级。",
   "overall": {
     "sampleCount": 564,
@@ -10,36 +10,54 @@
       "1D": {
         "members": 564,
         "mature": true,
-        "meanReturn": 0.00070506,
+        "meanReturn": 0.00062519,
         "medianReturn": -0.001897,
         "hitRate": 0.45390071,
-        "meanAlpha": 0.00126992,
+        "meanAlpha": 0.00118916,
         "medianAlpha": -0.001722,
         "p10": -0.0530902,
         "p25": -0.02356025,
-        "p75": 0.02179925,
+        "p75": 0.021481,
         "p90": 0.056156
       },
       "2D": {
-        "members": 0,
-        "mature": false
+        "members": 142,
+        "mature": true,
+        "meanReturn": 0.00213269,
+        "medianReturn": 0.0043196,
+        "hitRate": 0.52816901,
+        "meanAlpha": 0.00577453,
+        "medianAlpha": 0.0083819,
+        "p10": -0.08516695,
+        "p25": -0.04092308,
+        "p75": 0.03924182,
+        "p90": 0.08308752
       },
       "3D": {
-        "members": 0,
-        "mature": false
+        "members": 142,
+        "mature": true,
+        "meanReturn": -0.00189643,
+        "medianReturn": -0.01607902,
+        "hitRate": 0.42253521,
+        "meanAlpha": 0.00400002,
+        "medianAlpha": -0.00557589,
+        "p10": -0.09778782,
+        "p25": -0.06002902,
+        "p75": 0.0344604,
+        "p90": 0.13387199
       },
       "5D": {
-        "members": 557,
+        "members": 563,
         "mature": true,
-        "meanReturn": -0.00994236,
-        "medianReturn": -0.015495,
-        "hitRate": 0.43447038,
-        "meanAlpha": -0.00146012,
-        "medianAlpha": -0.010389,
-        "p10": -0.1334684,
-        "p25": -0.077058,
-        "p75": 0.044199,
-        "p90": 0.110139
+        "meanReturn": -0.01019033,
+        "medianReturn": -0.015593,
+        "hitRate": 0.43339254,
+        "meanAlpha": -0.00169879,
+        "medianAlpha": -0.010697,
+        "p10": -0.1331128,
+        "p25": -0.077032,
+        "p75": 0.0439035,
+        "p90": 0.1094024
       },
       "10D": {
         "members": 541,
@@ -68,8 +86,17 @@
         "p90": 0.0601305
       },
       "40D": {
-        "members": 0,
-        "mature": false
+        "members": 78,
+        "mature": true,
+        "meanReturn": -0.2474795,
+        "medianReturn": -0.24640679,
+        "hitRate": 0.06410256,
+        "meanAlpha": -0.13895305,
+        "medianAlpha": -0.13659785,
+        "p10": -0.45727354,
+        "p25": -0.35039207,
+        "p75": -0.14460453,
+        "p90": -0.07242395
       },
       "60D": {
         "members": 303,
@@ -94,8 +121,8 @@
       }
     },
     "medianMFE": 0.0916085,
-    "medianMAE": -0.2790995,
-    "medianMaxDrawdown": null
+    "medianMAE": -0.2806065,
+    "medianMaxDrawdown": -0.34026622
   },
   "horizonGroups": {
     "shortTerm": [
@@ -115,14 +142,20 @@
     ]
   },
   "bestHolding": {
-    "horizon": null,
-    "stateZh": "暂无正向历史优势",
-    "reasonZh": "已有成熟周期，但目前没有一个周期呈现正向中位历史优势；不强行挑选所谓最佳持有期。"
+    "horizon": "2D",
+    "days": 2,
+    "edge": 0.0083819,
+    "members": 142,
+    "stateZh": "存在正向历史优势",
+    "reasonZh": "按成熟样本的中位超额收益选择，当前最佳窗口为2个交易日。"
   },
   "bestHoldingShort": {
-    "horizon": null,
-    "stateZh": "暂无正向历史优势",
-    "reasonZh": "已有成熟周期，但目前没有一个周期呈现正向中位历史优势；不强行挑选所谓最佳持有期。"
+    "horizon": "2D",
+    "days": 2,
+    "edge": 0.0083819,
+    "members": 142,
+    "stateZh": "存在正向历史优势",
+    "reasonZh": "按成熟样本的中位超额收益选择，当前最佳窗口为2个交易日。"
   },
   "bestHoldingLong": {
     "horizon": null,
@@ -133,93 +166,51 @@
     "full": {
       "requestedSamples": 564,
       "actualSamples": 564,
-      "fiveDayMedianAlpha": -0.010389,
-      "fiveDayMedianReturn": -0.015495,
-      "fiveDayHitRate": 0.43447038,
-      "fiveDayMembers": 557
+      "fiveDayMedianAlpha": -0.010697,
+      "fiveDayMedianReturn": -0.015593,
+      "fiveDayHitRate": 0.43339254,
+      "fiveDayMembers": 563
     },
     "recent20": {
       "requestedSamples": 20,
       "actualSamples": 20,
-      "fiveDayMedianAlpha": 0.0445625,
-      "fiveDayMedianReturn": 0.035208,
-      "fiveDayHitRate": 0.57142857,
-      "fiveDayMembers": 14
+      "fiveDayMedianAlpha": 0.0103405,
+      "fiveDayMedianReturn": 0.0009855,
+      "fiveDayHitRate": 0.5,
+      "fiveDayMembers": 20
     },
     "recent60": {
       "requestedSamples": 60,
       "actualSamples": 60,
-      "fiveDayMedianAlpha": -0.004258,
-      "fiveDayMedianReturn": -0.009564,
-      "fiveDayHitRate": 0.48148148,
-      "fiveDayMembers": 54
+      "fiveDayMedianAlpha": -0.00604,
+      "fiveDayMedianReturn": -0.014778,
+      "fiveDayHitRate": 0.46666667,
+      "fiveDayMembers": 60
     },
     "calendarViews": {
       "all": {
         "sampleCount": 564,
-        "fiveDayMembers": 557,
-        "fiveDayMedianAlpha": -0.010389,
-        "fiveDayMedianReturn": -0.015495,
-        "fiveDayHitRate": 0.43447038
+        "fiveDayMembers": 563,
+        "fiveDayMedianAlpha": -0.010697,
+        "fiveDayMedianReturn": -0.015593,
+        "fiveDayHitRate": 0.43339254
       },
       "recentOneYear": {
         "sampleCount": 564,
-        "fiveDayMembers": 557,
-        "fiveDayMedianAlpha": -0.010389,
-        "fiveDayMedianReturn": -0.015495,
-        "fiveDayHitRate": 0.43447038
+        "fiveDayMembers": 563,
+        "fiveDayMedianAlpha": -0.010697,
+        "fiveDayMedianReturn": -0.015593,
+        "fiveDayHitRate": 0.43339254
       },
       "recentThreeMonths": {
         "sampleCount": 263,
-        "fiveDayMembers": 257,
-        "fiveDayMedianAlpha": -0.023747,
-        "fiveDayMedianReturn": -0.021462,
-        "fiveDayHitRate": 0.38521401
+        "fiveDayMembers": 263,
+        "fiveDayMedianAlpha": -0.024517,
+        "fiveDayMedianReturn": -0.022378,
+        "fiveDayHitRate": 0.38403042
       }
     },
     "rolling20": [
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.135918,
-        "medianReturn": -0.1540365,
-        "hitRate": 0.1
-      },
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.133742,
-        "medianReturn": -0.1469475,
-        "hitRate": 0.1
-      },
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.1270935,
-        "medianReturn": -0.1417415,
-        "hitRate": 0.1
-      },
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.119833,
-        "medianReturn": -0.1330385,
-        "hitRate": 0.1
-      },
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.119833,
-        "medianReturn": -0.1330385,
-        "hitRate": 0.1
-      },
-      {
-        "date": "2026-11-17",
-        "windowSamples": 20,
-        "medianAlpha": -0.0938875,
-        "medianReturn": -0.1007375,
-        "hitRate": 0.1
-      },
       {
         "date": "2026-11-17",
         "windowSamples": 20,
@@ -1017,12 +1008,54 @@
         "medianAlpha": 0.0183105,
         "medianReturn": 0.0123875,
         "hitRate": 0.5
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.0183105,
+        "medianReturn": 0.0123875,
+        "hitRate": 0.5
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.0103405,
+        "medianReturn": 0.0044175,
+        "hitRate": 0.5
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.0103405,
+        "medianReturn": 0.0044175,
+        "hitRate": 0.5
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.032292,
+        "medianReturn": 0.022937,
+        "hitRate": 0.55
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.032292,
+        "medianReturn": 0.022937,
+        "hitRate": 0.55
+      },
+      {
+        "date": "2026-12-22",
+        "windowSamples": 20,
+        "medianAlpha": 0.0103405,
+        "medianReturn": 0.0009855,
+        "hitRate": 0.5
       }
     ],
     "judgement": {
       "stateZh": "近期增强",
       "score": 1,
-      "delta": 0.0488205,
+      "delta": 0.0163805,
       "reasonZh": "最近20个成熟样本的5日中位超额收益明显高于较长窗口。"
     }
   },
@@ -1207,17 +1240,31 @@
     },
     {
       "day": 1,
-      "meanReturn": 0.00070506,
+      "meanReturn": 0.00062519,
       "medianReturn": -0.001897,
-      "meanAlpha": 0.00126992,
+      "meanAlpha": 0.00118916,
       "members": 564
     },
     {
+      "day": 2,
+      "meanReturn": 0.00213269,
+      "medianReturn": 0.0043196,
+      "meanAlpha": 0.00577453,
+      "members": 142
+    },
+    {
+      "day": 3,
+      "meanReturn": -0.00189643,
+      "medianReturn": -0.01607902,
+      "meanAlpha": 0.00400002,
+      "members": 142
+    },
+    {
       "day": 5,
-      "meanReturn": -0.00994236,
-      "medianReturn": -0.015495,
-      "meanAlpha": -0.00146012,
-      "members": 557
+      "meanReturn": -0.01019033,
+      "medianReturn": -0.015593,
+      "meanAlpha": -0.00169879,
+      "members": 563
     },
     {
       "day": 10,
@@ -1232,6 +1279,13 @@
       "medianReturn": -0.10872,
       "meanAlpha": -0.06011278,
       "members": 506
+    },
+    {
+      "day": 40,
+      "meanReturn": -0.2474795,
+      "medianReturn": -0.24640679,
+      "meanAlpha": -0.13895305,
+      "members": 78
     },
     {
       "day": 60,
@@ -1268,8 +1322,8 @@
         },
         {
           "label": "0~1%",
-          "count": 80,
-          "share": 0.14184397
+          "count": 81,
+          "share": 0.14361702
         },
         {
           "label": "1~3%",
@@ -1283,8 +1337,8 @@
         },
         {
           "label": "5~10%",
-          "count": 57,
-          "share": 0.10106383
+          "count": 56,
+          "share": 0.09929078
         },
         {
           "label": ">10%",
@@ -1295,103 +1349,103 @@
     },
     "3D": {
       "horizon": "3D",
-      "members": 0,
+      "members": 142,
       "bins": [
         {
           "label": "<-5%",
-          "count": 0,
-          "share": null
+          "count": 46,
+          "share": 0.32394366
         },
         {
           "label": "-5~-3%",
-          "count": 0,
-          "share": null
+          "count": 13,
+          "share": 0.0915493
         },
         {
           "label": "-3~-1%",
-          "count": 0,
-          "share": null
+          "count": 15,
+          "share": 0.1056338
         },
         {
           "label": "-1~0%",
-          "count": 0,
-          "share": null
+          "count": 7,
+          "share": 0.04929577
         },
         {
           "label": "0~1%",
-          "count": 0,
-          "share": null
+          "count": 6,
+          "share": 0.04225352
         },
         {
           "label": "1~3%",
-          "count": 0,
-          "share": null
+          "count": 18,
+          "share": 0.12676056
         },
         {
           "label": "3~5%",
-          "count": 0,
-          "share": null
+          "count": 8,
+          "share": 0.05633803
         },
         {
           "label": "5~10%",
-          "count": 0,
-          "share": null
+          "count": 13,
+          "share": 0.0915493
         },
         {
           "label": ">10%",
-          "count": 0,
-          "share": null
+          "count": 16,
+          "share": 0.11267606
         }
       ]
     },
     "5D": {
       "horizon": "5D",
-      "members": 557,
+      "members": 563,
       "bins": [
         {
           "label": "<-5%",
-          "count": 176,
-          "share": 0.31597846
+          "count": 178,
+          "share": 0.31616341
         },
         {
           "label": "-5~-3%",
-          "count": 50,
-          "share": 0.08976661
+          "count": 52,
+          "share": 0.09236234
         },
         {
           "label": "-3~-1%",
           "count": 66,
-          "share": 0.11849192
+          "share": 0.11722913
         },
         {
           "label": "-1~0%",
           "count": 20,
-          "share": 0.03590664
+          "share": 0.03552398
         },
         {
           "label": "0~1%",
           "count": 29,
-          "share": 0.05206463
+          "share": 0.05150977
         },
         {
           "label": "1~3%",
-          "count": 46,
-          "share": 0.08258528
+          "count": 47,
+          "share": 0.08348135
         },
         {
           "label": "3~5%",
           "count": 40,
-          "share": 0.07181329
+          "share": 0.07104796
         },
         {
           "label": "5~10%",
-          "count": 68,
-          "share": 0.12208259
+          "count": 69,
+          "share": 0.12255773
         },
         {
           "label": ">10%",
           "count": 62,
-          "share": 0.11131059
+          "share": 0.11012433
         }
       ]
     },
@@ -1608,7 +1662,7 @@
       "name": "深科达",
       "mfe": 0.016717,
       "mae": -0.105515,
-      "fiveDayReturn": null
+      "fiveDayReturn": -0.04733
     },
     {
       "id": "2026-12-22-688160",
@@ -1616,8 +1670,8 @@
       "code": "688160",
       "name": "步科股份",
       "mfe": 0.036913,
-      "mae": -0.071901,
-      "fiveDayReturn": null
+      "mae": -0.077174,
+      "fiveDayReturn": -0.047878
     },
     {
       "id": "2026-12-22-688017",
@@ -1626,7 +1680,7 @@
       "name": "绿的谐波",
       "mfe": 0.10684,
       "mae": -0.054658,
-      "fiveDayReturn": null
+      "fiveDayReturn": 0.064593
     },
     {
       "id": "2026-12-22-603777",
@@ -1635,7 +1689,7 @@
       "name": "来伊份",
       "mfe": 0.064652,
       "mae": -0.172171,
-      "fiveDayReturn": null
+      "fiveDayReturn": -0.112439
     },
     {
       "id": "2026-12-22-603719",
@@ -1644,7 +1698,7 @@
       "name": "良品铺子",
       "mfe": 0.059869,
       "mae": -0.063611,
-      "fiveDayReturn": null
+      "fiveDayReturn": 0.014967
     },
     {
       "id": "2026-12-22-603667",
@@ -1652,8 +1706,8 @@
       "code": "603667",
       "name": "五洲新春",
       "mfe": 0.038636,
-      "mae": -0.087596,
-      "fiveDayReturn": null
+      "mae": -0.095886,
+      "fiveDayReturn": -0.071172
     },
     {
       "id": "2026-12-22-600259",
@@ -1822,7 +1876,7 @@
       "date": "2026-12-04",
       "code": "603232",
       "name": "格尔软件",
-      "mfe": 0.259503,
+      "mfe": 0.302675,
       "mae": -0.177851,
       "fiveDayReturn": 0.081652
     },
@@ -1858,7 +1912,7 @@
       "date": "2026-12-04",
       "code": "601328",
       "name": "交通银行",
-      "mfe": 0.009975,
+      "mfe": 0.026978,
       "mae": -0.05577,
       "fiveDayReturn": -0.02063
     },
@@ -1867,7 +1921,7 @@
       "date": "2026-12-04",
       "code": "601288",
       "name": "农业银行",
-      "mfe": 0.003876,
+      "mfe": 0.00646,
       "mae": -0.074935,
       "fiveDayReturn": -0.034884
     },
@@ -1966,7 +2020,7 @@
       "date": "2026-12-03",
       "code": "688489",
       "name": "三未信安",
-      "mfe": 0.274043,
+      "mfe": 0.371064,
       "mae": -0.172766,
       "fiveDayReturn": -0.040638
     },
@@ -2471,7 +2525,7 @@
       "code": "601188",
       "name": "龙江交通",
       "mfe": 0.068117,
-      "mae": -0.362777,
+      "mae": -0.364975,
       "fiveDayReturn": -0.079103
     },
     {
@@ -2606,7 +2660,7 @@
       "code": "688981",
       "name": "中芯国际",
       "mfe": 0.207765,
-      "mae": -0.058585,
+      "mae": -0.069888,
       "fiveDayReturn": 0.091544
     },
     {
@@ -2642,7 +2696,7 @@
       "code": "601012",
       "name": "隆基绿能",
       "mfe": 0.0,
-      "mae": -0.121239,
+      "mae": -0.150442,
       "fiveDayReturn": -0.026549
     },
     {
@@ -2840,7 +2894,7 @@
       "code": "603466",
       "name": "风语筑",
       "mfe": 0.079412,
-      "mae": -0.295294,
+      "mae": -0.297059,
       "fiveDayReturn": -0.209412
     },
     {
@@ -2957,7 +3011,7 @@
       "code": "603466",
       "name": "风语筑",
       "mfe": 0.163602,
-      "mae": -0.24033,
+      "mae": -0.242232,
       "fiveDayReturn": -0.111604
     },
     {
@@ -2975,7 +3029,7 @@
       "code": "601595",
       "name": "上海电影",
       "mfe": 0.090084,
-      "mae": -0.416899,
+      "mae": -0.418063,
       "fiveDayReturn": -0.191806
     },
     {
@@ -3299,7 +3353,7 @@
       "code": "603657",
       "name": "春光科技",
       "mfe": 0.090909,
-      "mae": -0.356185,
+      "mae": -0.357675,
       "fiveDayReturn": -0.044411
     },
     {
@@ -3308,7 +3362,7 @@
       "code": "603381",
       "name": "永臻股份",
       "mfe": 0.200408,
-      "mae": -0.352371,
+      "mae": -0.36461,
       "fiveDayReturn": 0.035696
     },
     {
@@ -3344,7 +3398,7 @@
       "code": "601599",
       "name": "浙文影业",
       "mfe": 0.202454,
-      "mae": -0.372188,
+      "mae": -0.374233,
       "fiveDayReturn": 0.030675
     },
     {
@@ -3404,31 +3458,62 @@
   ],
   "pathClusters": {
     "methodZh": "第一期使用透明规则分型；样本量充足后再升级为无监督路径聚类，并保留版本号避免事后改口径。",
-    "matureSamples": 0,
-    "clusters": []
+    "matureSamples": 142,
+    "clusters": [
+      {
+        "name": "失败下跌型",
+        "sampleCount": 64,
+        "share": 0.45070423,
+        "medianFiveDayReturn": -0.083317
+      },
+      {
+        "name": "其他演化型",
+        "sampleCount": 28,
+        "share": 0.1971831,
+        "medianFiveDayReturn": 0.049755
+      },
+      {
+        "name": "横盘蓄势型",
+        "sampleCount": 21,
+        "share": 0.14788732,
+        "medianFiveDayReturn": 0.005164
+      },
+      {
+        "name": "快速启动型",
+        "sampleCount": 16,
+        "share": 0.11267606,
+        "medianFiveDayReturn": 0.0584895
+      },
+      {
+        "name": "回踩再涨型",
+        "sampleCount": 13,
+        "share": 0.0915493,
+        "medianFiveDayReturn": 0.081148
+      }
+    ]
   },
   "successFailure": {
     "definitionZh": "成功：5日收益≥+3%；失败：5日收益≤-3%。中间样本不强行归类。",
-    "matureFiveDaySamples": 557,
+    "matureFiveDaySamples": 563,
     "success": {
-      "sampleCount": 170,
-      "averageScore": 62.53823529,
+      "sampleCount": 171,
+      "averageScore": 62.52894737,
       "averageAccumulation": null,
       "highChaseRatio": null,
       "stageDistribution": {},
       "chaseDistribution": {},
-      "medianMFE": 0.1964965,
-      "medianMAE": -0.2744635
+      "medianMFE": 0.195628,
+      "medianMAE": -0.274221
     },
     "failure": {
-      "sampleCount": 226,
-      "averageScore": 61.54392344,
+      "sampleCount": 230,
+      "averageScore": 61.54446009,
       "averageAccumulation": null,
       "highChaseRatio": null,
       "stageDistribution": {},
       "chaseDistribution": {},
-      "medianMFE": 0.049252,
-      "medianMAE": -0.319099
+      "medianMFE": 0.0486065,
+      "medianMAE": -0.318046
     },
     "topExamples": [
       {
@@ -3551,10 +3636,10 @@
         "name": "结构性主升/轮动",
         "sampleCount": 533,
         "confidenceZh": "高",
-        "fiveDayMedianReturn": -0.010327,
-        "fiveDayMedianAlpha": -0.008979,
-        "fiveDayHitRate": 0.45540797,
-        "fiveDayMembers": 527
+        "fiveDayMedianReturn": -0.010841,
+        "fiveDayMedianAlpha": -0.009082,
+        "fiveDayHitRate": 0.45403377,
+        "fiveDayMembers": 533
       },
       {
         "name": "震荡上行",
@@ -3586,24 +3671,6 @@
         "fiveDayMembers": 34
       },
       {
-        "name": "B4",
-        "sampleCount": 9,
-        "confidenceZh": "低",
-        "fiveDayMedianReturn": -0.002235,
-        "fiveDayMedianAlpha": 0.0032675,
-        "fiveDayHitRate": 0.5,
-        "fiveDayMembers": 8
-      },
-      {
-        "name": "B0",
-        "sampleCount": 34,
-        "confidenceZh": "中低",
-        "fiveDayMedianReturn": -0.007977,
-        "fiveDayMedianAlpha": -0.004955,
-        "fiveDayHitRate": 0.42424242,
-        "fiveDayMembers": 33
-      },
-      {
         "name": "B3/B4",
         "sampleCount": 18,
         "confidenceZh": "低",
@@ -3616,19 +3683,37 @@
         "name": "B0/B3/B4",
         "sampleCount": 174,
         "confidenceZh": "中",
-        "fiveDayMedianReturn": -0.014241,
-        "fiveDayMedianAlpha": -0.006482,
-        "fiveDayHitRate": 0.44186047,
-        "fiveDayMembers": 172
+        "fiveDayMedianReturn": -0.015495,
+        "fiveDayMedianAlpha": -0.006824,
+        "fiveDayHitRate": 0.43930636,
+        "fiveDayMembers": 173
       },
       {
         "name": "B3",
         "sampleCount": 59,
         "confidenceZh": "中低",
-        "fiveDayMedianReturn": -0.022207,
-        "fiveDayMedianAlpha": -0.0097545,
-        "fiveDayHitRate": 0.46551724,
-        "fiveDayMembers": 58
+        "fiveDayMedianReturn": -0.022117,
+        "fiveDayMedianAlpha": -0.009385,
+        "fiveDayHitRate": 0.47457627,
+        "fiveDayMembers": 59
+      },
+      {
+        "name": "B4",
+        "sampleCount": 9,
+        "confidenceZh": "低",
+        "fiveDayMedianReturn": -0.010327,
+        "fiveDayMedianAlpha": -0.010697,
+        "fiveDayHitRate": 0.44444444,
+        "fiveDayMembers": 9
+      },
+      {
+        "name": "B0",
+        "sampleCount": 34,
+        "confidenceZh": "中低",
+        "fiveDayMedianReturn": -0.009409,
+        "fiveDayMedianAlpha": -0.0121645,
+        "fiveDayHitRate": 0.41176471,
+        "fiveDayMembers": 34
       },
       {
         "name": "B0/B3",
@@ -3663,8 +3748,8 @@
         "confidenceZh": "中",
         "fiveDayMedianReturn": -0.020921,
         "fiveDayMedianAlpha": -0.019699,
-        "fiveDayHitRate": 0.41732283,
-        "fiveDayMembers": 127
+        "fiveDayHitRate": 0.41860465,
+        "fiveDayMembers": 129
       },
       {
         "name": "B1/B4",
@@ -3693,8 +3778,8 @@
     "longTermValidityZh": "偏弱",
     "recentTrendZh": "近期增强",
     "sampleConfidenceZh": "高",
-    "bestHoldingZh": "暂无正向历史优势",
-    "bestShortHoldingZh": "暂无正向历史优势",
+    "bestHoldingZh": "2个交易日",
+    "bestShortHoldingZh": "2个交易日",
     "bestLongHoldingZh": "暂无正向历史优势",
     "currentAdviceZh": "维持历史优势权重并继续样本外验证"
   },
